@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-11-01T20:19:41",
- "builtAt": "2026-11-01T12:19:41Z",
+ "generated_at": "2026-11-25T20:36:17",
+ "builtAt": "2026-11-25T12:36:17Z",
  "SCHEMA": {
   "entry": [
    {
@@ -1047,6 +1047,71 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "dust2-ct-flash-08",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "沙地",
+   "target": "B 死点",
+   "title": "CT回防 沙地丢狗洞死点闪雷二用，原地左键直投 (1)",
+   "oneline": "沙地→B 死点，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "retake"
+   ],
+   "status": "verified",
+   "spots": [
+    "沙地",
+    "B 死点"
+   ],
+   "tags": [],
+   "related": [],
+   "pin_targets": {
+    "B 死点": [
+     0.2395,
+     0.1069
+    ]
+   },
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "checked": "2026-11-25",
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-ct-flash-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-flash-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-flash-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "cthuifangshadidiugoudongsidianshanleieryongyuandizuojianzhitou1",
+    "shadi",
+    "bsidian"
+   ],
+   "pyi": [
+    "cthfsddgdsdsleyydzjzt1",
+    "sd",
+    "bsd"
+   ]
+  },
+  {
    "id": "dust2-ct-flash-09",
    "map": "de_dust2",
    "side": "CT",
@@ -1407,6 +1472,71 @@ window.PLAYBOOK = {
     "afaxjgydzjtz1",
     "a",
     "dtw"
+   ]
+  },
+  {
+   "id": "dust2-ct-flash-16",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": "沙地",
+   "title": "CT回防 警家丢箱外侧单向闪，原地左键直投 (1)",
+   "oneline": "警家→沙地，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "retake"
+   ],
+   "status": "verified",
+   "spots": [
+    "警家",
+    "沙地"
+   ],
+   "tags": [],
+   "related": [],
+   "pin_targets": {
+    "沙地": [
+     0.495,
+     0.2156
+    ]
+   },
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "checked": "2026-11-25",
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-ct-flash-16/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-flash-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-flash-16/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "cthuifangjingjiadiuxiangwaicexiangshanyuandizuojianzhitou1",
+    "jingjia",
+    "shadi"
+   ],
+   "pyi": [
+    "cthfjjdxwcxsydzjzt1",
+    "jj",
+    "sd"
    ]
   },
   {
@@ -1984,6 +2114,71 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "dust2-ct-smoke-04",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "沙地",
+   "target": "B门",
+   "title": "CT回防 B门外丢展开烟，原地左键直投 (1)",
+   "oneline": "沙地→B门，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "retake"
+   ],
+   "status": "verified",
+   "spots": [
+    "沙地",
+    "B门"
+   ],
+   "tags": [],
+   "related": [],
+   "pin_targets": {
+    "B门": [
+     0.2201,
+     0.224
+    ]
+   },
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "checked": "2026-11-25",
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-ct-smoke-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "cthuifangbmenwaidiuzhankaiyanyuandizuojianzhitou1",
+    "shadi",
+    "bmen"
+   ],
+   "pyi": [
+    "cthfbmwdzkyydzjzt1",
+    "sd",
+    "bm"
+   ]
+  },
+  {
    "id": "dust2-ct-smoke-a-door-retake",
    "map": "de_dust2",
    "side": "CT",
@@ -2517,6 +2712,71 @@ window.PLAYBOOK = {
     "apexbys",
     "zl",
     "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-flash-04",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "flash",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "中门",
+   "target": "警家",
+   "title": "T出中门 藏烟闪沙地警家，原地双键直投 (1)",
+   "oneline": "中门→警家，双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "verified",
+   "spots": [
+    "中门",
+    "警家"
+   ],
+   "tags": [],
+   "related": [],
+   "pin_targets": {
+    "警家": [
+     0.5119,
+     0.2503
+    ]
+   },
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "checked": "2026-11-25",
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-flash-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-flash-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-flash-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tchuzhongmenyanshanshadijingjiayuandishuangjianzhitou1",
+    "zhongmen",
+    "jingjia"
+   ],
+   "pyi": [
+    "tczmyssdjjydsjzt1",
+    "zm",
+    "jj"
    ]
   },
   {
@@ -3476,6 +3736,136 @@ window.PLAYBOOK = {
     "b2jgbbydybmyydsjtt1",
     "btb2",
     "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-04",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "叉箱",
+   "target": "中门",
+   "title": "T X箱丢中门瀑布烟摸凹槽偷沙地，原地左键直投，容错低 (1)",
+   "oneline": "叉箱→中门，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "anti-eco"
+   ],
+   "status": "verified",
+   "spots": [
+    "叉箱",
+    "中门"
+   ],
+   "tags": [],
+   "related": [],
+   "pin_targets": {
+    "中门": [
+     0.47,
+     0.353
+    ]
+   },
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "checked": "2026-11-25",
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "txxiangdiuzhongmenyanshadiyuandizuojianzhitou1",
+    "chaxiang",
+    "zhongmen"
+   ],
+   "pyi": [
+    "txxdzmysdydzjzt1",
+    "cx",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-05",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "中门",
+   "target": "警家",
+   "title": "T出中门 丢警家隔断烟，原地左键直投 (1)",
+   "oneline": "中门→警家，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "verified",
+   "spots": [
+    "中门",
+    "警家"
+   ],
+   "tags": [],
+   "related": [],
+   "pin_targets": {
+    "警家": [
+     0.5119,
+     0.2453
+    ]
+   },
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "checked": "2026-11-25",
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tchuzhongmendiujingjiageduanyanyuandizuojianzhitou1",
+    "zhongmen",
+    "jingjia"
+   ],
+   "pyi": [
+    "tczmdjjgdyydzjzt1",
+    "zm",
+    "jj"
    ]
   },
   {
