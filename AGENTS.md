@@ -13,7 +13,7 @@
 ## 一、定位与硬性约束
 1. **单栏长滚动，不锁竖屏**：竖屏 1440×2560 为基准（栏宽 ≈1200px）；>1440 视口渐进加宽上限 ≈1560px、纯文本块独立行宽上限（图宽文窄）。明确不做的只有横屏双栏（列表+详情）布局——竖屏上瞄点图会挤到看不清。
 2. **图片优先**：一条道具的价值 = 图能让人 3 秒复现。文字只做短标注（oneline + 图上角标），不写长文。
-3. **静态零服务**：双击根目录 `index.html` 必须直接可用（file:// 协议）。不起本地服务器、不引入打包器/框架。
+3. **静态零服务 + 自用可直连（2026-12-02 修订）**：双击根目录 `index.html` 必须直接可用（file:// 协议），**发布包（`pb pack` 产物）严格保持纯静态**——不起服务、不打包器、不框架。**例外仅限自用**：根目录「一键启动.bat」可拉起本机 `tools/pb_app.py`（纯标准库、只听 127.0.0.1、token 鉴权、路径白名单）替浏览器写盘，用于免掉每次重启后的文件夹授权。该服务**绝不进入发布包**，朋友版体验不变。
 4. **零第三方依赖**：Python 工具只用标准库；查看器只用原生 HTML/CSS/JS。
 5. **状态诚实**：每条条目必须有 `status`。没实测过永远是 `draft`（橙），自己进游戏复现过才能 `verified`（绿）。
 6. **素材署名**：凡来自视频/网页的图片，`source` 必须记 UP 主/网站与 URL，署名永远保留、不剥离水印。项目非商用，面向 CS2 新手学习交流，可公开分享（2026-10-26 用户定稿：UP 主允许转载）。
@@ -25,12 +25,12 @@
 
 ## 二、目录结构
 ```text
-AGENTS.md  宪法 | README.md  入口 | index.html  查看器（双击即开）| help.html  使用说明 | 同步并打包.bat  使用者唯一入口
+AGENTS.md  宪法 | README.md  入口 | index.html  查看器（双击即开）| help.html  使用说明 | 一键启动.bat  自用「打开即用」（免授权，不入发布包）| 同步并打包.bat  出发布包
 docs/  PROGRESS（台账）DEV UI RECORD BUILD_PLAN PROMPTS CONTENT_IDEAS CHECK-01* iterations/
 data/  maps.json（注册表）+ callouts.json（报点 u/v 0~1）+ glossary.md（术语）+ entries/（条目一 .md 一条）
 tactics/  战术板一 .md 一板 | assets/  radar/ + js/css/ + icons/ + help/（使用手册配图，随 pack 进发布包）
 media/<map>/<id>/  道具截图（固定槽位，见四）——media/ 入 git；文件夹批量录入/（素材池）原图不入 git（2026-10-28 定稿：录完即弃防膨胀，仅 README/占位说明入库）
-tools/  pb.py（单文件 CLI）+ pb.cmd + pin.ahk/pin.bat + pydict.json + harvest.py
+tools/  pb.py（单文件 CLI）+ pb.cmd + pb_app.py（本地直连服务，自用，不入包）+ pin.ahk/pin.bat + pydict.json + harvest.py
 build/ dist/（生成产物，不入 git）| _archive/  归档留底 | simhei.ttf  标注字体
 ```
 
@@ -59,6 +59,7 @@ spots: [跳台, 宫殿巷道]   # 报点关联（对应 callouts.json 的 name�
 ```
 可选字段：`checked`（仅 verified 必填，YYYY-MM-DD 实测日期）、`coords`（getpos 回填）、`related`（条目互链）、`pin_origin` / `pin_target(s)`（图层显示坐标覆写 `[u, v]` 0~1，键=报点名，含空格键须引号）。正文只写 ≤5 行注意事项（缝在哪、什么时候别用）。
 **投法标签由三字段自动组合**，也是卡片必显示的徽章文案：`lmb+stand+jump` →「左键跳投」；`both+shift-w+jump` →「Shift+W·双键·跳投」；`rmb+stand+direct` →「右键轻抛」。lint 校验三字段枚举，禁止自由文本——组合写错等于练错。编辑器/列表/详情的交互行为见 docs/UI.md。
+**素材命名规范（I52，2026-12-02）**：`<阵营> <起点><动词>目标，<投法>`，例 `CT 书房架A连接单向烟，原地左键直投 (1).jpg`。分拣台放图时按此格式自动识别 `side`/`origin`/`target`（报点表 name+search 别名做词典，长词优先；**只填能确定的，拿不准留空**；自动填入的格子显示 ✨/淡黄底提示核对，人工改过的不再覆盖）。规范全文见 docs/RECORD.md 与 help.html。
 ### 3.2 战术板 `tactics/<id>.md`
 ```yaml
 id: dust2-plan-01        # 自动 id：<map去前缀>-plan-<两位序号>

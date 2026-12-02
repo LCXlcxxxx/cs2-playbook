@@ -201,6 +201,9 @@ function sortAddRow() {
     pins: {},    // R3-L12：行内调点（键=目标名 → [u,v]；导入写 pin_targets）
     originPin: null,   // R3-L16：行内调起点（[u,v]；导入写 pin_origin）
     slots: { "1-stand": null, "2-aim": null, "4-result": null },
+    // I52：文件名识别来源字段与人工改过的标记（人工改过就不再被自动覆盖，且去掉黄底）
+    sideAuto: false, originAuto: false, targetAuto: false,
+    sideTouched: false, originTouched: false, targetTouched: false,
   };
   sortAutoId(row);
   sortSt.rows.push(row);
@@ -239,9 +242,10 @@ async function sortPutToSlot(row, slotName, payload) {
   // R3-L13/L14：标题自动读图名 + 关键词抓字段——放 1-stand 站位图且标题为空时，取文件名词干
   // 作标题（IMG_/Screenshot_/截图 类相机命名不导入；手动改过不覆盖），并按词表抓
   // 类型/键位/移动/投掷（词汇表=I27 冷锋字幕校准；命中即覆盖，行内下拉仍可随手改）
+  // I52：同一入口顺带抓阵营/起点/目标（只填能确定的，人工改过的不再覆盖）
   if (slotName === "1-stand" && !String(row.title || "").trim()) {
-    const stem = String(item.name || "").replace(/\.[a-z0-9]+$/i, "").trim();
-    if (stem && !/^(img|screenshot|screen shot|截图|屏幕截图)[-_ \d]*/i.test(stem)) {
+    const stem = nameStemOf(item.name);
+    if (stem) {
       row.title = stem;
       const done = new Set();   // 每字段首个命中生效（数组序=长词优先，蹲跳投不被跳投覆盖）
       for (const [re, field, val] of TITLE_HINTS) {
@@ -249,7 +253,14 @@ async function sortPutToSlot(row, slotName, payload) {
       }
     }
   }
+  // I52：阵营/起点/目标识别（任何槽位都能触发；起点目标只在空着且没手改时填）
+  if (item.name) {
+    sortAutoId(row);   // 地图确定后 id 定型（I24）——先算 id，再识别（识别要按地图取报点表）
+    applyNameGuess(row, item.name);
+  }
   sortAutoId(row);   // 地图确定后 id 定型（I24）
+  // I52：阵营被识别改写后 id 前缀也要跟上（与原下拉改阵营同语义）
+  if (row.sideAuto && !row.idTouched) sortAutoId(row);
 }
 
 // R3-L14：文件名关键词 → 字段（每组按数组序=长词优先，防「跳投」被短词截胡；各字段首个命中生效）
@@ -271,6 +282,178 @@ const TITLE_HINTS = [
   [/燃烧|火/, "type", "molotov"],
   [/高爆|雷/, "type", "he"],
 ];
+
+/* ---------------- I52：从文件名猜阵营/起点/目标 ----------------
+   命名语法（与 docs/RECORD.md、help.html 里的规范一致）：
+      <阵营> <起点><动词/描述><目标>，<投法>
+   例：CT 书房架A连接单向烟，原地左键直投 (1)
+       │  │    └ 目标      └ 投法（TITLE_HINTS 已覆盖）
+       │  └ 起点
+       └ 阵营
+   判定规则（不靠动词词表穷举，靠「目标动词」分界 + 报点出现顺序——实测最稳）：
+     · 报点=该行地图 callouts.json 的 name + search 别名，长词优先、互不重叠；
+     · 找最后一个「纯目标动词」（丢/炸/封/扔/烧…）的位置作为分界：
+         ～ 前：取最后一个报点＝起点（连写的复合地名「沙地卡车」取最精确的「卡车」）
+         ～ 后：取第一个报点＝目标
+     · 没有目标动词（「站一箱后…黄墙」「侧道进楼梯冲A二楼」）：
+         命中 ≥2 个不同报点 → 第一个＝起点、最后一个＝目标（中间路径忽略）
+         命中 1 个报点 → 起点（中文习惯「在哪 → 扔到哪」）
+     · 一个都没有 → 不填。
+   拿不准一律留空（用户 2026-12-02 定稿）；填进去的格子带 auto 标（淡黄底 ✨），
+   人工改过（Touched）后不再被覆盖。 */
+
+// 纯目标动词：出现这些词的后面紧跟报点，说明那个报点是「落点」而不是站位
+const NAME_TARGET_VERBS = ["丢", "炸", "封", "扔", "烧", "打", "盖", "糊", "逼", "压", "控", "清"];
+
+// 常用简称 → 规范报点名（只在目标图确实有该报点时才生效，安全兜底）
+const SPOT_NAME_ALIASES = {
+  "蕉道": "香蕉道", "蕉道中段": "香蕉道", "卷帘门": "香蕉道",
+  "A连": "连接", "A连接": "连接", "B连": "B 连接",
+  "警口": "匪口", "T口": "匪口",
+};
+
+const NAME_SIDE_PATTERNS = [
+  [/^(?:ct|警|防守方|ct方)\b/i, "CT"],
+  [/^(?:t|匪|进攻方|t方)\b/i, "T"],
+  [/^(?:双方|通用|皆可)\b/i, "both"],
+];
+
+// 归一化：去尾号 (1)(2)、去相机名、全半角括号统一、压缩空白
+function nameStemOf(raw) {
+  let s = String(raw || "").replace(/\.[a-z0-9]+$/i, "").trim();
+  if (!s) return "";
+  if (/^(img|screenshot|screen shot|截图|屏幕截图)[-_ \d]*/i.test(s)) return "";
+  s = s.replace(/\(\s*\d+\s*\)\s*$/g, "").replace(/（\s*\d+\s*）\s*$/g, "").trim();   // 尾号 (1)
+  s = s.replace(/[（]/g, "(").replace(/[）]/g, ")");
+  s = s.replace(/[，,、]+/g, "，");   // 分隔符统一为全角逗号（供切投法段）
+  return s.trim();
+}
+
+// 报点词典：{ 归一化词 -> 报点名 }，含 name 与 search 别名 + 常用简称；归一化=去空格/大小写/斜杠
+function nameSpotDict(mapKey) {
+  const dict = new Map();
+  const names = new Set(((allCallouts() || {})[mapKey] || []).map(c => c.name));
+  const put = (word, name) => {
+    const k = String(word || "").replace(/[\s/\-]/g, "").toLowerCase();
+    if (k.length >= 1 && !dict.has(k)) dict.set(k, name);
+  };
+  for (const c of ((allCallouts() || {})[mapKey] || [])) {
+    put(c.name, c.name);
+    for (const a of (c.search || [])) put(a, c.name);
+  }
+  // 常用简称（只在该图确实有规范报点时才加，避免跨图污染）
+  for (const [alias, canon] of Object.entries(SPOT_NAME_ALIASES)) {
+    if (names.has(canon)) put(alias, canon);
+  }
+  return dict;
+}
+
+// 在一段文本里找报点：最长匹配优先、互不重叠；返回 [{start, end, name}]（按出现序）
+function findSpotsInText(text, dict) {
+  const s = String(text || "");
+  const norm = [];
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (/\s/.test(ch)) continue;
+    norm.push([ch.toLowerCase(), i]);   // 保留原下标
+  }
+  const plain = norm.map(x => x[0]).join("");
+  const idx = norm.map(x => x[1]);
+  const hits = [];
+  const used = new Array(plain.length).fill(false);
+  const keys = [...dict.keys()].sort((a, b) => b.length - a.length);   // 长词优先
+  for (const k of keys) {
+    let from = 0;
+    for (;;) {
+      const pos = plain.indexOf(k, from);
+      if (pos < 0) break;
+      from = pos + 1;
+      let free = true;
+      for (let j = pos; j < pos + k.length; j++) if (used[j]) { free = false; break; }
+      if (!free) continue;
+      for (let j = pos; j < pos + k.length; j++) used[j] = true;
+      hits.push({ start: idx[pos], end: idx[pos + k.length - 1] + 1, name: dict.get(k) });
+    }
+  }
+  return hits.sort((a, b) => a.start - b.start);
+}
+
+// 主入口：文件名 → {side, origin, targets, hits:{side,origin,target}, title}
+// 只返回「能确定」的字段；调用方再决定是否写入（人工已改过的字段跳过）
+function guessFromName(rawName, mapKey) {
+  const out = { side: "", origin: "", targets: [], title: "", hits: { side: false, origin: false, target: false } };
+  const stem = nameStemOf(rawName);
+  if (!stem) return out;
+  out.title = stem;
+
+  // ① 阵营：只看开头（避免「B包点」里的 t 之类误命中）
+  for (const [re, val] of NAME_SIDE_PATTERNS) {
+    if (re.test(stem)) { out.side = val; out.hits.side = true; break; }
+  }
+
+  // ② 正文＝去掉阵营前缀与逗号后的投法段（投法段只留 TITLE_HINTS 用，不参与起终点）
+  const body = stem.replace(/^(?:(?:ct|警|防守方|ct方|t|匪|进攻方|t方|双方|通用|皆可)\b[\s、,，]*)/i, "");
+  const main = body.split("，")[0] || body;
+  const dict = nameSpotDict(mapKey);
+  if (!dict.size) return out;
+  const spots = findSpotsInText(main, dict);
+  if (!spots.length) return out;
+
+  // ③ 目标动词分界：取第一个「真正的目标动词」位置（前面紧挨「被/把/在」的例外）
+  let cut = -1;
+  for (let i = 0; i < main.length; i++) {
+    const ch = main[i];
+    if (!NAME_TARGET_VERBS.includes(ch)) continue;
+    if (i > 0 && /[被把在]/.test(main[i - 1])) continue;
+    cut = i + 1;
+    break;
+  }
+  const uniq = [];
+  for (const s of spots) {
+    // 去重：同报点重复出现只算第一个
+    if (!uniq.some(u => u.name === s.name)) uniq.push(s);
+  }
+  if (!uniq.length) return out;
+
+  if (cut >= 0) {
+    const before = uniq.filter(s => s.end <= cut);
+    const after = uniq.filter(s => s.start >= cut);
+    if (before.length) { out.origin = before[before.length - 1].name; out.hits.origin = true; }
+    if (after.length) {
+      // 目标侧同样取「最精确」的那个：连续连写的报点（蕉道匪口 / 沙地卡车）取最后一个
+      let pick = after[0];
+      for (let i = 1; i < after.length; i++) {
+        if (after[i].start <= after[i - 1].end + 1) pick = after[i];
+        else break;
+      }
+      out.targets = [pick.name]; out.hits.target = true;
+    }
+  }
+  // 分界只带来一半结果，或压根没有目标动词 → 按出现顺序补（第一个起点、最后目标）
+  if (!out.hits.origin && uniq.length) { out.origin = uniq[0].name; out.hits.origin = true; }
+  if (!out.hits.target && uniq.length >= 2) {
+    const last = uniq[uniq.length - 1].name;
+    if (last !== out.origin) { out.targets = [last]; out.hits.target = true; }
+  }
+  return out;
+}
+
+// 把识别结果写进行（只覆盖「空着或从未手改」的格子）；返回本次填入的字段名列表
+function applyNameGuess(row, rawName) {
+  const { map } = sortRowMap(row);
+  if (!map) return [];   // 地图未定 → 报点表无从取，先留空（放入图后地图定型会再跑一次）
+  const g = guessFromName(rawName, map);
+  const filled = [];
+  if (g.hits.side && !row.sideTouched) { row.side = g.side; row.sideAuto = true; filled.push("side"); }
+  if (g.hits.origin && !row.originTouched && !(row.origin || "").trim()) {
+    row.origin = g.origin; row.originAuto = true; filled.push("origin");
+  }
+  if (g.hits.target && !row.targetTouched && !(row.targets || []).length) {
+    row.targets = [...g.targets]; row.targetAuto = true; filled.push("target");
+  }
+  // 标题沿用 R3-L13 语义：只有 1-stand 站位图才定标题（由调用方决定，这里不碰）
+  return filled;
+}
 
 // 一点多用（I30）：已入坑的池图复制一份回素材池（槽内图保留；克隆与原图共享 handle，
 // poolKey 唯一即可无损往返既有归还链路——× 取下/换图/删行按各自 poolKey 原样还原）
@@ -310,7 +493,10 @@ function sortStripRow(row) {
   return { uid: row.uid, title: row.title, origin: row.origin, targets: row.targets, id: row.id,
     idTouched: row.idTouched, adv: row.adv, side: row.side, type: row.type, click: row.click,
     move: row.move, action: row.action, phase: row.phase, verified: row.verified, notes: row.notes,
-    tags: row.tags || [], pins: row.pins || {}, originPin: row.originPin ? [...row.originPin] : null, slots };
+    tags: row.tags || [], pins: row.pins || {}, originPin: row.originPin ? [...row.originPin] : null, slots,
+    // I52：识别标记随草稿一起存（刷新后 ✨ 黄底与「不再覆盖」语义不丢）
+    sideAuto: !!row.sideAuto, originAuto: !!row.originAuto, targetAuto: !!row.targetAuto,
+    sideTouched: !!row.sideTouched, originTouched: !!row.originTouched, targetTouched: !!row.targetTouched };
 }
 
 function saveSortDraftNow() {
@@ -346,6 +532,8 @@ async function restoreSortDraft(draft) {
     row.tags = Array.isArray(row.tags) ? row.tags : [];
     row.pins = (row.pins && typeof row.pins === "object") ? row.pins : {};
     row.originPin = Array.isArray(row.originPin) ? row.originPin : null;
+    row.sideAuto = !!row.sideAuto; row.originAuto = !!row.originAuto; row.targetAuto = !!row.targetAuto;
+    row.sideTouched = !!row.sideTouched; row.originTouched = !!row.originTouched; row.targetTouched = !!row.targetTouched;
     for (const [slot, meta] of Object.entries(dr.slots || {})) {
       if (!meta) continue;
       if (meta.src === "pool" && meta.poolKey && sortSt.pool.has(meta.poolKey)) {
@@ -424,6 +612,22 @@ async function sortAutoGroup(group) {
   }
   drawSortStation();
   toast(`已按序成组 ${full + partial} 行（其中 ${partial} 行缺图）——逐行补起点/目标后导入`);
+}
+
+// I52：对已建好的行「从标题补全」阵营/起点/目标（老行不用重来）。
+// 只补仍空着且没手改的格子；识别不出来的原样保留，最后如实报数。
+function sortGuessAllFromTitle() {
+  let n = 0, done = 0;
+  for (const row of sortSt.rows) {
+    if (!String(row.title || "").trim()) continue;
+    n++;
+    const f = applyNameGuess(row, row.title);
+    if (f.length) { done++; if (f.includes("side") && !row.idTouched) sortAutoId(row); }
+  }
+  drawSortStation();
+  toast(n ? (done ? `已从标题补全 ${done}/${n} 行（自动填入的格子有 ✨ 标记，请核对）`
+                   : "没能从标题里认出起点/目标——可手动点选，或按规范改名后重试")
+           : "还没有填标题的行");
 }
 
 /* ---------------- R3-L1⑤：表头批量设列（▾ 小菜单应用到全表） ---------------- */
@@ -689,7 +893,11 @@ function openBulkMenu(col, anchorBtn) {
     const v = b.dataset.bulkval;
     for (const row of sortSt.rows) {
       if (col === "verified") { if (sortSt.srcMode !== "video") row.verified = v === "true"; }
-      else if (col === "type" || col === "side") { row[col] = v; if (!row.idTouched) row.id = ""; }
+      else if (col === "type" || col === "side") {
+        row[col] = v; if (!row.idTouched) row.id = "";
+        // I52：批量设阵营=人工决定，撤掉「自动识别」标记
+        if (col === "side") { row.sideTouched = true; row.sideAuto = false; }
+      }
       else row[col] = v;
     }
     if (col === "type" || col === "side") for (const row of sortSt.rows) if (!row.idTouched) sortAutoId(row);   // R3-L18：阵营也参与 id 前缀，批量改动同样重算
@@ -969,6 +1177,7 @@ function openSortStation() {
       <div class="sort-problems" id="sort-problems"></div>
       <div class="sort-actions">
         <label class="chk"><input type="checkbox" id="sort-skip-noimg"> 跳过缺图行</label>
+        <button class="editor-btn" id="sort-guess" title="按已填的标题/图名，给所有行补全阵营、起点、目标（只补空着且没手改过的格子，填了的有 ✨ 标记，核对一下即可）">✨ 从标题补全</button>
         <button class="editor-btn" id="sort-add-row">＋ 加行</button>
         <button class="editor-btn primary" id="sort-import">全部导入</button>
       </div>
@@ -1011,6 +1220,7 @@ function openSortStation() {
 
   $("#sort-back", el).addEventListener("click", closeSortStation);
   $("#sort-add-row", el).addEventListener("click", () => { sortAddRow(); drawSortStation(); });
+  $("#sort-guess", el).addEventListener("click", () => sortGuessAllFromTitle());
   $("#sort-skip-noimg", el).addEventListener("change", ev => { sortSt.skipNoImg = ev.target.checked; });
   $("#sort-import", el).addEventListener("click", () => {
     // I44：最后一道兜底——async 异常不再凭空消失
@@ -1130,8 +1340,10 @@ function openSortStation() {
           reusePrev: pick.dataset.mode !== "target" && prevRow?.origin   // R3-L1④：起点选择可一键沿用上一行
             ? { label: prevRow.origin, value: prevRow.origin } : null,
           onDone: res => {
-            if (res.origin) row.origin = res.origin;
-            if (Array.isArray(res.target) && res.target.length) row.targets = res.target;
+            if (res.origin) { row.origin = res.origin; row.originAuto = false; row.originTouched = true; }
+            if (Array.isArray(res.target) && res.target.length) {
+              row.targets = res.target; row.targetAuto = false; row.targetTouched = true;
+            }
             drawSortStation();
           },
           onCancel: () => drawSortStation(),
@@ -1192,7 +1404,11 @@ function openSortStation() {
     if (k === "id") { row.id = t.value.trim().toLowerCase(); row.idTouched = true; }
     else if (k === "verified") row.verified = t.checked;
     else if (k === "tags") row.tags = t.value.split(/[,，、]/).map(s => s.trim()).filter(Boolean);   // R3-L12：行内标签解析
-    else row[k] = t.value;
+    else {
+      row[k] = t.value;
+      // I52：人工动过就撤掉「自动识别」标记，之后不再被文件名覆盖
+      if (k === "side") { row.sideTouched = true; row.sideAuto = false; }
+    }
     if ((k === "type" || k === "side") && !row.idTouched) {   // R3-L18：阵营改动同样即时刷新自动 id（前缀含 side）
       sortAutoId(row);
       const idTag = el.querySelector(`[data-idtag="${row.uid}"]`);
@@ -1304,8 +1520,10 @@ async function sortPreviewAssign(slotName) {
       reusePrev: needOrigin && prevRow?.origin   // R3-L1④：入坑即选点弹窗同样可沿用上一行
         ? { label: prevRow.origin, value: prevRow.origin } : null,
       onDone: res => {
-        if (res.origin) row.origin = res.origin;
-        if (Array.isArray(res.target) && res.target.length) row.targets = res.target;
+        if (res.origin) { row.origin = res.origin; row.originAuto = false; row.originTouched = true; }
+        if (Array.isArray(res.target) && res.target.length) {
+          row.targets = res.target; row.targetAuto = false; row.targetTouched = true;
+        }
         drawSortStation();
         sortPreviewStep(1);   // 内部重渲底栏（行标识随起点/目标更新）
       },
@@ -1447,11 +1665,11 @@ async function drawSortStation() {
         <button class="editor-btn danger mini" data-delrow="${row.uid}" title="删除该行（素材图归还池）">删</button>
       </td>
       <td><input class="cell" data-row="${row.uid}" data-k="title" value="${escapeHtml(row.title)}" placeholder="标题">${idHtml}</td>
-      <td><button class="cell-pick" data-pickrow="${row.uid}" data-mode="origin">${row.origin ? escapeHtml(row.origin) : "＋ 选起点"}</button></td>
-      <td><button class="cell-pick" data-pickrow="${row.uid}" data-mode="target">${row.targets.length ? escapeHtml(row.targets.join("、")) : "＋ 选目标"}</button></td>
+      <td><button class="cell-pick${row.originAuto ? " auto" : ""}" data-pickrow="${row.uid}" data-mode="origin" title="${row.originAuto ? "从文件名自动识别，请核对（不对就点开重选）" : "点开地图选起点"}">${row.origin ? escapeHtml(row.origin) : "＋ 选起点"}</button></td>
+      <td><button class="cell-pick${row.targetAuto ? " auto" : ""}" data-pickrow="${row.uid}" data-mode="target" title="${row.targetAuto ? "从文件名自动识别，请核对（不对就点开重选）" : "点开地图选目标"}">${row.targets.length ? escapeHtml(row.targets.join("、")) : "＋ 选目标"}</button></td>
       <td><button class="cell-pin ${Object.keys(row.pins || {}).length ? "has" : ""}" data-pinrow="${row.uid}"
             title="调整落点显示位（可选）——点开地图，点选目标后点击地图设落点">${Object.keys(row.pins || {}).length ? `📍 ${Object.keys(row.pins).length}` : "＋ 调点"}</button></td>
-      <td>${sortCellSelect(row.side, [["T", "T"], ["CT", "CT"], ["both", "双方"]], "side", row)}</td>
+      <td>${sortCellSelect(row.side, [["T", "T"], ["CT", "CT"], ["both", "双方"]], "side", row)}<span class="cell-auto-mark" ${row.sideAuto ? "" : "hidden"} title="从文件名自动识别，请核对">✨</span></td>
       <td>${sortCellSelect(row.type, [["smoke", "烟"], ["flash", "闪"], ["molotov", "火"], ["he", "雷"]], "type", row)}</td>
       <td>${sortCellSelect(row.click, [["lmb", "左键"], ["rmb", "右键"], ["both", "双键"]], "click", row)}</td>
       <td>${sortCellSelect(row.move, moveChoices([["stand", "原地"], ["crouch", "蹲下"], ["w", "W"], ["walk-step", "W一步"], ["shift", "Shift"], ["shift-w", "Shift+W"], ["run", "跑"]]), "move", row)}</td>
@@ -1464,7 +1682,7 @@ async function drawSortStation() {
     </tr>`;
   }).join("");
   tableEl.innerHTML = `
-    <div class="sort-table-note">id 是道具的文件名，自动生成、不参与搜索/地图选点/钻取，无需填写；起点和目标才是在地图上点选的。点表格里的行选中它，再点素材图放大后按 1/2/4 入坑。</div>
+      <div class="sort-table-note"><b>图片怎么命名</b>：<code>阵营 起点+动词+目标，投法</code> —— 例：<code>CT 书房架A连接单向烟，原地左键直投</code>。阵营写 <code>CT</code>/<code>T</code>，起点和目标用游戏里的报点名；照这个格式起名，放进图坑时阵营/起点/目标会自动填好（带 ✨ 的格子请核对）。<span class="sort-note-sub">id 是文件名，自动生成、不用填；起点和目标也可以直接点开地图选。</span></div>
     <table class="sort-table">
       <thead><tr>
         <th></th><th>标题</th><th>起点</th><th>目标</th><th>落点📍</th>

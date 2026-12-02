@@ -400,6 +400,10 @@ function refreshFilterBand() {
 if (!window.PLAYBOOK) {
   $("#no-data").hidden = false;
 } else {
-  init();
-  bootLightboxZoom();
+  // I53：先探本地直连（桌面快捷方式启动时才有）——成功则接管文件读写、零授权；
+  // 普通双击 index.html 时探不到，行为与改动前完全一致（走浏览器原生授权）。
+  bridgeBoot().catch(() => false).finally(() => {
+    init();
+    bootLightboxZoom();
+  });
 }

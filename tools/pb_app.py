@@ -1,0 +1,379 @@
+# -*- coding: utf-8 -*-
+r"""pb_app.py — 本地桥服务（自用版「打开即用」的核心）。
+
+为什么需要它
+-----------
+双击 index.html 走的是 file:// 协议，浏览器对「网页改硬盘文件」有硬性安全限制：
+每次重启浏览器/电脑，文件夹授权都会过期，必须手动点「允许」。见 pb-sync.js 的
+initRootHandle / initFsHandle（rootPerm/fsStatus 两套旗标在兜这件事）。
+
+本服务的作用：浏览器不再直接碰磁盘，改成 POST 给本机 http://127.0.0.1:<端口>，
+由 Python 直接读写项目目录。于是：
+  · 零授权、零弹窗、开机即用；
+  · 浏览器的覆盖层（I19）照旧是暂存+对账层，只是最终落地由本服务完成；
+  · 发布包（pb pack 的 zip）完全不含本文件，朋友版仍是纯静态。
+
+安全边界（重要）
+----------------
+1. 只监听 127.0.0.1，且校验 Origin 必须是 file://（null）或本机页面。
+2. 所有路径都经 _safe_join 归一化，禁止逃出项目根目录。
+3. 每次启动生成随机 token，写在 <root>/.pb-bridge.json（不入 git），页面从
+   同目录读取……不，file:// 读不到，所以 token 由启动器通过 URL hash 传给页面，
+   页面所有请求带上 X-PB-Token。无 token 的请求一律 403。
+   这挡住「别的网页偷偷往本机服务写文件」（CSRF/端口扫描后滥用）。
+4. 只需要标准库（http.server / json / pathlib），零第三方依赖（宪法 §一.4）。
+
+协议（全部 JSON）
+-----------------
+GET  /api/ping                       -> {ok, root, version, tokenRequired}
+GET  /api/fs/list?path=<相对路径>     -> {entries:[{name, kind:"file"|"directory"}]}
+GET  /api/fs/read?path=<相对路径>     -> 原始字节（Content-Type: application/octet-stream）
+POST /api/fs/write?path=<相对路径>    -> body 原始字节，自动建父目录
+POST /api/fs/mkdir?path=<相对路径>    -> {ok}
+POST /api/fs/remove?path=<相对路径>   -> {ok, existed}（文件或空目录）
+POST /api/fs/rename?from=&to=         -> {ok}
+POST /api/shutdown                    -> {ok}（启动器关窗后调用）
+
+用法
+----
+  python tools\pb_app.py --root "D:\...\CS2"          # 前台（调试用）
+  pythonw tools\pb_app.py --root "..." --idle-exit 30 # 无窗口（启动器调用）
+
+任何时候都不改项目文件内容，只负责搬运字节；写盘语义与 File System Access API
+一致（write 覆盖、create 自动建父目录）。
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import secrets
+import sys
+import threading
+import time
+import urllib.parse
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+VERSION = "1.0"
+PORT_FILE = ".pb-bridge-port"
+TOKEN_FILE = ".pb-bridge-token"
+MAX_BODY = 64 * 1024 * 1024  # 单次写入上限 64MB（GIF 动图可能上 5MB+）
+
+# 允许的相对路径根（这些目录可读写；其余一律拒绝，防止误删源码）
+ALLOWED_PREFIXES = (
+    "data/", "media/", "tactics/", "build/", "文件夹批量录入/",
+)
+
+_CTYPES = {
+    ".json": "application/json",
+    ".md": "text/markdown; charset=utf-8",
+    ".txt": "text/plain; charset=utf-8",
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".webp": "image/webp",
+    ".gif": "image/gif",
+    ".html": "text/html; charset=utf-8",
+    ".js": "text/javascript; charset=utf-8",
+    ".css": "text/css; charset=utf-8",
+}
+
+
+def _log(msg: str) -> None:
+    try:
+        sys.stderr.write(msg + "\n")
+        sys.stderr.flush()
+    except Exception:
+        pass
+
+
+class BridgeState:
+    def __init__(self, root: Path, token: str, idle_exit: int | None):
+        self.root = root.resolve()
+        self.token = token
+        self.idle_exit = idle_exit
+        self.last_hit = time.time()
+        self.stopping = threading.Event()
+
+    def touch(self) -> None:
+        self.last_hit = time.time()
+
+    def normalize(self, rel: str) -> Path:
+        """相对路径 -> 绝对路径；越界或落在禁止区一律 ValueError。"""
+        rel = (rel or "").replace("\\", "/").lstrip("/")
+        # 拒绝 .. 与盘符、UNC
+        if ":" in rel.split("/")[0]:
+            raise ValueError("绝对路径不允许")
+        parts = [p for p in rel.split("/") if p not in ("", ".")]
+        if any(p == ".." for p in parts):
+            raise ValueError("路径不允许越界")
+        target = self.root.joinpath(*parts) if parts else self.root
+        resolved = target.resolve()
+        if resolved != self.root and self.root not in resolved.parents:
+            raise ValueError("路径不在项目目录内")
+        relposix = resolved.relative_to(self.root).as_posix() if resolved != self.root else ""
+        if relposix:
+            ok = any(relposix == p.rstrip("/") or relposix.startswith(p) for p in ALLOWED_PREFIXES)
+            if not ok:
+                raise ValueError(f"路径不在可写白名单内：{relposix}")
+        return resolved
+
+
+class Handler(BaseHTTPRequestHandler):
+    server_version = f"PBApp/{VERSION}"
+    protocol_version = "HTTP/1.1"
+    state: BridgeState = None  # type: ignore[assignment]
+
+    # ---------------- 基础 ----------------
+    def log_message(self, fmt, *args):  # 静默访问日志（无控制台）
+        pass
+
+    def _cors(self) -> None:
+        origin = self.headers.get("Origin")
+        # file:// 页面的 Origin 是字符串 "null"——必须原样回显，否则浏览器按 CORS 拦死
+        if origin and (origin == "null" or origin.startswith(
+                ("file://", "http://127.0.0.1", "http://localhost"))):
+            self.send_header("Access-Control-Allow-Origin", origin)
+        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, X-PB-Token")
+        self.send_header("Access-Control-Max-Age", "600")
+        self.send_header("Vary", "Origin")
+
+    def _origin_ok(self) -> bool:
+        origin = self.headers.get("Origin")
+        if not origin:
+            return True  # 同源导航/直连（curl 调试）
+        return origin == "null" or origin.startswith(("file://", "http://127.0.0.1", "http://localhost"))
+
+    def _token_ok(self) -> bool:
+        if not self.state.token:
+            return True
+        got = self.headers.get("X-PB-Token") or ""
+        return secrets.compare_digest(got, self.state.token)
+
+    def _json(self, code: int, obj: dict) -> None:
+        body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self._cors()
+        self.end_headers()
+        try:
+            self.wfile.write(body)
+        except (BrokenPipeError, ConnectionAbortedError):
+            pass
+
+    def _bytes(self, code: int, body: bytes, ctype: str, extra: dict | None = None) -> None:
+        self.send_response(code)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        self._cors()
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
+        self.end_headers()
+        try:
+            self.wfile.write(body)
+        except (BrokenPipeError, ConnectionAbortedError):
+            pass
+
+    def _query(self) -> dict:
+        parsed = urllib.parse.urlparse(self.path)
+        q = urllib.parse.parse_qs(parsed.query, keep_blank_values=True)
+        out = {k: v[0] for k, v in q.items()}
+        out["__path__"] = parsed.path
+        return out
+
+    # ---------------- 动词 ----------------
+    def do_OPTIONS(self):
+        self.state.touch()
+        if not self._origin_ok():
+            self._json(403, {"ok": False, "error": "origin"})
+            return
+        self.send_response(204)
+        self._cors()
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+
+    def do_GET(self):
+        self.state.touch()
+        if not self._origin_ok() or not self._token_ok():
+            self._json(403, {"ok": False, "error": "forbidden"})
+            return
+        q = self._query()
+        route = q["__path__"]
+        try:
+            if route == "/api/ping":
+                self._json(200, {"ok": True, "root": self.state.root.name,
+                                 "version": VERSION, "tokenRequired": bool(self.state.token)})
+                return
+            if route == "/api/fs/list":
+                p = self.state.normalize(q.get("path", ""))
+                if not p.is_dir():
+                    self._json(404, {"ok": False, "error": "not a directory"})
+                    return
+                entries = []
+                with os.scandir(p) as it:
+                    for e in it:
+                        entries.append({"name": e.name, "kind": "directory" if e.is_dir() else "file"})
+                entries.sort(key=lambda x: x["name"].lower())
+                self._json(200, {"ok": True, "entries": entries})
+                return
+            if route == "/api/fs/read":
+                p = self.state.normalize(q.get("path", ""))
+                if not p.is_file():
+                    self._json(404, {"ok": False, "error": "not found"})
+                    return
+                ctype = _CTYPES.get(p.suffix.lower(), "application/octet-stream")
+                self._bytes(200, p.read_bytes(), ctype)
+                return
+            if route == "/api/fs/stat":
+                p = self.state.normalize(q.get("path", ""))
+                self._json(200, {"ok": True, "exists": p.exists(),
+                                 "kind": ("directory" if p.is_dir() else "file") if p.exists() else None,
+                                 "size": p.stat().st_size if p.is_file() else 0})
+                return
+            if route == "/api/fs/exists":
+                p = self.state.normalize(q.get("path", ""))
+                self._json(200, {"ok": True, "exists": p.exists()})
+                return
+            self._json(404, {"ok": False, "error": "unknown route"})
+        except ValueError as e:
+            self._json(400, {"ok": False, "error": str(e)})
+        except OSError as e:
+            self._json(500, {"ok": False, "error": str(e)})
+
+    def do_POST(self):
+        self.state.touch()
+        if not self._origin_ok() or not self._token_ok():
+            self._json(403, {"ok": False, "error": "forbidden"})
+            return
+        q = self._query()
+        route = q["__path__"]
+        try:
+            if route == "/api/shutdown":
+                self._json(200, {"ok": True})
+                threading.Thread(target=self._stop_soon, daemon=True).start()
+                return
+            if route == "/api/fs/write":
+                n = int(self.headers.get("Content-Length") or 0)
+                if n > MAX_BODY:
+                    self._json(413, {"ok": False, "error": "body too large"})
+                    return
+                data = self.rfile.read(n) if n else b""
+                p = self.state.normalize(q.get("path", ""))
+                p.parent.mkdir(parents=True, exist_ok=True)
+                # 原子写：先写 .tmp 再替换，避免半截文件（写盘中断也不毁旧内容）
+                tmp = p.with_name(p.name + ".pb-tmp")
+                tmp.write_bytes(data)
+                os.replace(tmp, p)
+                self._json(200, {"ok": True, "size": len(data)})
+                return
+            if route == "/api/fs/append":
+                n = int(self.headers.get("Content-Length") or 0)
+                if n > MAX_BODY:
+                    self._json(413, {"ok": False, "error": "body too large"})
+                    return
+                data = self.rfile.read(n) if n else b""
+                p = self.state.normalize(q.get("path", ""))
+                p.parent.mkdir(parents=True, exist_ok=True)
+                with open(p, "ab") as f:
+                    f.write(data)
+                self._json(200, {"ok": True, "size": p.stat().st_size})
+                return
+            if route == "/api/fs/mkdir":
+                p = self.state.normalize(q.get("path", ""))
+                p.mkdir(parents=True, exist_ok=True)
+                self._json(200, {"ok": True})
+                return
+            if route == "/api/fs/remove":
+                p = self.state.normalize(q.get("path", ""))
+                existed = p.exists()
+                if p.is_dir():
+                    try:
+                        p.rmdir()   # 只删空目录，避免误删内容
+                    except OSError:
+                        self._json(409, {"ok": False, "error": "directory not empty"})
+                        return
+                elif p.exists():
+                    p.unlink()
+                self._json(200, {"ok": True, "existed": existed})
+                return
+            if route == "/api/fs/rename":
+                src = self.state.normalize(q.get("from", ""))
+                dst = self.state.normalize(q.get("to", ""))
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                os.replace(src, dst)
+                self._json(200, {"ok": True})
+                return
+            self._json(404, {"ok": False, "error": "unknown route"})
+        except ValueError as e:
+            self._json(400, {"ok": False, "error": str(e)})
+        except OSError as e:
+            self._json(500, {"ok": False, "error": str(e)})
+
+    def _stop_soon(self):
+        time.sleep(0.05)
+        self.state.stopping.set()
+
+
+def _idle_watchdog(state: BridgeState):
+    """无窗口模式下：长时间没人用就自动退出（关窗即退）。"""
+    while not state.stopping.wait(1.0):
+        if state.idle_exit and (time.time() - state.last_hit) > state.idle_exit:
+            _log(f"[pb-app] idle {state.idle_exit}s, exit")
+            state.stopping.set()
+            break
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="CS2 Playbook 本地桥服务")
+    ap.add_argument("--root", required=True, help="项目根目录（含 index.html）")
+    ap.add_argument("--port", type=int, default=0, help="0=随机可用端口")
+    ap.add_argument("--idle-exit", type=int, default=0, help="空闲多少秒自动退出（0=不退出）")
+    ap.add_argument("--token", default="", help="访问令牌（留空=自动生成）")
+    args = ap.parse_args(argv)
+
+    root = Path(args.root).resolve()
+    if not (root / "index.html").exists():
+        _log(f"[pb-app] 不是项目根目录（缺 index.html）：{root}")
+        return 2
+    token = args.token or secrets.token_urlsafe(18)
+
+    state = BridgeState(root, token, args.idle_exit or None)
+    Handler.state = state
+
+    srv = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
+    srv.daemon_threads = True
+    port = srv.server_address[1]
+
+    # 端口/令牌落盘，供启动器与页面读取（.gitignore 已排除 .pb-bridge-*）
+    try:
+        (root / PORT_FILE).write_text(str(port), encoding="utf-8")
+        (root / TOKEN_FILE).write_text(token, encoding="utf-8")
+    except OSError as e:
+        _log(f"[pb-app] 写端口文件失败：{e}")
+
+    _log(f"[pb-app] listening 127.0.0.1:{port} root={root}")
+
+    if state.idle_exit:
+        threading.Thread(target=_idle_watchdog, args=(state,), daemon=True).start()
+
+    try:
+        srv.serve_forever(poll_interval=0.2)
+    finally:
+        try:
+            srv.shutdown()
+        except Exception:
+            pass
+        for f in (PORT_FILE, TOKEN_FILE):
+            try:
+                (root / f).unlink()
+            except OSError:
+                pass
+        _log("[pb-app] stopped")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

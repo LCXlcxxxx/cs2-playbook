@@ -23,7 +23,7 @@
 
 ## 3. 模块边界与并行开发（R1-B 拆分后）
 
-assets/js/ 十文件加载序（index.html 同序，禁 ES module——file:// CORS）：**pb-core → pb-data → pb-filter → pb-sync → pb-list → pb-detail → pb-tactics → pb-editor → pb-sortdesk → app.js**。全部普通 script 共享全局作用域，原函数名未改；`window.PB` 仅作登记（PB.files）与共享 state 宿主（PB.state 指向同一 state 对象，诊断用）。
+assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:// CORS）：**pb-core → pb-data → pb-filter → pb-sync → pb-bridge → pb-list → pb-detail → pb-tactics → pb-editor → pb-sortdesk → app.js**。全部普通 script 共享全局作用域，原函数名未改；`window.PB` 仅作登记（PB.files）与共享 state 宿主（PB.state 指向同一 state 对象，诊断用）。
 
 | 文件 | 行数 | 职责 |
 | --- | --- | --- |
@@ -35,10 +35,32 @@ assets/js/ 十文件加载序（index.html 同序，禁 ES module——file:// C
 | pb-detail.js | ~335 | 翻图面板/entryCard/lightbox |
 | pb-tactics.js | ~935 | 报点地图卡/钻取/💥道具图层/✏️调点/🕒时间轴/tacticCard/jumpToEntry |
 | pb-editor.js | ~1480 | 条目编辑器/选点弹窗/⚙ 设置弹层/战术板编辑器/报点编辑器 |
-| pb-sortdesk.js | ~940 | 录入分拣台全部 |
+| pb-sortdesk.js | ~940 | 录入分拣台全部 + I52 文件名识别（guessFromName/nameSpotDict/applyNameGuess） |
+| pb-bridge.js | ~230 | I53 本地直连层：探测 tools/pb_app.py、虚拟目录句柄（模拟 FS Access API）、顶栏 ⚡ 徽标 |
 | app.js | 334 | init/boot/render 路由壳/全局键盘 onKey |
 
-**并行开发评估**：pb-list / pb-detail / pb-tactics / pb-editor / pb-sortdesk 五个 UI 域文件互不修改对方，可各认领一个并行（跨文件只读引用是安全的）；**pb-core（人人引用的常量与 state）、pb-data（双端对称契约）、pb-sync（被编辑器/列表调用的 I19 引擎）、app.js（render 路由+boot+全局键盘）四个共享文件改动仍需串行**。任何模块新增顶层 const/let 时注意加载序（先定义后执行的只有顶层语句；函数体运行时解析无此限制）。
+**并行开发评估**：pb-list / pb-detail / pb-tactics / pb-editor / pb-sortdesk 五个 UI 域文件互不修改对方，可各认领一个并行（跨文件只读引用是安全的）；**pb-core（人人引用的常量与 state）、pb-data（双端对称契约）、pb-sync（被编辑器/列表调用的 I19 引擎）、pb-bridge（I53 本地直连层，改它会动 rootDirHandle/rootPerm 语义）、app.js（render 路由+boot+全局键盘）五个共享文件改动仍需串行**。任何模块新增顶层 const/let 时注意加载序（先定义后执行的只有顶层语句；函数体运行时解析无此限制）。
+
+### 3.1 本地直连（I53）——文件读写的两条路径
+
+浏览器原生 File System Access API 的授权会在浏览器/电脑重启后失效（这是 Chrome 的硬限制，file:// 下无法规避）。因此项目提供第二条路径：
+
+| | 浏览器授权（默认，双击 index.html） | 本地直连（双击 一键启动.bat） |
+| --- | --- | --- |
+| 启动 | 双击 index.html | 一键启动.bat 拉起 `tools/pb_app.py` + 应用窗口 |
+| 授权 | 每次重启浏览器要重新点「允许」 | 零授权（服务直接读写磁盘） |
+| 地址 | `file:///.../index.html` | `file:///.../index.html#pb-bridge=PORT:TOKEN` |
+| 前端接管 | `rootDirHandle` = 真实 FS 句柄 | `rootDirHandle` = **虚拟句柄**（pb-bridge.js） |
+| 发布包 | 是（朋友版只有这条） | 否（pb_app.py / 一键启动.bat 都不进包） |
+
+实现要点（改这块前必读）：
+- `tools/pb_app.py` 只监听 127.0.0.1，**所有请求校验 `X-PB-Token`**（无 token 403），路径经白名单（`data/ media/ tactics/ build/ 文件夹批量录入/`）+ 归一化，禁止越界；写盘走 `.pb-tmp` 原子替换。
+- 端口与令牌写在 `<root>/.pb-bridge-port` / `.pb-bridge-token`（每次启动重写，`.gitignore` 已排除），启动器把它们塞进 URL hash；`pb-bridge.js` 探测成功后**立即用 history.replaceState 抹掉 hash**，避免截图泄漏。
+- `bridgeAttach()` 把虚拟根句柄赋给 `rootDirHandle`、`rootPerm="ready"`，`fsHandle` 指向 `data/callouts.json` 虚拟句柄、`fsStatus="ready"`——**既有 50 多处调用一行未改**。
+- `autoSyncOnBoot()` 在直连生效时**跳过** `initRootHandle()`，否则会把 rootPerm 打回 none（踩过）。
+- CORS：file:// 页面的 `Origin` 是字符串 `"null"`，服务端必须原样回显（踩过）。
+- 服务空闲 60 秒自退（启动器传 `--idle-exit 60`）；关窗后不用管。
+- 安全边界=本机。若将来要跨机共享，必须重做鉴权（当前 token 只防本机其它页面误用）。
 
 ## 4. 字段收口纪律（R1-C 起）
 
@@ -80,9 +102,12 @@ tools\pb.cmd shots <目录> --id <id> [--dry-run]                       :: 截�
 tools\pb.cmd verify <id> [--broken]   :: CLI 标记实测（网页编辑器可替代）
 tools\pb.cmd migrate-difficulty       :: I51 一次性迁移（难度 1-5 → easy/normal/hard，每文件 .bak，幂等）
 tools\pb.cmd test                     :: R1-A 回归套件（playwright 可选依赖，缺失时优雅跳过）
+tools\pb.cmd report                   :: 内容看板（缺图/draft/套装统计）
+python tools\pb_app.py --root . --port 18777   :: I53 直连服务前台调试（Ctrl+C 停）
 ```
 
-- **回归套件**（tools/tests/）：16 个用例（顶栏过滤/chips/搜索分词/列表分组/收藏/sets 折叠/行渲染/详情/编辑器 mock FS 写盘/三图层/时间轴排序）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
+- **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 47 项；I52 文件名识别 / I53 直连虚拟句柄 / I53E 直连端到端在末尾）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
+- **I53 端到端**在 `tools/tests/bridge_smoke.py`，由 `run_tests.py` 末尾自动调用（会起真服务 + 真 file:// 页面，约 10–20 秒）；也可单独 `python -X utf8 tools\tests\bridge_smoke.py`。
 - 真实 playwright 的 evaluate 在**主世界**（与 IAB 隔离世界相反）——stub 可直接赋值顶层 let（rootPerm/rootDirHandle）；IAB 的 script 注入套路在真实 playwright 不需要。
 
 - `build/report.md`：缺图清单、draft/verified 统计、战术包（sets）统计、拼音索引、问题清单。

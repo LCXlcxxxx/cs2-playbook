@@ -1226,6 +1226,18 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
 }
 .sync-badge:hover { background: #66511f; }
 
+/* I53：本地直连徽标（一键启动的桌面快捷方式启动时出现） */
+.bridge-badge {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #17372a;
+  color: #6ee7a8;
+  border: 1px solid #2f7a54;
+  white-space: nowrap;
+  cursor: default;
+}
+
 /* ---------- 朋友修改包：导入预览（I20） ---------- */
 
 .import-card { width: min(780px, 96vw); }
@@ -1393,6 +1405,13 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
   text-overflow: ellipsis;
 }
 .cell-pick:hover { border-color: var(--accent); }
+/* I52：文件名自动识别的格子——淡黄底+虚线下边框，提示「这是猜的，看一眼」 */
+.cell-pick.auto {
+  background: rgba(255, 214, 102, 0.10);
+  border-color: rgba(255, 214, 102, 0.42);
+  border-bottom-style: dashed;
+}
+.cell-auto-mark { font-size: 11px; color: #ffd666; margin-left: 3px; vertical-align: middle; }
 .editor-btn.mini { padding: 3px 9px; font-size: 13px; }
 
 .slot-box {
@@ -1504,7 +1523,18 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
   font-size: 13px;
   color: var(--text-dim);
   padding: 2px 6px 8px;
+  line-height: 1.75;
 }
+.sort-table-note b { color: var(--text); font-weight: 600; }
+.sort-table-note code {
+  font-size: 12px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  color: #9ecbff;
+}
+.sort-note-sub { display: block; margin-top: 2px; }
 .sort-table tbody tr { cursor: pointer; }
 .sort-table tbody tr.sel td { background: #1c2c42; }
 .sort-table tbody tr.sel td:first-child { box-shadow: inset 3px 0 0 var(--accent); }

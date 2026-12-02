@@ -736,6 +736,10 @@ function openSettings() {
         </span>
       </div>
       <div class="set-row">
+        <div class="set-label">📁 文件保存方式<span class="set-tip">决定你改的东西存在哪、怎么落盘</span></div>
+        <div class="set-tip" id="set-bridge-state"></div>
+      </div>
+      <div class="set-row">
         <span class="pick-row">
           <button type="button" class="editor-btn" id="set-help">📖 使用说明</button>
           <span class="set-tip">怎么用、修改存在哪、常见问题——大白话一页讲清</span>
@@ -833,6 +837,22 @@ function openSettings() {
     localStorage.setItem("pb-show-archived", ev.target.checked ? "1" : "0");
     render();
   });
+  // I53：保存方式一行——本地直连 / 浏览器授权 两种状态说清
+  (function drawSaveMode() {
+    const box = $("#set-bridge-state", ov);
+    if (!box) return;
+    if (typeof PB_BRIDGE !== "undefined" && PB_BRIDGE.available) {
+      box.innerHTML = `<span class="pill-ok" style="color:var(--c-verified)">⚡ 本地直连</span>
+        已直连项目文件夹${PB_BRIDGE.root ? `「${escapeHtml(PB_BRIDGE.root)}」` : ""}——保存直接写回磁盘，不用点任何授权。
+        <br><span class="set-tip">停掉后台服务（关掉窗口后约一分钟）或直接双击 index.html，就会退回下面的浏览器授权方式。</span>`;
+    } else if (rootPerm === "ready") {
+      box.innerHTML = `<span style="color:var(--c-verified)">● 浏览器授权</span>
+        已关联项目文件夹，保存会写回磁盘。<br><span class="set-tip">重启浏览器/电脑后要重新点一次「允许」。想彻底免掉这一步，用项目根目录的「一键启动.bat」打开。</span>`;
+    } else {
+      box.innerHTML = `<span style="color:var(--text-dim)">○ 只存在浏览器里</span>
+        还没关联项目文件夹，改动暂存在本浏览器。<br><span class="set-tip">双击项目根目录的「一键启动.bat」可直接直连项目文件夹（零授权）；或在管理模式点工具栏「关联项目文件夹」。</span>`;
+    }
+  })();
   ov.addEventListener("click", async ev => {
     if (ev.target === ov) { close(); return; }
     const x = ev.target.closest("[data-mx]");

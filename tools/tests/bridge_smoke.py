@@ -1,0 +1,221 @@
+# -*- coding: utf-8 -*-
+r"""bridge_smoke.py — I53 本地直连端到端冒烟（真服务 + 真浏览器）。
+
+与其他用例的区别：run_tests.py 跑的是 http:// 载体下的桩，本文件起**真的**
+tools/pb_app.py，用真实 file:// 页面 + --app 窗口验证「零授权直连」整条链路。
+
+由 tools/tests/run_tests.py 的 main() 在用例跑完后调用（可选：缺 playwright 跳过）。
+也可单独跑：python -X utf8 tools\tests\bridge_smoke.py
+"""
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import socket
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+APP = ROOT / "tools" / "pb_app.py"
+
+
+def _python_exe() -> str:
+    # 用当前解释器（pb test 已确保它存在）；不需要 pythonw
+    return sys.executable
+
+
+def _bridge_params(timeout: float = 25.0):
+    """起服务并返回 (port, token, proc)。"""
+    for f in (".pb-bridge-port", ".pb-bridge-token"):
+        try:
+            (ROOT / f).unlink()
+        except OSError:
+            pass
+    proc = subprocess.Popen(
+        [_python_exe(), "-X", "utf8", str(APP), "--root", str(ROOT), "--idle-exit", "0"],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, cwd=str(ROOT),
+    )
+    port_f = ROOT / ".pb-bridge-port"
+    tok_f = ROOT / ".pb-bridge-token"
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        if port_f.exists() and tok_f.exists():
+            try:
+                port = int(port_f.read_text(encoding="utf-8").strip())
+                token = tok_f.read_text(encoding="utf-8").strip()
+                if port and token:
+                    return port, token, proc
+            except (ValueError, OSError):
+                pass
+        if proc.poll() is not None:
+            break
+        time.sleep(0.15)
+    proc.kill()
+    return None, None, None
+
+
+def _api(port: int, token: str, path: str, data: bytes | None = None, expect_error=False):
+    req = urllib.request.Request(
+        f"http://127.0.0.1:{port}{path}", data=data, headers={"X-PB-Token": token}
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if expect_error:
+            return e.code
+        raise
+
+
+def run() -> tuple[bool, list[str]]:
+    notes: list[str] = []
+    port, token, proc = _bridge_params()
+    if not port:
+        return False, ["服务未启动（端口文件未生成）"]
+    probe_dir = ROOT / "build" / "_bridge_smoke"
+    probe_file = probe_dir / "probe.txt"
+    try:
+        # ---- 1. 服务端 API ----
+        ping = json.loads(_api(port, token, "/api/ping"))
+        if not ping.get("ok"):
+            return False, ["ping 失败"]
+        ents = json.loads(_api(port, token, "/api/fs/list?path=data/entries"))["entries"]
+        if len(ents) < 50:
+            return False, [f"条目列表过少：{len(ents)}"]
+
+        md = _api(port, token, f"/api/fs/read?path={ents[0]['name'] and 'data/entries/' + ents[0]['name']}")
+        if not md:
+            return False, ["读取条目为空"]
+
+        _api(port, token, "/api/fs/write?path=build/_bridge_smoke/probe.txt", b"hello-bridge")
+        back = _api(port, token, "/api/fs/read?path=build/_bridge_smoke/probe.txt")
+        if back != b"hello-bridge":
+            return False, [f"写读往返不一致：{back!r}"]
+        if not probe_file.exists():
+            return False, ["写盘未落到真实磁盘"]
+        _api(port, token, "/api/fs/remove?path=build/_bridge_smoke/probe.txt", b"")
+        if probe_file.exists():
+            return False, ["删除未生效"]
+
+        # 越界 / 白名单外必须拒绝
+        code = _api(port, token, "/api/fs/read?path=../../windows/win.ini", expect_error=True)
+        if code != 400:
+            return False, [f"越界路径应 400，实际 {code}"]
+        code = _api(port, token, "/api/fs/write?path=tools/hacked.py", b"x", expect_error=True)
+        if code != 400:
+            return False, [f"白名单外写应 400，实际 {code}"]
+
+        # 无 token 必须 403
+        req = urllib.request.Request(f"http://127.0.0.1:{port}/api/ping")
+        try:
+            urllib.request.urlopen(req, timeout=10)
+            return False, ["无 token 请求竟被放行"]
+        except urllib.error.HTTPError as e:
+            if e.code != 403:
+                return False, [f"无 token 应 403，实际 {e.code}"]
+
+        # ---- 2. 浏览器端接管 ----
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            notes.append("playwright 缺失，跳过浏览器端验证")
+            return True, notes
+
+        url = f"file:///{str(ROOT).replace(os.sep, '/')}/index.html#pb-bridge={port}:{token}"
+        with tempfile.TemporaryDirectory(prefix="pb_smoke_") as tmp:
+            with sync_playwright() as pw:
+                # 有 Edge 就用真 Chromium（与用户实际打开方式一致），否则用自带内核
+                kw = {"args": ["--no-first-run"]}
+                edge = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
+                if edge.exists():
+                    kw["executable_path"] = str(edge)
+                ctx = pw.chromium.launch_persistent_context(tmp, headless=True, **kw)
+                page = ctx.pages[0] if ctx.pages else ctx.new_page()
+                errs: list[str] = []
+                page.on("pageerror", lambda e: errs.append(str(e)))
+                page.goto(url)
+                page.wait_for_load_state("domcontentloaded")
+                page.wait_for_timeout(2500)
+                st = page.evaluate("""() => ({
+                    available: PB_BRIDGE.available,
+                    rootPerm: rootPerm,
+                    fsStatus: fsStatus,
+                    hasHandle: !!rootDirHandle,
+                    badge: (() => { const b = document.getElementById('bridge-badge');
+                                    return b && !b.hidden ? b.textContent : null; })(),
+                    hash: location.hash,
+                    entries: (window.PLAYBOOK?.entries || []).length,
+                })""")
+                if not st["available"] or st["rootPerm"] != "ready" or st["fsStatus"] != "ready":
+                    ctx.close()
+                    return False, [f"页面未接管：{st}"]
+                if not st["hasHandle"]:
+                    ctx.close()
+                    return False, ["虚拟根句柄未挂上"]
+                if not st["badge"] or "本地直连" not in st["badge"]:
+                    ctx.close()
+                    return False, [f"顶栏徽标未显示：{st['badge']!r}"]
+                if st["hash"]:
+                    ctx.close()
+                    return False, [f"token 未从地址栏抹掉：{st['hash']!r}"]
+                if st["entries"] < 50:
+                    ctx.close()
+                    return False, [f"条目未渲染：{st['entries']}"]
+
+                # 真实读写：目录遍历 + 写盘往返 + 删
+                io = page.evaluate("""async () => {
+                    const dir = await entriesDir(false);
+                    const names = [];
+                    for await (const [n, h] of dir.entries()) if (h.kind === 'file') names.push(n);
+                    const fh = await dir.getFileHandle(names[0]);
+                    const head = (await (await fh.getFile()).text()).slice(0, 20);
+                    const wh = await dir.getFileHandle('_bridge_probe.md', { create: true });
+                    const w = await wh.createWritable();
+                    await w.write('# probe\\n'); await w.close();
+                    const back = await (await (await dir.getFileHandle('_bridge_probe.md')).getFile()).text();
+                    await (await dir.getFileHandle('_bridge_probe.md')).remove();
+                    return { n: names.length, head, back };
+                }""")
+                ctx.close()
+                if io["n"] < 50:
+                    return False, [f"浏览器列目录异常：{io['n']}"]
+                if io["back"] != "# probe\n":
+                    return False, [f"浏览器写盘往返失败：{io['back']!r}"]
+                if (ROOT / "data" / "entries" / "_bridge_probe.md").exists():
+                    return False, ["探针文件未清理"]
+                if errs:
+                    return False, [f"页面报错：{errs[:3]}"]
+
+        notes.append(f"条目 {len(ents)} / 浏览器读写往返 OK")
+        return True, notes
+    finally:
+        if proc and proc.poll() is None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=6)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+        for f in (".pb-bridge-port", ".pb-bridge-token"):
+            try:
+                (ROOT / f).unlink()
+            except OSError:
+                pass
+        shutil.rmtree(probe_dir, ignore_errors=True)
+
+
+def main() -> int:
+    ok, notes = run()
+    for n in notes:
+        print(("  NOTE  " if ok else "  FAIL  ") + n)
+    print("bridge_smoke:", "OK" if ok else "FAIL")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

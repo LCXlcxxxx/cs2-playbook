@@ -668,11 +668,16 @@ async function syncAllPending(silent = false) {
 // 再补写条目（I19：edited/added 写 .md、deleted 删 .md，补齐 I16 只补图片的缺口）
 async function autoSyncOnBoot() {
   try {
-    // I42 修复（用户实测反馈）：boot 时即初始化报点自动保存状态——此前 initFsHandle 只在
-    // 「⚙ 编辑报点」里调用，初始页面 fsStatus 停在 init，顶栏 🔗 按钮要进编辑器才出现。
-    await initFsHandle();
-    refreshTopbarAuth();
-    if (!(await initRootHandle())) return;   // 未关联/需重新授权：保持徽标，等用户手动
+    // I53：本地直连已接管时（桌面快捷方式启动）跳过原生授权探测——否则会把 rootPerm 从
+    // ready 打回 none，虚拟句柄白挂一遍。普通双击 index.html 时 PB_BRIDGE 不存在/不可用，
+    // 下面三行照旧执行，行为与改动前一致。
+    if (typeof PB_BRIDGE === "undefined" || !PB_BRIDGE.available) {
+      // I42 修复（用户实测反馈）：boot 时即初始化报点自动保存状态——此前 initFsHandle 只在
+      // 「⚙ 编辑报点」里调用，初始页面 fsStatus 停在 init，顶栏 🔗 按钮要进编辑器才出现。
+      await initFsHandle();
+      refreshTopbarAuth();
+      if (!(await initRootHandle())) return;   // 未关联/需重新授权：保持徽标，等用户手动
+    }
     await syncAllPending(true);
     const n = await flushPendingEntries();
     const tn = await flushPendingTactics();   // I39：战术板补写

@@ -25,3 +25,8 @@ backups/
 
 # paiduiqi/ 是独立项目（舰长上车排队器，有自己的 .git），不属于 playbook 仓库
 paiduiqi/
+
+# I53：本地桥服务的运行时端口/令牌（每次启动重写，绝不入库）
+.pb-bridge-port
+.pb-bridge-token
+*.pb-tmp

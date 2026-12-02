@@ -8,13 +8,14 @@ move: stand
 action: direct
 origin: A1
 target: 马棚
-title: CT 马棚欺诈烟
+title: CT 马棚欺诈烟 瞄窗户白色左下角
 oneline: A1→马棚，双键直投
 difficulty: normal
 phase: [anti-eco]
 status: draft
 spots: [A1, 马棚]
 tags: [A区]
+sets: []
 related: []
 source:
   kind: self

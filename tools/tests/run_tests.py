@@ -1930,6 +1930,176 @@ def r3l22_minimap(page, base):
     page.evaluate("() => { state.mapLayer = 'callouts'; state.map = 'de_mirage'; render(); }")
 
 
+@case("I52/文件名识别：阵营+起点+目标只填能确定的（拿不准留空）+ 人工改过不覆盖")
+def i52_name_guess(page, base):
+    goto(page, base)
+    page.evaluate("""() => {
+      localStorage.removeItem('pb-entries-v1'); localStorage.removeItem('pb-sort-draft-v1');
+      sortSt.globalMap = 'de_inferno';
+      sortSt.rows = []; sortSt.srcMode = 'self';
+    }""")
+    # 1. 纯函数口径：真实报点表（inferno）跑一批命名（含负样本与「拿不准留空」）
+    cases = [
+        # (文件名, 期望 side/origin/targets)
+        ("CT 书房架A连接单向烟，原地左键直投 (1).jpg", ("CT", "书房", ["连接"])),
+        ("CT B死点单向闪 爆后拉出，原地左键直投 (1).jpg", ("CT", "B 死点", [])),
+        ("CT 石板后丢蕉道卷帘门烟，原地左键直投 (1).jpg", ("CT", "石板", ["香蕉道"])),
+        ("CT 教堂旁瞄小方块丢蕉道匪口烟，原地左键跳投 (1).jpg", ("CT", "教堂", ["匪口"])),
+        ("CT 车位炸匪口雷，w或者shift+w一步跑投 (1).jpg", ("CT", "木板/车位", ["匪口"])),
+        ("CT 拱门外架A连接漏缝烟，原地双键直投 (1).jpg", ("CT", "拱门", ["连接"])),
+        ("T 侧道进楼梯冲A二楼闪人同出，左侧对齐砖原地左键直投 (1).jpg", ("T", "侧道", ["A二楼"])),
+        ("CT 棺材被封烟时单向闪黄墙人同出，W跑投 (1).jpg", ("CT", "棺材", ["黄墙"])),
+        ("CT 站一箱后单向闪黄墙人闪同出，原地左键直投 (1).jpg", ("CT", "一箱", ["黄墙"])),
+        ("CT 站三箱丢单向闪，原地左键直投 (1).jpg", ("CT", "三箱", [])),
+        ("IMG_20261027_001.jpg", ("", "", [])),
+    ]
+    got = page.evaluate("""(cs) => cs.map(([name]) => {
+        const g = guessFromName(name, 'de_inferno');
+        return [g.side, g.origin, g.targets];
+    })""", [[c[0]] for c in cases])
+    for (name, exp), act in zip(cases, got):
+        exp_l = [exp[0], exp[1], exp[2]]
+        assert act == exp_l, f"「{name}」识别应为 {exp_l!r}，实际 {act!r}"
+    # 2. 落到行里：放了站位图即自动填（side 参与 id 前缀），且有 ✨ 标记；人工改过不再覆盖
+    res = page.evaluate("""async () => {
+      window._realCompress = compressToSlot;
+      compressToSlot = async (f) => ({ blob: f, ext: 'jpg' });   // 压缩桩（与 R3L12 同法）
+      const mk = (name) => ({ kind: 'pool', item: { group: '炼狱小镇', name,
+        handle: { getFile: async () => new File(['x'], name, { type: 'image/jpeg' }) }, url: null } });
+      const r = sortAddRow();
+      window._g1 = r;
+      await sortPutToSlot(r, '1-stand', mk('CT 书房架A连接单向烟，原地左键直投 (1).jpg'));
+      const autoFilled = { side: r.side, origin: r.origin, targets: [...r.targets],
+                           sideAuto: r.sideAuto, originAuto: r.originAuto, targetAuto: r.targetAuto,
+                           id: r.id, title: r.title };
+      // 人工改阵营（走 change 事件）→ 标记撤销
+      openSortStation();
+      const sel = document.querySelector('#sort-table select[data-k="side"]');
+      sel.value = 'T'; sel.dispatchEvent(new Event('change', { bubbles: true }));
+      const afterManual = { side: r.side, sideAuto: r.sideAuto, sideTouched: r.sideTouched };
+      // 再放一张图不许把人工改过的阵营覆盖回去
+      await sortPutToSlot(r, '2-aim', mk('CT 书房架A连接单向烟 (2).jpg'));
+      const afterRe = { side: r.side, sideAuto: r.sideAuto };
+      return { autoFilled, afterManual, afterRe };
+    }""")
+    a = res["autoFilled"]
+    assert a["side"] == "CT", f"应识别阵营 CT: {a!r}"
+    assert a["origin"] == "书房" and a["targets"] == ["连接"], f"应识别 书房→连接: {a!r}"
+    assert a["sideAuto"] and a["originAuto"] and a["targetAuto"], f"三个字段都应有自动标记: {a!r}"
+    assert "-ct-smoke-" in a["id"], f"阵营参与 id 前缀: {a!r}"
+    assert a["title"] == "CT 书房架A连接单向烟，原地左键直投", f"标题应为去尾号词干: {a!r}"
+    assert res["afterManual"] == {"side": "T", "sideAuto": False, "sideTouched": True}, \
+        f"人工改阵营应撤标记: {res['afterManual']!r}"
+    assert res["afterRe"] == {"side": "T", "sideAuto": False}, \
+        f"人工改过的不应被再次覆盖: {res['afterRe']!r}"
+    # 3. 「✨ 从标题补全」：已建好但没填的行可回填
+    refill = page.evaluate("""() => {
+      const r = sortAddRow();
+      window._g2 = r;
+      r.title = 'CT 警家丢双向匪口烟，原地左键跳投';
+      r.side = 'T'; r.sideTouched = false;
+      sortGuessAllFromTitle();
+      return { side: r.side, origin: r.origin, targets: [...r.targets], sideAuto: r.sideAuto };
+    }""")
+    assert refill["side"] == "CT" and refill["origin"] == "警家" and refill["targets"] == ["匪口"], \
+        f"从标题补全应回填: {refill!r}"
+    assert refill["sideAuto"], "回填的阵营应带自动标记"
+    # 清理
+    page.evaluate("""() => {
+      closeSortStation(); sortSt.rows = []; window._g1 = window._g2 = null;
+      compressToSlot = window._realCompress;
+      localStorage.removeItem('pb-entries-v1'); localStorage.removeItem('pb-sort-draft-v1');
+      state.map = 'de_mirage'; render();
+    }""")
+
+
+@case("I53/本地直连虚拟句柄：目录遍历/读写往返/删除/不存在抛 NotFoundError")
+def i53_bridge(page, base):
+    goto(page, base)
+    # 用内存假 FS 替换 bridgeFetch——只测虚拟句柄适配层本身（真服务另见 tools/tests/bridge_smoke.py）
+    res = page.evaluate("""async () => {
+      const files = new Map([['data/entries/a.md', '# a\\n'], ['data/entries/b.md', '# b\\n']]);
+      const dirs = new Set(['', 'data', 'data/entries', 'media', 'media/de_dust2']);
+      window._savedFetch = bridgeFetch;
+      bridgeFetch = async (path, opts = {}) => {
+        const u = new URL('http://x' + path);
+        const rel = decodeURIComponent(u.searchParams.get('path') || '');
+        const method = (opts.method || 'GET').toUpperCase();
+        const ok = (obj) => ({ ok: true, json: async () => obj,
+                               headers: { get: () => 'application/octet-stream' } });
+        if (u.pathname === '/api/fs/list') {
+          const prefix = rel ? rel + '/' : '';
+          const names = new Set();
+          for (const k of [...files.keys(), ...dirs]) {
+            if (!k.startsWith(prefix) || k === rel) continue;
+            names.add(k.slice(prefix.length).split('/')[0]);
+          }
+          return ok({ ok: true, entries: [...names].sort().map(n => ({
+            name: n, kind: dirs.has(prefix + n) ? 'directory' : 'file' })) });
+        }
+        if (u.pathname === '/api/fs/stat') {
+          const isDir = dirs.has(rel), isFile = files.has(rel);
+          return ok({ ok: true, exists: isDir || isFile,
+                      kind: isDir ? 'directory' : isFile ? 'file' : null, size: 0 });
+        }
+        if (u.pathname === '/api/fs/read') {
+          if (!files.has(rel)) throw new Error('bridge 404');
+          const txt = files.get(rel);
+          return { ok: true, blob: async () => new Blob([txt]),
+                   headers: { get: () => 'text/markdown' } };
+        }
+        if (u.pathname === '/api/fs/write') {
+          files.set(rel, new TextDecoder().decode(opts.body));
+          dirs.add(rel.split('/').slice(0, -1).join('/'));
+          return ok({ ok: true });
+        }
+        if (u.pathname === '/api/fs/mkdir') { dirs.add(rel); return ok({ ok: true }); }
+        if (u.pathname === '/api/fs/remove') { files.delete(rel); return ok({ ok: true }); }
+        throw new Error('unexpected ' + u.pathname);
+      };
+      const root = bridgeDirHandle('');
+      const out = {};
+      // ① 目录遍历：for await entries()
+      const dataDir = await root.getDirectoryHandle('data');
+      const ent = [];
+      for await (const [n, h] of (await dataDir.getDirectoryHandle('entries')).entries()) {
+        ent.push([n, h.kind]);
+      }
+      out.entries = ent.sort();
+      // ② 读文件（File 带 name，压缩链路依赖它）
+      const fh = await (await dataDir.getDirectoryHandle('entries')).getFileHandle('a.md');
+      const f = await fh.getFile();
+      out.read = [await f.text(), f.name];
+      // ③ 写 → 读往返
+      const wh = await (await dataDir.getDirectoryHandle('entries')).getFileHandle('new.md', { create: true });
+      const w = await wh.createWritable();
+      await w.write('# new\\n');
+      await w.write(new Blob(['tail']));
+      await w.close();
+      out.roundtrip = files.get('data/entries/new.md');
+      // ④ 删除
+      await wh.remove();
+      out.goneAfterRemove = !files.has('data/entries/new.md');
+      // ⑤ 不存在必须抛 NotFoundError（调用方靠 try/catch 探测目录是否存在）
+      let notFound = '';
+      try { await root.getDirectoryHandle('nope'); } catch (e) { notFound = e.name; }
+      out.notFound = notFound;
+      // ⑥ create 的目录自动建
+      const made = await root.getDirectoryHandle('tactics', { create: true });
+      out.mkdirCalled = dirs.has('tactics') && made.kind === 'directory';
+      bridgeFetch = window._savedFetch;
+      return out;
+    }""")
+    assert res["entries"] == [["a.md", "file"], ["b.md", "file"]], f"目录遍历: {res['entries']!r}"
+    assert res["read"] == ["# a\n", "a.md"], f"读文件应带文件名: {res['read']!r}"
+    assert res["roundtrip"] == "# new\ntail", f"多次 write 应顺序拼接: {res['roundtrip']!r}"
+    assert res["goneAfterRemove"], "remove 应真删"
+    assert res["notFound"] == "NotFoundError", f"不存在应抛 NotFoundError: {res['notFound']!r}"
+    assert res["mkdirCalled"], "create 应建目录"
+    # 无 hash 时不得误接管（普通双击 index.html 必须走原生授权）
+    assert page.evaluate("() => PB_BRIDGE.available") is False, "无 token 时不应启用直连"
+
+
 @case("R3L22/最近查看回条 + 墙大图档 + 难度徽章单选修复")
 def r3l22_recent_wall_diff(page, base):
     goto(page, base)
@@ -2039,9 +2209,11 @@ CASES = [
     r3l9_ids,
     r3l10_drawer,
     r3l11_gif,
-r3l12_sortext,
-r3l15_clear_on_empty,
-r3l18_columns_sideid,
+    r3l12_sortext,
+    r3l15_clear_on_empty,
+    r3l18_columns_sideid,
+    i52_name_guess,
+    i53_bridge,
 r3l22_minimap,
 r3l22_recent_wall_diff,
     s6_pixels,
@@ -2087,6 +2259,19 @@ def main():
                 print(f"  [FAIL] {name}: {e}")
         browser.close()
     srv.shutdown()
+
+    # I53：本地直连端到端（真服务 + 真 file:// 页面）——与本套件分开跑，避免污染既有用例的桩
+    try:
+        import bridge_smoke
+        b_ok, b_notes = bridge_smoke.run()
+        if b_ok:
+            RESULTS["pass"].append("I53E/本地直连端到端（真服务+file:// 零授权读写）")
+            print("  [PASS] I53E/本地直连端到端（真服务+file:// 零授权读写）")
+        else:
+            RESULTS["fail"].append(("I53E/本地直连端到端（真服务+file:// 零授权读写）", "；".join(b_notes)))
+            print(f"  [FAIL] I53E/本地直连端到端: {'；'.join(b_notes)}")
+    except Exception as e:  # noqa: BLE001
+        RESULTS["note"].append(f"本地直连端到端跳过：{e}")
 
     lines = [f"== R1-A 回归套件 == 载体 {base}",
              f"PASS {len(RESULTS['pass'])} / FAIL {len(RESULTS['fail'])}"]

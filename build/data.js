@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-11-25T20:36:17",
- "builtAt": "2026-11-25T12:36:17Z",
+ "generated_at": "2026-12-02T21:24:52",
+ "builtAt": "2026-12-02T13:24:52Z",
  "SCHEMA": {
   "entry": [
    {
@@ -4871,7 +4871,7 @@ window.PLAYBOOK = {
    "action": "direct",
    "origin": "A1",
    "target": "马棚",
-   "title": "CT 马棚欺诈烟",
+   "title": "CT 马棚欺诈烟 瞄窗户白色左下角",
    "oneline": "A1→马棚，双键直投",
    "difficulty": "normal",
    "phase": [
@@ -4885,6 +4885,7 @@ window.PLAYBOOK = {
    "tags": [
     "A区"
    ],
+   "sets": [],
    "related": [],
    "source": {
     "kind": "self",
@@ -4911,12 +4912,12 @@ window.PLAYBOOK = {
    "missing": [],
    "notes": "",
    "pyf": [
-    "ctpengyan",
+    "ctpengyanmiaohubaisezuoxiajiao",
     "a1",
     "peng"
    ],
    "pyi": [
-    "ctpy",
+    "ctpymhbszxj",
     "a1",
     "p"
    ]
