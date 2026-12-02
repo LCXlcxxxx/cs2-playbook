@@ -161,9 +161,10 @@ def run() -> tuple[bool, list[str]]:
                 if not st["badge"] or "本地直连" not in st["badge"]:
                     ctx.close()
                     return False, [f"顶栏徽标未显示：{st['badge']!r}"]
-                if st["hash"]:
+                # I53b：hash 里的令牌必须保留——抹掉它 F5 刷新就断链、退回浏览器授权（用户实测反馈）
+                if not st["hash"]:
                     ctx.close()
-                    return False, [f"token 未从地址栏抹掉：{st['hash']!r}"]
+                    return False, ["地址栏令牌被抹掉了（会导致 F5 后要重新授权）"]
                 if st["entries"] < 50:
                     ctx.close()
                     return False, [f"条目未渲染：{st['entries']}"]
@@ -182,17 +183,73 @@ def run() -> tuple[bool, list[str]]:
                     await (await dir.getFileHandle('_bridge_probe.md')).remove();
                     return { n: names.length, head, back };
                 }""")
-                ctx.close()
                 if io["n"] < 50:
+                    ctx.close()
                     return False, [f"浏览器列目录异常：{io['n']}"]
                 if io["back"] != "# probe\n":
+                    ctx.close()
                     return False, [f"浏览器写盘往返失败：{io['back']!r}"]
                 if (ROOT / "data" / "entries" / "_bridge_probe.md").exists():
+                    ctx.close()
                     return False, ["探针文件未清理"]
+
+                # ---- I53b：F5 刷新必须仍然直连（用户实测反馈：刷新后又要求授权）----
+                page.reload(wait_until="domcontentloaded")
+                page.wait_for_timeout(2200)
+                after = page.evaluate("""() => ({
+                    available: PB_BRIDGE.available, rootPerm: rootPerm,
+                    fsStatus: fsStatus, hash: location.hash,
+                })""")
+                if not after["available"] or after["rootPerm"] != "ready" or after["fsStatus"] != "ready":
+                    ctx.close()
+                    return False, [f"F5 刷新后直连丢失（会退回浏览器授权）：{after}"]
+                if not after["hash"]:
+                    ctx.close()
+                    return False, ["F5 后 hash 丢失"]
+
+                # ---- I53b：无 hash 打开时靠 localStorage 配置恢复 ----
+                page.goto(f"file:///{str(ROOT).replace(os.sep, '/')}/index.html")
+                page.wait_for_load_state("domcontentloaded")
+                page.wait_for_timeout(2200)
+                restored = page.evaluate("""() => ({
+                    available: PB_BRIDGE.available, hash: location.hash,
+                    badge: (() => { const b = document.getElementById('bridge-badge');
+                                    return b && !b.hidden ? b.textContent : null; })(),
+                })""")
+                if not restored["available"]:
+                    ctx.close()
+                    return False, [f"无 hash 时应靠本浏览器配置恢复直连：{restored}"]
+                if not restored["hash"]:
+                    ctx.close()
+                    return False, ["恢复后应把 hash 补回来"]
+
+                # ---- I53b：服务停掉后刷新 → 显示可点「重连」，不是静默失败 ----
+                proc.terminate()
+                try:
+                    proc.wait(timeout=6)
+                except subprocess.TimeoutExpired:
+                    proc.kill()
+                page.reload(wait_until="domcontentloaded")
+                page.wait_for_timeout(2200)
+                down = page.evaluate("""() => ({
+                    available: PB_BRIDGE.available,
+                    badge: (() => { const b = document.getElementById('bridge-badge');
+                                    return b && !b.hidden ? b.textContent : null; })(),
+                })""")
+                if down["available"]:
+                    ctx.close()
+                    return False, ["服务已停却仍报直连"]
+                if not down["badge"] or "重连" not in down["badge"]:
+                    ctx.close()
+                    return False, [f"断开后顶栏应显示「重连」：{down['badge']!r}"]
+
                 if errs:
+                    ctx.close()
                     return False, [f"页面报错：{errs[:3]}"]
 
-        notes.append(f"条目 {len(ents)} / 浏览器读写往返 OK")
+                ctx.close()
+
+        notes.append(f"条目 {len(ents)} / 浏览器读写往返 + F5 续连 + 断线可重连 OK")
         return True, notes
     finally:
         if proc and proc.poll() is None:

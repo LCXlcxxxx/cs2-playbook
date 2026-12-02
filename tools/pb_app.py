@@ -55,9 +55,10 @@ import urllib.parse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-VERSION = "1.0"
+VERSION = "1.1"
 PORT_FILE = ".pb-bridge-port"
 TOKEN_FILE = ".pb-bridge-token"
+DEFAULT_PORT = 18123          # 固定端口：F5/重新打开都能找到同一个服务，不必重新授权
 MAX_BODY = 64 * 1024 * 1024  # 单次写入上限 64MB（GIF 动图可能上 5MB+）
 
 # 允许的相对路径根（这些目录可读写；其余一律拒绝，防止误删源码）
@@ -326,31 +327,79 @@ def _idle_watchdog(state: BridgeState):
             break
 
 
+class _SingleInstanceServer(ThreadingHTTPServer):
+    """禁止 SO_REUSEADDR：Windows 上它允许两个进程绑同一端口，
+    用户重复双击「一键启动」就会出现两个服务抢写同一批文件。关掉后第二个实例
+    会直接 BindError 退出（下面的逻辑当作「已在运行」静默处理）。"""
+    allow_reuse_address = False
+
+
+def _instance_alive(port: int) -> bool:
+    """探一下该端口上是否已经有我们的服务在跑（任何 HTTP 应答都算活着）。"""
+    import http.client
+    try:
+        conn = http.client.HTTPConnection("127.0.0.1", port, timeout=1.5)
+        conn.request("GET", "/api/ping", headers={"Origin": "null"})
+        resp = conn.getresponse()
+        resp.read(400)
+        conn.close()
+        return resp.status in (200, 403)
+    except OSError:
+        return False
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="CS2 Playbook 本地桥服务")
     ap.add_argument("--root", required=True, help="项目根目录（含 index.html）")
-    ap.add_argument("--port", type=int, default=0, help="0=随机可用端口")
+    ap.add_argument("--port", type=int, default=DEFAULT_PORT, help=f"监听端口（默认 {DEFAULT_PORT}；0=随机）")
     ap.add_argument("--idle-exit", type=int, default=0, help="空闲多少秒自动退出（0=不退出）")
-    ap.add_argument("--token", default="", help="访问令牌（留空=自动生成）")
+    ap.add_argument("--token", default="", help="访问令牌（留空=沿用 .pb-bridge-token，没有则新建）")
     args = ap.parse_args(argv)
 
     root = Path(args.root).resolve()
     if not (root / "index.html").exists():
         _log(f"[pb-app] 不是项目根目录（缺 index.html）：{root}")
         return 2
-    token = args.token or secrets.token_urlsafe(18)
+
+    # 令牌稳定化（I53b）：优先用 --token，其次沿用上次的 .pb-bridge-token。
+    # 令牌每次启动都换的话，页面 F5 刷新后手里的旧令牌就失效了，只能退回浏览器授权；
+    # 固定令牌 + 固定端口 = 刷新、重开窗口都能直接接上同一个服务。
+    token = args.token
+    tok_path = root / TOKEN_FILE
+    if not token:
+        try:
+            token = tok_path.read_text(encoding="utf-8").strip()
+        except OSError:
+            token = ""
+    if not token:
+        token = secrets.token_urlsafe(18)
 
     state = BridgeState(root, token, args.idle_exit or None)
     Handler.state = state
 
-    srv = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
+    # 单实例（I53b）：端口已被自己占用 → 说明已经有一个在跑，补写端口文件后静默退出。
+    # 启动器会先删端口文件再来等它，所以这里必须补回去，否则窗口开不出来。
+    if args.port and _instance_alive(args.port):
+        _log(f"[pb-app] port {args.port} already serving; reuse running instance")
+        try:
+            (root / PORT_FILE).write_text(str(args.port), encoding="utf-8")
+            tok_path.write_text(token, encoding="utf-8")
+        except OSError:
+            pass
+        return 0
+
+    try:
+        srv = _SingleInstanceServer(("127.0.0.1", args.port), Handler)
+    except OSError as e:
+        _log(f"[pb-app] cannot bind 127.0.0.1:{args.port} ({e})")
+        return 1
     srv.daemon_threads = True
     port = srv.server_address[1]
 
     # 端口/令牌落盘，供启动器与页面读取（.gitignore 已排除 .pb-bridge-*）
     try:
         (root / PORT_FILE).write_text(str(port), encoding="utf-8")
-        (root / TOKEN_FILE).write_text(token, encoding="utf-8")
+        tok_path.write_text(token, encoding="utf-8")
     except OSError as e:
         _log(f"[pb-app] 写端口文件失败：{e}")
 
@@ -366,11 +415,12 @@ def main(argv=None) -> int:
             srv.shutdown()
         except Exception:
             pass
-        for f in (PORT_FILE, TOKEN_FILE):
-            try:
-                (root / f).unlink()
-            except OSError:
-                pass
+        # 端口文件删掉（下个实例会重写）；令牌文件**保留**——它是稳定令牌的载体，
+        # 删了下次启动就会换新令牌，页面又得重新认一次。
+        try:
+            (root / PORT_FILE).unlink()
+        except OSError:
+            pass
         _log("[pb-app] stopped")
     return 0
 

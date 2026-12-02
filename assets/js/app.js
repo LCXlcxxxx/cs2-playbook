@@ -405,5 +405,6 @@ if (!window.PLAYBOOK) {
   bridgeBoot().catch(() => false).finally(() => {
     init();
     bootLightboxZoom();
+    try { bridgeBadgeInit(); } catch { /* bridge 未加载（朋友版）时忽略 */ }
   });
 }

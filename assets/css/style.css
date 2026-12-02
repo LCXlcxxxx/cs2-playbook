@@ -1235,7 +1235,13 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
   color: #6ee7a8;
   border: 1px solid #2f7a54;
   white-space: nowrap;
-  cursor: default;
+  cursor: pointer;
+}
+/* I53b：连接断开时变琥珀色，提示可点重连 */
+.bridge-badge.off {
+  background: #3a2c12;
+  color: #ffcf70;
+  border-color: #8a6a24;
 }
 
 /* ---------- 朋友修改包：导入预览（I20） ---------- */

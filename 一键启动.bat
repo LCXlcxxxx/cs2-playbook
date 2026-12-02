@@ -24,29 +24,52 @@ if not defined PYW (
   exit /b 1
 )
 
+rem Cleanup: only drop the port file. The token file is KEPT on purpose -
+rem it is the stable secret, so that F5 refresh / reopening the window can
+rem reconnect to the same service instead of falling back to browser auth.
 if exist "%ROOT%\.pb-bridge-port" del /q "%ROOT%\.pb-bridge-port" >nul 2>&1
-if exist "%ROOT%\.pb-bridge-token" del /q "%ROOT%\.pb-bridge-token" >nul 2>&1
 
-start "" "%PYW%" "%ROOT%\tools\pb_app.py" --root "%ROOT%" --idle-exit 60
+rem Start the service. If one is already listening on the fixed port, pb_app.py
+rem exits quietly and we just reuse the existing port/token files below.
+start "" "%PYW%" "%ROOT%\tools\pb_app.py" --root "%ROOT%" --idle-exit 0
 
 set "PORT="
 set "TOKEN="
-rem wait up to ~10s for the bridge to write its port/token files
-for /l %%i in (1,1,50) do (
-  if not exist "%ROOT%\.pb-bridge-port" ping -n 1 -w 200 127.0.0.1 >nul
-)
-if exist "%ROOT%\.pb-bridge-port" (
-  set /p PORT=<"%ROOT%\.pb-bridge-port"
-)
-if exist "%ROOT%\.pb-bridge-token" (
-  set /p TOKEN=<"%ROOT%\.pb-bridge-token"
-)
+rem Wait for the bridge to write its port file (up to ~15s), then read it.
+rem Plain goto-loop: no delayed expansion, no set /p inside a block
+rem (that combination silently yields empty values under cmd.exe).
+set "_wait=0"
+:wait_port
+if exist "%ROOT%\.pb-bridge-port" goto have_port
+set /a _wait+=1
+if %_wait% GEQ 60 goto no_port
+rem 250ms per iteration (ping gives us a sleep; its output is discarded)
+ping -n 2 -w 250 127.0.0.1 >nul 2>&1
+goto wait_port
 
-if not defined PORT (
-  echo [ERR] Bridge service did not start. Check Python install.
-  pause
-  exit /b 1
-)
+:have_port
+rem file may still be flushing - retry the read a few times
+set "_read=0"
+:read_port
+set /p PORT=<"%ROOT%\.pb-bridge-port"
+if defined PORT goto read_token
+set /a _read+=1
+if %_read% GEQ 20 goto no_port
+ping -n 2 -w 250 127.0.0.1 >nul 2>&1
+goto read_port
+
+:read_token
+if exist "%ROOT%\.pb-bridge-token" set /p TOKEN=<"%ROOT%\.pb-bridge-token"
+if not defined TOKEN goto no_port
+goto launch
+
+:no_port
+echo [ERR] Bridge service did not start. Check Python install.
+echo       Python 3.10+ is required (winget install Python.Python.3.12).
+pause
+exit /b 1
+
+:launch
 
 set "BROWSER="
 if exist "%ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe" set "BROWSER=%ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe"

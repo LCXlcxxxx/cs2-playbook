@@ -55,12 +55,19 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 
 实现要点（改这块前必读）：
 - `tools/pb_app.py` 只监听 127.0.0.1，**所有请求校验 `X-PB-Token`**（无 token 403），路径经白名单（`data/ media/ tactics/ build/ 文件夹批量录入/`）+ 归一化，禁止越界；写盘走 `.pb-tmp` 原子替换。
-- 端口与令牌写在 `<root>/.pb-bridge-port` / `.pb-bridge-token`（每次启动重写，`.gitignore` 已排除），启动器把它们塞进 URL hash；`pb-bridge.js` 探测成功后**立即用 history.replaceState 抹掉 hash**，避免截图泄漏。
+- **单实例 + 稳定令牌（I53b，用户实测「F5 刷新又要授权」后修的）**：
+  - 端口固定 **18123**（`DEFAULT_PORT`），`_SingleInstanceServer.allow_reuse_address = False`——否则 Windows 会允许两个进程绑同一端口，重复双击启动器就会出现两个服务抢写文件。
+  - 拼端口前先 `_instance_alive()` 探活；已有人跑就只补写端口/令牌文件后静默退出（启动器靠这两个文件开窗）。
+  - 令牌**跨启动复用**：`--token` → 沿用 `.pb-bridge-token` → 都没有才新建。**绝不能在退出时删令牌文件**，否则下个实例换新令牌，页面手里那份就作废了。
+  - 端口文件在退出时删除（每个实例重写即可），令牌文件保留。
+- 端口与令牌写在 `<root>/.pb-bridge-port` / `.pb-bridge-token`（`.gitignore` 已排除），启动器把它们塞进 URL hash（`#pb-bridge=PORT:TOKEN`）。
+- **hash 里的令牌必须保留**（I53b 的关键教训）：早期版本探测成功后 `history.replaceState` 把 hash 抹掉了，结果用户按 F5 就找不到服务、退回浏览器授权。现在保留 hash，另把配置存 `localStorage['pb-bridge-cfg']` 兜底——无 hash 直接打开 index.html 也能靠它恢复并补回 hash。
+- **心跳**：页面每 20 秒 ping 一次，窗口开着服务就不会因空闲退出；连续 3 次失败才判定断开，顶栏 ⚡ 变琥珀色「重连」，点一下 `bridgeReconnect()` 立刻重连。
 - `bridgeAttach()` 把虚拟根句柄赋给 `rootDirHandle`、`rootPerm="ready"`，`fsHandle` 指向 `data/callouts.json` 虚拟句柄、`fsStatus="ready"`——**既有 50 多处调用一行未改**。
 - `autoSyncOnBoot()` 在直连生效时**跳过** `initRootHandle()`，否则会把 rootPerm 打回 none（踩过）。
 - CORS：file:// 页面的 `Origin` 是字符串 `"null"`，服务端必须原样回显（踩过）。
-- 服务空闲 60 秒自退（启动器传 `--idle-exit 60`）；关窗后不用管。
-- 安全边界=本机。若将来要跨机共享，必须重做鉴权（当前 token 只防本机其它页面误用）。
+- 启动器 bat 的等待用**普通 goto 循环 + `set /p`**：`enabledelayedexpansion` 里 `set /p` 赋值的变量在块内用 `if defined` 判断会失效，踩过。
+- 安全边界=本机。若将来要跨机共享，必须重做鉴权（当前令牌只防本机其它页面误用）。
 
 ## 4. 字段收口纪律（R1-C 起）
 

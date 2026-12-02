@@ -21,7 +21,12 @@ const PB_BRIDGE = {
   root: "",          // 服务端报上来的项目目录名
   probing: false,
   lastError: "",
+  hbTimer: null,     // 心跳定时器（防止用户没关窗、服务却因空闲超时退出）
+  hbFails: 0,
 };
+
+// 端口/令牌来源（优先级）：地址栏 hash（启动器写入）→ 本浏览器存储（F5/刷新复用）
+const PB_BRIDGE_CFG_KEY = "pb-bridge-cfg";
 
 // 端口和令牌由启动器写进页面 URL 的 hash（#pb-bridge=PORT:TOKEN），页面只读不猜。
 // 手动打开 index.html 时没有这个 hash → 本层保持不可用，走原生授权。
@@ -30,6 +35,24 @@ function bridgeParseHash() {
   const m = h.match(/pb-bridge=(\d+):([A-Za-z0-9_\-]+)/);
   if (!m) return null;
   return { port: Number(m[1]), token: m[2] };
+}
+
+// 把端口/令牌记在本浏览器：F5、Ctrl+R、同会话重新打开 index.html 都能直接复用，
+// 不必回退到浏览器授权。令牌每次启动都会换，旧值失效会在探测时被清掉。
+function bridgeLoadCfg() {
+  try {
+    const raw = localStorage.getItem(PB_BRIDGE_CFG_KEY);
+    if (!raw) return null;
+    const j = JSON.parse(raw);
+    if (!j || !j.port || !j.token) return null;
+    return { port: Number(j.port), token: String(j.token) };
+  } catch { return null; }
+}
+function bridgeSaveCfg(port, token) {
+  try { localStorage.setItem(PB_BRIDGE_CFG_KEY, JSON.stringify({ port, token })); } catch { /* 隐私模式等忽略 */ }
+}
+function bridgeClearCfg() {
+  try { localStorage.removeItem(PB_BRIDGE_CFG_KEY); } catch { /* 忽略 */ }
 }
 
 async function bridgeFetch(path, opts = {}) {
@@ -45,29 +68,81 @@ async function bridgeFetch(path, opts = {}) {
   return res;
 }
 
-// 探测：hash 里有端口就试一下 /api/ping；成功后置 ready。
+// 探测：hash（启动器新开窗口）→ 本浏览器存的上次配置（F5/刷新）。命中就置 ready。
 async function bridgeProbe() {
-  const cfg = bridgeParseHash();
-  if (!cfg) { PB_BRIDGE.available = false; return false; }
+  const candidates = [];
+  const h = bridgeParseHash();
+  if (h) candidates.push({ ...h, from: "hash" });
+  const saved = bridgeLoadCfg();
+  if (saved && !(h && h.port === saved.port && h.token === saved.token)) {
+    candidates.push({ ...saved, from: "store" });
+  }
+  if (!candidates.length) { PB_BRIDGE.available = false; return false; }
   PB_BRIDGE.probing = true;
-  PB_BRIDGE.base = `http://127.0.0.1:${cfg.port}`;
-  PB_BRIDGE.token = cfg.token;
   try {
-    const res = await bridgeFetch("/api/ping");
-    const j = await res.json();
-    if (!j || !j.ok) throw new Error("ping 返回异常");
-    PB_BRIDGE.available = true;
-    PB_BRIDGE.root = j.root || "";
-    // 把 hash 里的令牌抹掉，避免截图/复制地址时泄漏（探测成功后不再需要）
-    try { history.replaceState(null, "", location.pathname + location.search); } catch { /* file:// 可能不支持 */ }
-    return true;
-  } catch (err) {
+    for (const cfg of candidates) {
+      PB_BRIDGE.base = `http://127.0.0.1:${cfg.port}`;
+      PB_BRIDGE.token = cfg.token;
+      try {
+        const res = await bridgeFetch("/api/ping");
+        const j = await res.json();
+        if (!j || !j.ok) throw new Error("ping 返回异常");
+        PB_BRIDGE.available = true;
+        PB_BRIDGE.root = j.root || "";
+        bridgeSaveCfg(cfg.port, cfg.token);   // 记下来，F5 之后直接复用
+        // 地址栏的令牌**必须保留**：抹掉后按 F5 刷新就找不到服务，会退回浏览器授权。
+        // 这是本机应用窗口（无地址栏显示），令牌只在内存/URL 里，不落对外文件不外发。
+        if (cfg.from === "store") {
+          try { history.replaceState(null, "", `#pb-bridge=${cfg.port}:${cfg.token}`); } catch { /* 忽略 */ }
+        }
+        bridgeHeartbeatStart();
+        return true;
+      } catch (err) {
+        PB_BRIDGE.lastError = String(err?.message || err);
+      }
+    }
+    // 全部候选失败：**不清配置**——端口与令牌现在是稳定的，下次服务起来还能直接接上
     PB_BRIDGE.available = false;
-    PB_BRIDGE.lastError = String(err?.message || err);
     return false;
   } finally {
     PB_BRIDGE.probing = false;
   }
+}
+
+// 心跳（I53b）：只要窗口开着就一直算「有人用」，服务不会因空闲退出；
+// 窗口关掉后没人 ping，服务按 --idle-exit 自己退。连续 3 次失败才认定断开。
+function bridgeHeartbeatStart() {
+  if (PB_BRIDGE.hbTimer) return;
+  PB_BRIDGE.hbFails = 0;
+  PB_BRIDGE.hbTimer = setInterval(async () => {
+    if (!PB_BRIDGE.available) return;
+    try {
+      await bridgeFetch("/api/ping");
+      PB_BRIDGE.hbFails = 0;
+    } catch {
+      PB_BRIDGE.hbFails += 1;
+      if (PB_BRIDGE.hbFails >= 3) {
+        PB_BRIDGE.available = false;
+        refreshBridgeBadge();
+        toast("本地直连已断开——点顶栏 ⚡ 重连，或重新双击「一键启动」");
+      }
+    }
+  }, 20000);
+}
+
+// 断开后手动重连（点顶栏 ⚡）：重新探测一次，成功后立刻恢复写盘能力
+async function bridgeReconnect() {
+  const ok = await bridgeProbe();
+  refreshBridgeBadge();
+  if (ok) {
+    await bridgeAttach();
+    refreshSyncBadge();
+    toast("已重新接上本地服务 ✓ 保存可以直接写盘");
+    render();
+  } else {
+    toast("还没连上——请重新双击「一键启动」，再点这里");
+  }
+  return ok;
 }
 
 /* ---------------- 虚拟目录句柄：模拟 File System Access API 最小面 ---------------- */
@@ -179,15 +254,24 @@ async function bridgeAttach() {
   return true;
 }
 
-// 顶栏状态徽标（I53）：本地直连时显示一颗绿点，鼠标悬停说明「已直连项目文件夹，无需授权」
+// 顶栏状态徽标（I53b）：直连时绿点常显；断开时变琥珀色「⚡ 重连」，点一下立刻重连。
+// 有本地配置（之前连过）就一直显示，方便用户知道当前处于哪种保存方式。
 function refreshBridgeBadge() {
   const box = document.getElementById("bridge-badge");
   if (!box) return;
+  const hasCfg = !!bridgeLoadCfg();
   if (PB_BRIDGE.available) {
     box.hidden = false;
     box.textContent = "⚡ 本地直连";
-    box.title = `已直连项目文件夹${PB_BRIDGE.root ? "：" + PB_BRIDGE.root : ""}——保存直接写回磁盘，无需任何授权`;
+    box.title = `已直连项目文件夹${PB_BRIDGE.root ? "：" + PB_BRIDGE.root : ""}——保存直接写回磁盘，不用授权（点这里可检测连接）`;
     box.classList.add("on");
+    box.classList.remove("off");
+  } else if (hasCfg) {
+    box.hidden = false;
+    box.textContent = "⚡ 重连";
+    box.title = "本地服务没响应（可能已被关掉）——点这里重连，或重新双击「一键启动」";
+    box.classList.add("off");
+    box.classList.remove("on");
   } else {
     box.hidden = true;
   }
@@ -196,9 +280,28 @@ function refreshBridgeBadge() {
 // 启动时尝试接入；返回是否成功（app.js 的 boot 会用）
 async function bridgeBoot() {
   const ok = await bridgeProbe();
-  if (ok) {
-    await bridgeAttach();
-    refreshBridgeBadge();
-  }
+  if (ok) await bridgeAttach();
+  refreshBridgeBadge();   // 连不上但有旧配置时也显示「⚡ 重连」，让用户知道能点
   return ok;
+}
+
+// 徽标点击（I53b）：直连时=自检一次；断开时=重连
+function bridgeBadgeInit() {
+  const box = document.getElementById("bridge-badge");
+  if (!box || box.dataset.bound) return;
+  box.dataset.bound = "1";
+  box.addEventListener("click", async () => {
+    if (PB_BRIDGE.available) {
+      try {
+        await bridgeFetch("/api/ping");
+        toast("本地直连正常 ✓ 保存会直接写回项目文件");
+      } catch {
+        PB_BRIDGE.available = false;
+        refreshBridgeBadge();
+        toast("连接已断——再点一下重连");
+      }
+    } else {
+      await bridgeReconnect();
+    }
+  });
 }
