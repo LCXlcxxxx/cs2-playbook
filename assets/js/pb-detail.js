@@ -396,6 +396,7 @@ function inInputCheck() {
    布局为大图竖排（实战节奏），不复制 entryCard 模板。data 侧零改动，不持久化浏览位置。 */
 const TYPE_SORT = { smoke: 0, flash: 1, molotov: 2, he: 3 };   // 烟→闪→火→雷 投掷类型序
 let runbookLoading = false;   // 图片加载门控：加载完成前不接受下次翻页
+let runbookLoadTimer = null;  // I56：门控超时兜底（布尔值不能挂属性）
 
 function openSetRunbook(name) {
   const items = data.entries
@@ -450,6 +451,8 @@ function closeRunbook() {
   const el = document.getElementById("runbook");
   if (el) { el.hidden = true; el.innerHTML = ""; }
   document.body.style.overflow = "";
+  // I56：把焦点还给页面主体，避免焦点留在已隐藏的按钮上导致键盘失效
+  try { document.activeElement?.blur?.(); } catch { /* 忽略 */ }
 }
 
 function renderRunbook() {
@@ -459,16 +462,36 @@ function renderRunbook() {
   const item = rb.items[rb.idx];
   const pbAnim = state._rbAnim;   // R3-L22：翻卡方向动画（一次性消费）
   state._rbAnim = null;
+  const atStart = rb.idx <= 0;
+  const atEnd = rb.idx >= rb.items.length - 1;
   el.innerHTML = `
     <div class="runbook-head">
       <span class="runbook-src">🚀 ${escapeHtml(rb.name)}</span>
       <span class="runbook-num">${rb.idx + 1} / ${rb.items.length}</span>
     </div>
-    <div class="runbook-body${pbAnim ? ` pb-anim-${pbAnim}` : ""}">${item.type === "card" ? runbookCard(item.entry, item.stepText) : runbookBeat(item.texts)}</div>`;
+    <div class="runbook-body${pbAnim ? ` pb-anim-${pbAnim}` : ""}">${item.type === "card" ? runbookCard(item.entry, item.stepText) : runbookBeat(item.texts)}</div>
+    <div class="runbook-bar">
+      <button type="button" class="pb-rb-btn" data-rb-nav="-1"${atStart ? " disabled" : ""} title="上一颗（K / ←）">‹ 上一颗</button>
+      <span class="pb-rb-hint">J / → 下一颗　·　Esc 退出</span>
+      <button type="button" class="pb-rb-btn" data-rb-nav="1"${atEnd ? " disabled" : ""} title="下一颗（J / →）">下一颗 ›</button>
+      <button type="button" class="pb-rb-btn danger" data-rb-exit title="退出连翻（Esc）">✕ 退出</button>
+    </div>`;
   el.hidden = false;
   document.body.style.overflow = "hidden";
+  el.tabIndex = -1;                       // I56：容器可聚焦，翻页后把焦点收回来
+  el.style.outline = "none";
+  try { el.focus({ preventScroll: true }); } catch { /* 忽略 */ }
+  // I56：底部按钮——此前连翻页纯靠键盘、没有可见控件，用户不知道能翻/能退
+  el.querySelectorAll("[data-rb-nav]").forEach(b => b.addEventListener("click", () => {
+    runbookStep(Number(b.dataset.rbNav));
+  }));
+  el.querySelector("[data-rb-exit]")?.addEventListener("click", () => closeRunbook());
   // 图片加载门控：加载完成才接受下次翻页
+  // I56：加超时兜底——图片路径失效/加载事件不触发时，loading 会永远卡住，
+  // 表现就是「只能看这一张，翻不动」。最多等 2.5 秒，之后强制放行。
   runbookLoading = true;
+  clearTimeout(runbookLoadTimer);
+  runbookLoadTimer = setTimeout(() => { runbookLoading = false; }, 2500);
   const imgs = [...el.querySelectorAll("img")];
   if (!imgs.length) { runbookLoading = false; return; }
   Promise.all(imgs.map(img => img.complete

@@ -681,6 +681,67 @@ def r2b_set_runbook(page, base):
     assert H.mw_count(page, ".pkg-row") >= 1, "来源列表应保留"
 
 
+@case("I56/开战连翻有可见按钮：上一颗/下一颗/退出 + 键盘同效（此前只能盲按键盘）")
+def i56_runbook_controls(page, base):
+    goto(page, base)
+    go_entries(page)
+    page.wait_for_timeout(500)
+    opened = page.evaluate("""() => {
+        const sets = new Set();
+        for (const e of PLAYBOOK.entries) for (const s of (e.sets || [])) sets.add(s);
+        const name = [...sets][0];
+        if (!name) return { error: 'no sets' };
+        openSetRunbook(name);
+        return { total: state.runbook?.items.length };
+    }""")
+    assert not opened.get("error"), opened
+    page.wait_for_timeout(900)
+    ctrl = page.evaluate("""() => ({
+        bar: !!document.querySelector('.runbook-bar'),
+        prev: !!document.querySelector('[data-rb-nav="-1"]'),
+        next: !!document.querySelector('[data-rb-nav="1"]'),
+        exit: !!document.querySelector('[data-rb-exit]'),
+        prevDisabled: document.querySelector('[data-rb-nav="-1"]')?.disabled,
+        hint: document.querySelector('.pb-rb-hint')?.textContent?.trim() || '',
+    })""")
+    assert ctrl["bar"] and ctrl["prev"] and ctrl["next"] and ctrl["exit"], \
+        f"连翻页必须有可见控件（用户实测反馈『卡在一页翻不动』）: {ctrl!r}"
+    assert ctrl["prevDisabled"] is True, "第一张时『上一颗』应禁用"
+    assert "Esc" in ctrl["hint"] and "J" in ctrl["hint"], f"应提示键盘操作: {ctrl!r}"
+    # 点「下一颗」生效
+    page.evaluate("""() => document.querySelector('[data-rb-nav="1"]').click()""")
+    page.wait_for_timeout(700)
+    assert page.evaluate("() => state.runbook?.idx") == 1, "点『下一颗』应翻到第 2 张"
+    assert page.evaluate("() => document.querySelector('.runbook-num').textContent").startswith("2 /"), \
+        "计数应同步为 2 / N"
+    # 点「上一颗」回来
+    page.evaluate("""() => document.querySelector('[data-rb-nav="-1"]').click()""")
+    page.wait_for_timeout(700)
+    assert page.evaluate("() => state.runbook?.idx") == 0, "点『上一颗』应回到第 1 张"
+    # 键盘仍然有效
+    H.doc_press(page, "j")
+    page.wait_for_timeout(700)
+    assert page.evaluate("() => state.runbook?.idx") == 1, "键盘 J 应继续可用"
+    # 点「退出」关闭
+    page.evaluate("""() => document.querySelector('[data-rb-exit]').click()""")
+    page.wait_for_timeout(300)
+    assert page.evaluate("() => state.runbook === null"), "点退出应关闭连翻"
+    assert page.evaluate("() => document.getElementById('runbook').hidden"), "runbook 应隐藏"
+    assert page.evaluate("() => document.body.style.overflow") == "", "退出后应恢复页面滚动"
+    # 门控超时兜底：图片加载不触发也不能永久卡住翻页
+    guard = page.evaluate("""async () => {
+        openSetRunbook(document.querySelector('.runbook-bar') ? 'x' : 'A包爆弹三件套');
+        state.runbook.items[0].entry.images = [{ slot: '1-stand', label: '站位', path: 'media/__missing__.jpg' }];
+        renderRunbook();
+        const blocked = runbookLoading;
+        await new Promise(r => setTimeout(r, 2800));
+        return { blocked, afterTimeout: runbookLoading };
+    }""")
+    assert guard["blocked"] is True and guard["afterTimeout"] is False, \
+        f"图片加载门控应超时兜底放行（否则永远翻不动）: {guard!r}"
+    page.evaluate("""() => { closeRunbook(); state.runbook = null; state.map = 'de_mirage'; render(); }""")
+
+
 @case("R2B/战术板时间轴开战→首张=最早步骤道具")
 def r2b_tactic_runbook(page, base):
     goto(page, base)
@@ -2276,6 +2337,7 @@ CASES = [
     s5_layers, s5_timeline_sort,
     r2a_modes, r2a_badge, r2a_band,
     r2b_set_runbook, r2b_tactic_runbook, r2b_num_keys,
+    i56_runbook_controls,
     r3_i42_archive,
     r3l1_source, r3l1_draft, r3l1_autogroup, r3l1_bulkcol,
     i54_drop_draft_and_map_switch,

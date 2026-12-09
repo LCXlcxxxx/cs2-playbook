@@ -2243,6 +2243,38 @@ min-height 兜底，带图条目不受影响）；无「需要 hidden 被压制�
 .runbook-btn:hover { background: var(--accent); color: #fff; }
 .runbook-tbtn { white-space: nowrap; }
 
+/* I56：连翻底部控制条——此前没有任何可见控件，用户不知道能翻页/能退出 */
+.runbook-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: rgba(18, 23, 31, 0.97);
+  border-top: 1px solid var(--line);
+}
+.pb-rb-btn {
+  font-size: 16px;
+  font-family: inherit;
+  padding: 9px 18px;
+  min-height: 44px;                       /* 副屏/触屏可点 */
+  border-radius: 10px;
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.pb-rb-btn:hover:not(:disabled) { border-color: var(--accent); color: #fff; }
+.pb-rb-btn:disabled { opacity: 0.38; cursor: default; }
+.pb-rb-btn.danger { color: #ff9a9a; border-color: #7a3535; }
+.pb-rb-btn.danger:hover { background: #7a3535; color: #fff; border-color: #7a3535; }
+.pb-rb-hint { font-size: 14px; color: var(--text-dim); }
+
 /* ================= R3-L1：分拣台录入体验 ================= */
 .sort-head .pb-sort-src {
   display: inline-flex;
