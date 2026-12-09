@@ -1039,6 +1039,84 @@ def r3l1_bulkcol(page, base):
 
 # ---------------------------------------------------------------- R3-L2 行三簇 + 缩略图墙
 
+@case("I54/丢弃草稿必须清空表行 + 换地图提示并一键清掉别图的行")
+def i54_drop_draft_and_map_switch(page, base):
+    goto(page, base)
+    # 1. 「丢弃」必须连内存行一起清（原 bug：只删 localStorage，表里旧行还在）
+    page.evaluate("""() => {
+      localStorage.removeItem('pb-sort-draft-v1');
+      closeSortStation();
+      sortSt.rows = []; sortSt.globalMap = 'de_inferno';
+      openSortStation();
+      sortAddRow();
+      sortAddRow();
+      sortSt.rows[0].title = '上次的行A'; sortSt.rows[0].origin = '车库';
+      sortSt.rows[1].title = '上次的行B'; sortSt.rows[1].origin = '书房';
+      drawSortStation();
+      saveSortDraftNow();
+      // 模拟下次进入：内存行清空、只剩草稿
+      sortSt.rows = [];
+      maybeOfferDraftRestore();
+    }""")
+    page.wait_for_timeout(300)
+    assert page.evaluate("() => !!document.getElementById('dr-drop')"), "应弹出草稿恢复提示"
+    page.evaluate("() => document.getElementById('dr-drop').click()")
+    page.wait_for_timeout(400)
+    after = page.evaluate("""() => ({
+      n: sortSt.rows.length,
+      titles: sortSt.rows.map(r => r.title),
+      draft: localStorage.getItem('pb-sort-draft-v1'),
+      inputs: document.querySelectorAll('.sort-table tbody tr').length,
+      draftSuppress: !!sortSt.draftSuppress,
+    })""")
+    assert after["draft"] is None, f"丢弃后草稿应清空: {after!r}"
+    assert after["n"] == 1 and after["titles"] == [""], f"丢弃后应只剩一行空行，实际 {after!r}"
+    assert after["inputs"] == 1, f"表里不应再有旧行，实际 {after['inputs']} 行"
+    # 关键：清空后不能被 drawSortStation 又存回一份草稿
+    page.wait_for_timeout(1200)
+    again = page.evaluate("() => localStorage.getItem('pb-sort-draft-v1')")
+    assert again is None, f"清空后不应又产生草稿（下次还会弹提示）: {again!r}"
+
+    # 2. 换地图：别图的行要被标出来，并给一键清理
+    page.evaluate("""() => {
+      closeSortStation();
+      sortSt.rows = []; sortSt.globalMap = 'de_inferno';
+      openSortStation();
+      const r = sortAddRow();
+      r.title = '炼狱小镇的行'; r.origin = '书房'; r.targets = ['连接']; r.type = 'smoke';
+      r.side = 'CT'; r.slots = { '1-stand': { src: 'pool', group: '炼狱小镇', name: 'a.jpg',
+        blob: new Blob(['x']), ext: 'jpg', url: 'blob:fake', poolKey: '炼狱小镇/a.jpg',
+        poolItem: { group: '炼狱小镇', name: 'a.jpg' } }, '2-aim': null, '4-result': null };
+      sortSt.pool.delete('炼狱小镇/a.jpg');
+      // 切到荒漠迷城
+      const sel = document.getElementById('sort-global-map');
+      sel.value = 'de_mirage'; sel.dispatchEvent(new Event('change', { bubbles: true }));
+    }""")
+    page.wait_for_timeout(500)
+    foreign = page.evaluate("""() => ({
+      problems: [...document.querySelectorAll('.sort-problem.pb-foreign')].map(x => x.textContent),
+      hasClear: !!document.getElementById('sort-clear-foreign'),
+    })""")
+    assert foreign["hasClear"], f"应出现「清掉这 N 行」按钮: {foreign!r}"
+    assert any("炼狱小镇" in t for t in foreign["problems"]), f"应提示行的地图: {foreign!r}"
+
+    page.evaluate("() => document.getElementById('sort-clear-foreign').click()")
+    page.wait_for_timeout(400)
+    cleared = page.evaluate("""() => ({
+      n: sortSt.rows.length,
+      titles: sortSt.rows.map(r => r.title),
+      backToPool: sortSt.pool.has('炼狱小镇/a.jpg'),
+    })""")
+    assert cleared["n"] == 1 and cleared["titles"] == [""], f"应只剩空行: {cleared!r}"
+    assert cleared["backToPool"], f"被清行的池图应归还素材池: {cleared!r}"
+    # 清理
+    page.evaluate("""() => {
+      closeSortStation(); sortSt.rows = [];
+      localStorage.removeItem('pb-sort-draft-v1'); localStorage.setItem('pb-sort-map', 'de_mirage');
+      sortSt.globalMap = 'de_mirage'; state.map = 'de_mirage'; render();
+    }""")
+
+
 @case("R3L2/行三簇：.row-left/.row-mid/.row-right 顺序与元素集合、两段空隙")
 def r3l2_row3cluster(page, base):
     goto(page, base); go_entries(page)
@@ -2200,6 +2278,7 @@ CASES = [
     r2b_set_runbook, r2b_tactic_runbook, r2b_num_keys,
     r3_i42_archive,
     r3l1_source, r3l1_draft, r3l1_autogroup, r3l1_bulkcol,
+    i54_drop_draft_and_map_switch,
     r3l2_row3cluster, r3l2_wall, r3l2_lb,
     r3_compress, r3l3_customchips,
     r3l4_primary,

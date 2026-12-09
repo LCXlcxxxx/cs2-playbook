@@ -30,29 +30,35 @@ def _python_exe() -> str:
     return sys.executable
 
 
+def _free_port() -> int:
+    import socket
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        return s.getsockname()[1]
+
+
 def _bridge_params(timeout: float = 25.0):
-    """起服务并返回 (port, token, proc)。"""
-    for f in (".pb-bridge-port", ".pb-bridge-token"):
-        try:
-            (ROOT / f).unlink()
-        except OSError:
-            pass
+    """起一个**独立的**测试服务并返回 (port, token, proc)。
+
+    I54 修正：不能复用默认端口 18123——用户平时用「一键启动.bat」开着服务时，
+    这里起的新进程会因端口被占而直接退出，随后读到残留的 （旧）端口/令牌文件，
+    请求全 403，用例被静默跳过（等于没测）。改为随机端口 + 显式 --token。
+    """
+    import secrets
+    port = _free_port()
+    token = secrets.token_urlsafe(18)
     proc = subprocess.Popen(
-        [_python_exe(), "-X", "utf8", str(APP), "--root", str(ROOT), "--idle-exit", "0"],
+        [_python_exe(), "-X", "utf8", str(APP), "--root", str(ROOT),
+         "--port", str(port), "--token", token, "--idle-exit", "0"],
         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, cwd=str(ROOT),
     )
-    port_f = ROOT / ".pb-bridge-port"
-    tok_f = ROOT / ".pb-bridge-token"
     deadline = time.time() + timeout
     while time.time() < deadline:
-        if port_f.exists() and tok_f.exists():
-            try:
-                port = int(port_f.read_text(encoding="utf-8").strip())
-                token = tok_f.read_text(encoding="utf-8").strip()
-                if port and token:
-                    return port, token, proc
-            except (ValueError, OSError):
-                pass
+        try:
+            if _api(port, token, "/api/ping"):
+                return port, token, proc
+        except Exception:
+            pass
         if proc.poll() is not None:
             break
         time.sleep(0.15)
@@ -77,7 +83,7 @@ def run() -> tuple[bool, list[str]]:
     notes: list[str] = []
     port, token, proc = _bridge_params()
     if not port:
-        return False, ["服务未启动（端口文件未生成）"]
+        return False, ["测试服务未能启动（可能是 Python 不可用，或端口被占用）"]
     probe_dir = ROOT / "build" / "_bridge_smoke"
     probe_file = probe_dir / "probe.txt"
     try:
@@ -258,7 +264,9 @@ def run() -> tuple[bool, list[str]]:
                 proc.wait(timeout=6)
             except subprocess.TimeoutExpired:
                 proc.kill()
-        for f in (".pb-bridge-port", ".pb-bridge-token"):
+        # 只清测试自己可能留下的临时产物；**不动** .pb-bridge-token（那是用户正常使用的
+        # 稳定令牌，删了下次一键启动就换新的，页面得重新认一次）
+        for f in (".pb-bridge-port",):
             try:
                 (ROOT / f).unlink()
             except OSError:

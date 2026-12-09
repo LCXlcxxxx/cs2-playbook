@@ -2297,6 +2297,9 @@ min-height 兜底，带图条目不受影响）；无「需要 hidden 被压制�
 .pb-bulk-menu .pb-bulk-title { font-size: 12px; color: var(--text-dim); }
 .pb-bulk-menu .editor-btn { width: 100%; }
 .sort-problem.pb-dup { color: var(--c-flash); }
+/* I54：表里混着别的图的行（换了素材范围却还留着上次的行）——琥珀色提示 + 一键清理 */
+.sort-problem.pb-foreign { color: #ffcf70; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sort-problem.pb-foreign .editor-btn.mini { padding: 2px 8px; font-size: 12px; }
 .picker-quick {
   display: flex;
   flex-wrap: wrap;

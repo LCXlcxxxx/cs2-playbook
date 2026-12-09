@@ -500,6 +500,7 @@ function sortStripRow(row) {
 }
 
 function saveSortDraftNow() {
+  if (sortSt.draftSuppress) { sortSt.draftSuppress = false; return; }   // I54：「丢弃」后的那一轮不写回
   try {
     const payload = { savedAt: Date.now(), globalMap: sortSt.globalMap,
       src: { mode: sortSt.srcMode, creator: sortSt.srcCreator, url: sortSt.srcUrl },
@@ -515,7 +516,22 @@ function scheduleSortDraft() {
 
 function clearSortDraft() {
   clearTimeout(sortSt.draftTimer);
+  sortSt.draftSuppress = true;   // I54：本轮回渲别再写回草稿（否则刚清掉又立刻存一份）
   localStorage.removeItem(SORT_DRAFT_KEY);
+}
+
+// I54：把表里的行全部清空（与「丢弃草稿」同语义）——池图归还素材池、释放缩略图 URL。
+// 只清内存行，不动 localStorage（调用方自己决定草稿去留）。
+function sortClearRows() {
+  for (const row of sortSt.rows) {
+    for (const s of Object.values(row.slots || {})) {
+      if (s?.src === "pool" && s.poolKey) sortSt.pool.set(s.poolKey, s.poolItem);   // 归还素材池
+      if (s?.url) URL.revokeObjectURL(s.url);
+    }
+  }
+  sortSt.rows = [];
+  sortSt.selectedUid = null;
+  sortSt.preview = null;
 }
 
 function sortRowsEmpty() {
@@ -589,7 +605,16 @@ function maybeOfferDraftRestore() {
     </div></div>`;
   document.body.appendChild(ovEl);
   $("#dr-keep", ovEl).addEventListener("click", () => { ovEl.remove(); restoreSortDraft(draft); });
-  $("#dr-drop", ovEl).addEventListener("click", () => { ovEl.remove(); clearSortDraft(); });
+  // I54：丢弃＝彻底不要这批——必须连内存里的行一起清（原实现只删了 localStorage，
+  // 表里上次的行还留着，用户以为「丢弃」了却还看到旧条目）
+  $("#dr-drop", ovEl).addEventListener("click", () => {
+    ovEl.remove();
+    clearSortDraft();
+    sortClearRows();
+    if (!sortSt.rows.length) sortAddRow();
+    drawSortStation();
+    toast("已丢弃上次的草稿，表格已清空——可以从当前地图的素材重新开始");
+  });
   ovEl.addEventListener("click", ev => { if (ev.target === ovEl) { ovEl.remove(); } });
 }
 
@@ -1198,10 +1223,24 @@ function openSortStation() {
     mapOrder().filter(m => data.maps[m].radar_exists)
       .map(m => `<option value="${m}" ${m === sortSt.globalMap ? "selected" : ""}>${data.maps[m].cn || m}</option>`).join("");
   mapSel.addEventListener("change", () => {
+    const prevMap = sortSt.globalMap;
     sortSt.globalMap = mapSel.value;
     localStorage.setItem("pb-sort-map", mapSel.value);
     for (const row of sortSt.rows) if (!row.idTouched) { row.id = ""; sortAutoId(row); }
     drawSortStation();
+    // I54：换地图时表里还留着上个地图的行——主动问一句，别让人误以为整表都跟着换了
+    if (prevMap && sortSt.globalMap && prevMap !== sortSt.globalMap) {
+      const curCn = data.maps[sortSt.globalMap]?.cn || sortSt.globalMap;
+      const prevCn = data.maps[prevMap]?.cn || prevMap;
+      const stale = sortSt.rows.filter(r => {
+        const hasContent = String(r.title || "").trim() || (r.targets || []).length
+          || Object.values(r.slots || {}).some(Boolean);
+        return hasContent && sortRowMap(r).map !== sortSt.globalMap;
+      });
+      if (stale.length) {
+        toast(`${prevCn}的 ${stale.length} 行还留在表里——点问题区「清掉这 ${stale.length} 行」可清空后录${curCn}`);
+      }
+    }
   });
 
   // R3-L1①：本批来源——视频档自动禁「已实测」（全 draft 导入）、UP 主必填
@@ -1723,10 +1762,49 @@ async function drawSortStation() {
     if (libSigs.has(k)) dupLines.push(`「${r.title || r.id}」与已入库条目同图同点位同类型——确认不是重复再导`);
     else if ((rowSigCount.get(k) || 0) > 1) dupLines.push(`「${r.title || r.id}」与表内另一行同图同点位——确认不是重复再导`);
   }
+  // I54：表里混着别的图的行（用户切到荒漠迷城，却还留着上次炼狱小镇的行）——明确提示，
+  // 因为「素材范围」下拉只过滤素材池、不过滤行，容易误以为整张表都换图了
+  const foreignLines = [];
+  let foreignN = 0;
+  if (sortSt.globalMap) {
+    const curCn = data.maps[sortSt.globalMap]?.cn || sortSt.globalMap;
+    for (const r of sortSt.rows) {
+      const rm = sortRowMap(r).map;
+      if (rm === sortSt.globalMap) continue;
+      // 空白行不算「别的图的行」
+      const hasContent = String(r.title || "").trim() || (r.targets || []).length
+        || Object.values(r.slots || {}).some(Boolean);
+      if (!hasContent) continue;
+      foreignN++;
+      const otherCn = rm ? (data.maps[rm]?.cn || rm) : "未定地图";
+      foreignLines.push(`「${r.title || r.id}」属于${otherCn}，不在当前素材范围（${curCn}）里`);
+    }
+  }
   probEl.innerHTML = (lines.length
     ? lines.map(l => `<div class="sort-problem">⚠ ${escapeHtml(l)}</div>`).join("")
     : `<div class="sort-problem ok">✓ 当前行都可以导入</div>`)
-    + dupLines.map(l => `<div class="sort-problem pb-dup">⧉ ${escapeHtml(l)}</div>`).join("");
+    + dupLines.map(l => `<div class="sort-problem pb-dup">⧉ ${escapeHtml(l)}</div>`).join("")
+    + foreignLines.map(l => `<div class="sort-problem pb-foreign">↪ ${escapeHtml(l)}</div>`).join("")
+    + (foreignN ? `<div class="sort-problem pb-foreign"><button type="button" class="editor-btn mini" id="sort-clear-foreign">清掉这 ${foreignN} 行（换图不丢，回到素材池）</button></div>` : "");
+  const clearForeignBtn = $("#sort-clear-foreign", el);
+  if (clearForeignBtn) clearForeignBtn.addEventListener("click", () => {
+    const map = sortSt.globalMap;
+    const keep = [];
+    for (const row of sortSt.rows) {
+      const matches = !map || sortRowMap(row).map === map || Object.values(row.slots || {}).some(
+        s => s?.src === "pool" && sortMapFromGroup(s.group) === map);
+      if (matches) { keep.push(row); continue; }
+      for (const s of Object.values(row.slots || {})) {
+        if (s?.src === "pool" && s.poolKey) sortSt.pool.set(s.poolKey, s.poolItem);   // 归还素材池
+        if (s?.url) URL.revokeObjectURL(s.url);
+      }
+    }
+    sortSt.rows = keep;
+    if (!sortSt.rows.length) sortAddRow();
+    sortSt.selectedUid = null;
+    drawSortStation();
+    toast("已清掉不属于当前地图的行——那些图都回到了素材池");
+  });
   scheduleSortDraft();   // R3-L1②：任何重渲（增删行/入坑/换图）后防抖暂存
 }
 

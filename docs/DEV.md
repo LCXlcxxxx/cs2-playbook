@@ -114,7 +114,7 @@ python tools\pb_app.py --root . --port 18777   :: I53 直连服务前台调试�
 ```
 
 - **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 47 项；I52 文件名识别 / I53 直连虚拟句柄 / I53E 直连端到端在末尾）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
-- **I53 端到端**在 `tools/tests/bridge_smoke.py`，由 `run_tests.py` 末尾自动调用（会起真服务 + 真 file:// 页面，约 10–20 秒）；也可单独 `python -X utf8 tools\tests\bridge_smoke.py`。
+- **I53 端到端**在 `tools/tests/bridge_smoke.py`，由 `run_tests.py` 末尾自动调用（会起真服务 + 真 file:// 页面，约 10–20 秒）；也可单独 `python -X utf8 tools\tests\bridge_smoke.py`。**必须用随机端口 + 显式 `--token` 起测试服务**（I54 教训：复用默认端口时，用户开着一键启动服务会导致新进程端口冲突退出、读到残留旧 token、全部 403 而被静默跳过）；测试也**不许删 `.pb-bridge-token`**（那是用户的稳定令牌）。
 - 真实 playwright 的 evaluate 在**主世界**（与 IAB 隔离世界相反）——stub 可直接赋值顶层 let（rootPerm/rootDirHandle）；IAB 的 script 注入套路在真实 playwright 不需要。
 
 - `build/report.md`：缺图清单、draft/verified 统计、战术包（sets）统计、拼音索引、问题清单。
