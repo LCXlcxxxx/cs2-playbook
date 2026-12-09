@@ -29,8 +29,12 @@ rem it is the stable secret, so that F5 refresh / reopening the window can
 rem reconnect to the same service instead of falling back to browser auth.
 if exist "%ROOT%\.pb-bridge-port" del /q "%ROOT%\.pb-bridge-port" >nul 2>&1
 
-rem Start the service. If one is already listening on the fixed port, pb_app.py
-rem exits quietly and we just reuse the existing port/token files below.
+rem I57: kill any stale bridge process before starting. A wedged instance holding a
+rem different token would otherwise leave the page stuck on "reconnect" forever.
+powershell -NoProfile -Command "Get-CimInstance Win32_Process -Filter \"Name='pythonw.exe' or Name='python.exe'\" | Where-Object { $_.CommandLine -like '*pb_app.py*' } | ForEach-Object { try { Stop-Process -Id $_.ProcessId -Force -ErrorAction Stop } catch { } }" >nul 2>&1
+ping -n 2 -w 250 127.0.0.1 >nul 2>&1
+
+rem Start the service.
 start "" "%PYW%" "%ROOT%\tools\pb_app.py" --root "%ROOT%" --idle-exit 0
 
 set "PORT="

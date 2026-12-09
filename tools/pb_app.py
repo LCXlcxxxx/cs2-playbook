@@ -342,16 +342,25 @@ class _SingleInstanceServer(ThreadingHTTPServer):
     allow_reuse_address = False
 
 
-def _instance_alive(port: int) -> bool:
-    """探一下该端口上是否已经有我们的服务在跑（任何 HTTP 应答都算活着）。"""
+def _instance_alive(port: int, token: str) -> bool:
+    """判断该端口上跑的是不是**同一个令牌的**我们的服务（I57 修）。
+
+    此前只要收到 200/403 就认为「已在运行」并静默退出——但 403 只说明「有个服务在，
+    但令牌不对」。旧实例用着别的令牌、端口被别的程序占着，都会走到这条分支，结果
+    新实例退出、页面拿着文件里的令牌永远 403，只能一直看到「重连」。
+    现在要求**用本次要用的令牌 ping 通**（200）才算同源实例。
+    """
     import http.client
     try:
-        conn = http.client.HTTPConnection("127.0.0.1", port, timeout=1.5)
-        conn.request("GET", "/api/ping", headers={"Origin": "null"})
+        conn = http.client.HTTPConnection("127.0.0.1", port, timeout=2.0)
+        conn.request("GET", "/api/ping",
+                     headers={"Origin": "null", "X-PB-Token": token})
         resp = conn.getresponse()
-        resp.read(400)
+        body = resp.read(400)
         conn.close()
-        return resp.status in (200, 403)
+        if resp.status != 200:
+            return False
+        return b'"ok": true' in body or b'"ok":true' in body
     except OSError:
         return False
 
@@ -385,10 +394,12 @@ def main(argv=None) -> int:
     state = BridgeState(root, token, args.idle_exit or None)
     Handler.state = state
 
-    # 单实例（I53b）：端口已被自己占用 → 说明已经有一个在跑，补写端口文件后静默退出。
-    # 启动器会先删端口文件再来等它，所以这里必须补回去，否则窗口开不出来。
-    if args.port and _instance_alive(args.port):
-        _log(f"[pb-app] port {args.port} already serving; reuse running instance")
+    # 单实例（I53b/I57）：只有**同令牌**的服务在跑才算「已有实例」直接复用。
+    # 若端口被别的进程或旧令牌实例占着（_instance_alive 返回 False），不能静默退出——
+    # 否则页面拿着文件里的令牌永远 403。此时换一个空闲端口起来，并把新端口写盘，
+    # 启动器据此打开窗口即可正常直连。
+    if args.port and _instance_alive(args.port, token):
+        _log(f"[pb-app] port {args.port} already serving with same token; reuse")
         try:
             (root / PORT_FILE).write_text(str(args.port), encoding="utf-8")
             tok_path.write_text(token, encoding="utf-8")
@@ -396,11 +407,20 @@ def main(argv=None) -> int:
             pass
         return 0
 
+    bind_port = args.port
     try:
-        srv = _SingleInstanceServer(("127.0.0.1", args.port), Handler)
+        srv = _SingleInstanceServer(("127.0.0.1", bind_port), Handler)
     except OSError as e:
-        _log(f"[pb-app] cannot bind 127.0.0.1:{args.port} ({e})")
-        return 1
+        if bind_port == 0:
+            _log(f"[pb-app] cannot bind 127.0.0.1:0 ({e})")
+            return 1
+        # 固定端口被占（旧令牌实例/别的程序）→ 退到随机空闲端口，保证服务能起来
+        _log(f"[pb-app] port {bind_port} busy ({e}); falling back to an ephemeral port")
+        try:
+            srv = _SingleInstanceServer(("127.0.0.1", 0), Handler)
+        except OSError as e2:
+            _log(f"[pb-app] cannot bind any port ({e2})")
+            return 1
     srv.daemon_threads = True
     port = srv.server_address[1]
 

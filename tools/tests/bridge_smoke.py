@@ -135,6 +135,22 @@ def run() -> tuple[bool, list[str]]:
         if probe_dir.exists():
             return False, ["recursive 删除后目录应消失"]
 
+        # I57：端口上的服务若是「不同令牌」的旧实例，新进程不能静默复用——
+        # 否则页面永远 403、一直显示「重连」。这里直接验证 _instance_alive 的判定语义。
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("pb_app_mod", str(APP))
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            # 用错误令牌探测：服务活着但令牌不匹配 → 必须返回 False（不能当作可复用实例）
+            if mod._instance_alive(port, "totally-wrong-token"):
+                return False, ["不同令牌的实例不应被判定为可复用（否则新实例静默退出、页面永远 403）"]
+            # 用正确令牌探测：应 True
+            if not mod._instance_alive(port, token):
+                return False, ["同令牌实例应被判定为可复用"]
+        except Exception as e:  # noqa: BLE001
+            return False, [f"单实例探活校验失败：{e}"]
+
         # 无 token 必须 403
         req = urllib.request.Request(f"http://127.0.0.1:{port}/api/ping")
         try:
