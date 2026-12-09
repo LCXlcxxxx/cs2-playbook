@@ -36,8 +36,7 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 | pb-tactics.js | ~935 | 报点地图卡/钻取/💥道具图层/✏️调点/🕒时间轴/tacticCard/jumpToEntry |
 | pb-editor.js | ~1480 | 条目编辑器/选点弹窗/⚙ 设置弹层/战术板编辑器/报点编辑器 |
 | pb-sortdesk.js | ~940 | 录入分拣台全部 + I52 文件名识别（guessFromName/nameSpotDict/applyNameGuess） |
-| pb-bridge.js | ~230 | I53 本地直连层：探测 tools/pb_app.py、虚拟目录句柄（模拟 FS Access API）、顶栏 ⚡ 徽标 |
-| app.js | 334 | init/boot/render 路由壳/全局键盘 onKey |
+| pb-bridge.js | ~230 | I53 本地直连层：探测 tools/pb_app.py、虚拟目录句柄（模拟 FS Access API）、顶栏 ⚡ 徽标 || app.js | 334 | init/boot/render 路由壳/全局键盘 onKey |
 
 **并行开发评估**：pb-list / pb-detail / pb-tactics / pb-editor / pb-sortdesk 五个 UI 域文件互不修改对方，可各认领一个并行（跨文件只读引用是安全的）；**pb-core（人人引用的常量与 state）、pb-data（双端对称契约）、pb-sync（被编辑器/列表调用的 I19 引擎）、pb-bridge（I53 本地直连层，改它会动 rootDirHandle/rootPerm 语义）、app.js（render 路由+boot+全局键盘）五个共享文件改动仍需串行**。任何模块新增顶层 const/let 时注意加载序（先定义后执行的只有顶层语句；函数体运行时解析无此限制）。
 
@@ -45,13 +44,23 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 
 浏览器原生 File System Access API 的授权会在浏览器/电脑重启后失效（这是 Chrome 的硬限制，file:// 下无法规避）。因此项目提供第二条路径：
 
-| | 浏览器授权（默认，双击 index.html） | 本地直连（双击 一键启动.bat） |
+| | 浏览器授权（双击 index.html） | 桌面版 exe（双击 CS2道具速查.exe） |
 | --- | --- | --- |
-| 启动 | 双击 index.html | 一键启动.bat 拉起 `tools/pb_app.py` + 应用窗口 |
-| 授权 | 每次重启浏览器要重新点「允许」 | 零授权（服务直接读写磁盘） |
-| 地址 | `file:///.../index.html` | `file:///.../index.html#pb-bridge=PORT:TOKEN` |
+| 启动 | 双击 index.html | exe → 托盘 GO 图标 + 应用窗口 |
+| 授权 | 每次重启浏览器要重新点「允许」 | **零授权**（服务直接读写磁盘） |
+| 地址 | `file:///.../index.html` | `http://127.0.0.1:PORT/index.html#pb-bridge=PORT:TOKEN` |
+| 关窗口 | 页面结束 | **服务继续**；双击托盘图标重开；右键菜单「退出」才结束 |
 | 前端接管 | `rootDirHandle` = 真实 FS 句柄 | `rootDirHandle` = **虚拟句柄**（pb-bridge.js） |
-| 发布包 | 是（朋友版只有这条） | 否（pb_app.py / 一键启动.bat 都不进包） |
+| 发布包 | 是（纯只读） | 是（I58 起 exe 随包） |
+
+桌面版要点（I58）：
+- 入口 `tools/pb_tray.py`：`Service` 复用 `pb_app.Handler/BridgeState`，`serve_forever` 跑后台线程，主线程 `pystray`。
+- **根目录解析**：打包后从 `sys.executable` 所在目录起，**先看本目录有无 index.html，没有就向上找 3 层**——这样 exe 放项目根或 `dist/` 都能用（踩过：一开始只认 exe 目录，在 dist/ 下就找不到项目）。
+- **http:// 模式**：`pb_app` 新增 `_serve_static`（只读、限项目内、禁目录穿越、不暴露 `.py`/`.pb-*`）；页面走同源请求，不再需要 CORS。
+- 单实例：`find_running()` 读 `.pb-bridge-token` 并 ping 通才认为已有实例，随后只唤起窗口（`bring_to_front`），不起第二个进程。
+- 托盘菜单：打开窗口 / 重新加载 / 打开数据文件夹 / 退出；退出走 `svc.stop()` 再 `os._exit`（否则留下过期端口文件）。
+- 诊断日志写 `build/_tray.log`（`--noconsole` 下看不到异常，靠它排查）。
+- 打包：`python tools\build_exe.py` → `dist\CS2道具速查.exe`（约 15MB，图标由 PIL 现画）。**exe 不入 git**（`.gitignore` 已排除），但 `pb pack` 会把它带进发布包（连同 `data/`、`tactics/`，因为 http 模式需要静态源）。
 
 实现要点（改这块前必读）：
 - `tools/pb_app.py` 只监听 127.0.0.1，**所有请求校验 `X-PB-Token`**（无 token 403），路径经白名单（`data/ media/ tactics/ build/ 文件夹批量录入/`）+ 归一化，禁止越界；写盘走 `.pb-tmp` 原子替换。

@@ -151,6 +151,30 @@ def run() -> tuple[bool, list[str]]:
         except Exception as e:  # noqa: BLE001
             return False, [f"单实例探活校验失败：{e}"]
 
+        # I58：桌面版走 http://127.0.0.1 打开页面（不再是 file://），需要静态文件服务。
+        # 断言：能取到 index.html、能取到 assets/js 脚本、禁止目录穿越、不暴露 .py
+        import urllib.request as _ur
+        def _get(path):
+            try:
+                req = _ur.Request(f"http://127.0.0.1:{port}{path}")
+                with _ur.urlopen(req, timeout=10) as r:
+                    return r.status, r.read()
+            except urllib.error.HTTPError as e:
+                return e.code, b""
+
+        code, body = _get("/index.html")
+        if code != 200 or b"<!DOCTYPE html" not in body[:200]:
+            return False, [f"桌面版需要静态文件服务，取 /index.html 失败：{code}"]
+        code, body = _get("/assets/js/pb-bridge.js")
+        if code != 200 or b"PB_BRIDGE" not in body:
+            return False, [f"静态脚本读取失败：{code}"]
+        code, _ = _get("/../tools/pb_app.py")
+        if code == 200:
+            return False, ["目录穿越不应被允许"]
+        code, _ = _get("/tools/pb_app.py")
+        if code == 200:
+            return False, [".py 源文件不应通过静态服务暴露"]
+
         # 无 token 必须 403
         req = urllib.request.Request(f"http://127.0.0.1:{port}/api/ping")
         try:

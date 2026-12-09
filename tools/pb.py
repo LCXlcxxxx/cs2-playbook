@@ -1146,14 +1146,23 @@ def _tactic_template(sid, map_, side):
 - 条件一：
 """
 
-README_TXT = """双击 index.html 打开道具速查与战术板。
-详细图文手册：网页里点 ⚙ 设置 → 📖 使用说明，或直接双击 help.html（带目录和截图，点图可放大）。
-按 F11 全屏观感更佳；数据为静态页面，无需联网。
+README_TXT = """两种打开方式，任选其一：
+
+【推荐】双击 CS2道具速查.exe（桌面版，托盘常驻）
+  · 任务栏出现 GO 小图标，并自动弹出独立窗口（没有地址栏，像个正经软件）
+  · 关掉窗口不会退出服务：双击 GO 图标就能重新打开
+  · 右键 GO 图标 → 退出，才真正关闭
+  · 数据直接读写本文件夹，改完即存，不需要任何授权确认
+  · 若 Windows 提示"未知发布者"，点"更多信息 → 仍要运行"（自用小工具）
+
+【纯查看】双击 index.html
+  · 用浏览器打开，能看能搜能翻，适合只想快速查一眼
+  · 不写入任何文件，纯只读
+
+详细图文手册：设置 → 使用说明，或直接双击 help.html（带目录和截图，点图可放大）。
+按 F11 全屏观感更佳；无需联网。
+
 非商用学习项目，素材署名保留，欢迎分享给需要的 CS2 新手。
-想录自己的道具：先点 🔧 管理开录入入口，网页右上工具栏「＋ 新增道具」，图传好，
-改完点 ⚙ 设置 → 📤 把我的修改分享给队长，下载的文件微信发给队长即可收进大家的册子
-（录完是"待验证"，队长实测后才转绿）。
-你的修改存在本浏览器，换电脑/清缓存会丢——录完记得及时分享留底。
 """
 
 
@@ -1283,9 +1292,23 @@ def cmd_pack(_args):
                 n += 1
         add(ROOT / "index.html", "cs2-playbook/index.html")
         add(ROOT / "help.html", "cs2-playbook/help.html")
+        # I58：桌面版 exe（托盘常驻）一并入包；朋友解压后可直接双击它
+        exe_candidates = [ROOT / "CS2道具速查.exe", ROOT / "dist" / "CS2道具速查.exe"]
+        exe_src = next((p for p in exe_candidates if p.is_file()), None)
+        if exe_src:
+            add(exe_src, "cs2-playbook/CS2道具速查.exe")
         for sub in ("js", "css", "icons", "radar", "help"):
             for p in sorted((ROOT / "assets" / sub).glob("*")):
                 add(p, f"cs2-playbook/assets/{sub}/{p.name}")
+        # 桌面版走 http://127.0.0.1 提供静态文件，因此朋友包里也要带 data/ 与 tactics/
+        # （纯静态双击 index.html 的模式不依赖它们，多带几十 KB 无妨）
+        for sub in ("data", "tactics"):
+            src_dir = ROOT / sub
+            if not src_dir.is_dir():
+                continue
+            for p in sorted(src_dir.rglob("*")):
+                if p.is_file() and ".bak" not in p.name:
+                    add(p, "cs2-playbook/" + p.relative_to(ROOT).as_posix())
         add(build_dir / "data.js", "cs2-playbook/build/data.js")
         for p in sorted((ROOT / "media").rglob("*")):
             if p.is_file() and ".bak" not in p.name:
@@ -1294,7 +1317,11 @@ def cmd_pack(_args):
         n += 1
     size_mb = zip_path.stat().st_size / 1048576
     print(f"\n发布包已生成：{zip_path}（{n} 个文件，{size_mb:.1f} MB）")
-    print("解压后双击 index.html 即可用，无需任何环境。")
+    if exe_src:
+        print("双击「CS2道具速查.exe」＝托盘常驻桌面版；双击 index.html ＝纯静态只读模式。")
+    else:
+        print("解压后双击 index.html 即可用，无需任何环境。")
+        print("（未找到 CS2道具速查.exe——先跑 tools\\build_exe.py 再 pack 可带上桌面版）")
     return 0
 
 

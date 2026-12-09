@@ -30,3 +30,8 @@ paiduiqi/
 .pb-bridge-port
 .pb-bridge-token
 *.pb-tmp
+build/_tray.log
+
+# I58：桌面版单文件 exe（~25MB 二进制，仓库只存源码；用 tools/build_exe.py 现打）
+CS2道具速查.exe
+build/_exe/

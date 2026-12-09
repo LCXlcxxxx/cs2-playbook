@@ -185,6 +185,34 @@ class Handler(BaseHTTPRequestHandler):
         out["__path__"] = parsed.path
         return out
 
+    # I58：桌面版静态文件服务（只读）。路径限定在项目根内，禁止目录穿越。
+    def _serve_static(self, route: str) -> None:
+        rel = urllib.parse.unquote(route).lstrip("/") or "index.html"
+        if rel.endswith("/"):
+            rel += "index.html"
+        parts = [p for p in rel.replace("\\", "/").split("/") if p not in ("", ".")]
+        if any(p == ".." for p in parts):
+            self._bytes(400, b"bad path", "text/plain; charset=utf-8")
+            return
+        target = self.state.root.joinpath(*parts).resolve()
+        if target != self.state.root and self.state.root not in target.parents:
+            self._bytes(403, b"forbidden", "text/plain; charset=utf-8")
+            return
+        # 不暴露服务和开发文件
+        if target.suffix.lower() in (".py", ".pyc", ".spec", ".log") or target.name.startswith(".pb-"):
+            self._bytes(404, b"not found", "text/plain; charset=utf-8")
+            return
+        if not target.is_file():
+            self._bytes(404, b"not found", "text/plain; charset=utf-8")
+            return
+        ctype = _CTYPES.get(target.suffix.lower(), "application/octet-stream")
+        try:
+            data = target.read_bytes()
+        except OSError:
+            self._bytes(500, b"read error", "text/plain; charset=utf-8")
+            return
+        self._bytes(200, data, ctype, {"Cache-Control": "no-cache"})
+
     # ---------------- 动词 ----------------
     def do_OPTIONS(self):
         self.state.touch()
@@ -198,11 +226,19 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         self.state.touch()
+        q = self._query()
+        route = q["__path__"]
+        # I58：静态文件（桌面版走 http://127.0.0.1:PORT/index.html，不再是 file://）。
+        # 只读、限定在项目目录内、仍要求 Origin 合法；不带 /api/ 前缀的都当静态请求。
+        if not route.startswith("/api/"):
+            if not self._origin_ok():
+                self._bytes(403, b"forbidden", "text/plain; charset=utf-8")
+                return
+            self._serve_static(route)
+            return
         if not self._origin_ok() or not self._token_ok():
             self._json(403, {"ok": False, "error": "forbidden"})
             return
-        q = self._query()
-        route = q["__path__"]
         try:
             if route == "/api/ping":
                 self._json(200, {"ok": True, "root": self.state.root.name,
