@@ -290,12 +290,20 @@ class Handler(BaseHTTPRequestHandler):
             if route == "/api/fs/remove":
                 p = self.state.normalize(q.get("path", ""))
                 existed = p.exists()
+                # recursive 参数：File System Access API 的 removeEntry(name, {recursive:true})
+                # 语义是连内容一起删。归档流程（素材池 -> 已录入）正是先复制再整目录删源，
+                # 早期只做 rmdir（仅空目录）导致源目录里有原图时必然失败、报「文件可能被占用」。
+                recursive = (q.get("recursive") or "").lower() in ("1", "true", "yes")
                 if p.is_dir():
-                    try:
-                        p.rmdir()   # 只删空目录，避免误删内容
-                    except OSError:
-                        self._json(409, {"ok": False, "error": "directory not empty"})
-                        return
+                    if recursive:
+                        import shutil as _shutil
+                        _shutil.rmtree(p, ignore_errors=False)
+                    else:
+                        try:
+                            p.rmdir()   # 默认只删空目录，避免误删内容
+                        except OSError:
+                            self._json(409, {"ok": False, "error": "directory not empty"})
+                            return
                 elif p.exists():
                     p.unlink()
                 self._json(200, {"ok": True, "existed": existed})

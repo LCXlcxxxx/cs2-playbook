@@ -61,6 +61,8 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
   - 令牌**跨启动复用**：`--token` → 沿用 `.pb-bridge-token` → 都没有才新建。**绝不能在退出时删令牌文件**，否则下个实例换新令牌，页面手里那份就作废了。
   - 端口文件在退出时删除（每个实例重写即可），令牌文件保留。
 - 端口与令牌写在 `<root>/.pb-bridge-port` / `.pb-bridge-token`（`.gitignore` 已排除），启动器把它们塞进 URL hash（`#pb-bridge=PORT:TOKEN`）。
+- **`removeEntry` 必须透传 `recursive`**（I55）：前端 `removeEntry(name, {recursive:true})` → `/api/fs/remove?...&recursive=1` → 服务端 `shutil.rmtree`。归档流程（素材池 → 已录入）是「先复制到已录入、再整目录删源」，早期服务端只做 `rmdir`（仅空目录），源目录里有原图时必然失败、界面报「文件可能被占用」，而图其实已经复制成功。
+- **虚拟句柄要按真实 API 语义实现**：`r54` 之前的 mock 句柄在 `removeEntry` 里无脑 `subs.delete(n)`，所以回归用例一直没暴露上面的 bug——涉及桥接层的用例必须打真服务（见 `bridge_smoke.py`）。
 - **hash 里的令牌必须保留**（I53b 的关键教训）：早期版本探测成功后 `history.replaceState` 把 hash 抹掉了，结果用户按 F5 就找不到服务、退回浏览器授权。现在保留 hash，另把配置存 `localStorage['pb-bridge-cfg']` 兜底——无 hash 直接打开 index.html 也能靠它恢复并补回 hash。
 - **心跳**：页面每 20 秒 ping 一次，窗口开着服务就不会因空闲退出；连续 3 次失败才判定断开，顶栏 ⚡ 变琥珀色「重连」，点一下 `bridgeReconnect()` 立刻重连。
 - `bridgeAttach()` 把虚拟根句柄赋给 `rootDirHandle`、`rootPerm="ready"`，`fsHandle` 指向 `data/callouts.json` 虚拟句柄、`fsStatus="ready"`——**既有 50 多处调用一行未改**。

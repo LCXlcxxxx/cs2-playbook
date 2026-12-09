@@ -15,9 +15,12 @@ phase: [default]
 status: verified
 spots: [跳台下]
 tags: [A区, 中路]
+sets: [A包爆弹三件套]
 related: []
 source:
   kind: self
   creator: 自己
 checked: 2026-10-03
 ---
+
+

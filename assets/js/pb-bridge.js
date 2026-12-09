@@ -225,7 +225,10 @@ function bridgeDirHandle(relPath) {
     },
     async removeEntry(name, opts = {}) {
       const child = bridgeJoinPath(relPath, name);
-      await bridgeFetch(`/api/fs/remove?path=${bridgeEnc(child)}`, { method: "POST" });
+      // I55：把 recursive 透传给服务端——归档（素材池→已录入）要整目录删源文件夹，
+      // 早期丢掉这个参数导致服务端只做 rmdir，非空目录必失败、报「文件可能被占用」
+      const q = `path=${bridgeEnc(child)}` + (opts.recursive ? "&recursive=1" : "");
+      await bridgeFetch(`/api/fs/remove?${q}`, { method: "POST" });
     },
     // 既有代码大量使用 `for await (const [name, h] of dir.entries())`
     async *entries() {

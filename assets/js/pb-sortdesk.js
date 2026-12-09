@@ -990,7 +990,10 @@ async function sortMaybeMoveGroup(group) {
       await pw.close();
     } catch { }
     return "moved";
-  } catch {
+  } catch (err) {
+    // I55：把真实原因带出去——「文件可能被占用」是历史文案，实际多为删除源目录失败
+    // （桥接服务早期只做 rmdir，非空目录删不掉；图片文件被看图软件/资源管理器预览锁住也可能）
+    sortMaybeMoveGroup.lastError = String(err?.message || err || "");
     return "move-fail";
   }
 }
@@ -1117,7 +1120,13 @@ async function sortImportAll() {
     for (const g of [...new Set(doneGroups)]) {
       const r = await sortMaybeMoveGroup(g);
       if (r === "moved") movedN++;
-      else if (r === "move-fail") problems.push(`「${g}」移入「${SORT_DONE_DIR}」失败（文件可能被占用）`);
+      else if (r === "move-fail") {
+        const why = sortMaybeMoveGroup.lastError;
+        const srcCn = data.maps[sortMapFromGroup(g)]?.cn || g;
+        problems.push(`「${g}」移入「${SORT_DONE_DIR}」失败${why ? `：${why}` : "（文件可能被占用）"}`
+          + `——图已导入，只是原图文件夹没搬走；可关掉占用该文件夹的看图/资源管理器后重试，或手动把「${SORT_POOL_DIR}/${g}」移到「${SORT_DONE_DIR}/」`);
+        sortMaybeMoveGroup.lastError = "";
+      }
       else if (r && r.includes("还有")) notes.push(`${r}——全都入册后会自动移入『${SORT_DONE_DIR}』留档`);
       else if (r) problems.push(r);   // null=无提示
     }

@@ -117,6 +117,24 @@ def run() -> tuple[bool, list[str]]:
         if code != 400:
             return False, [f"白名单外写应 400，实际 {code}"]
 
+        # I55：目录删除必须支持 recursive——归档流程（素材池 -> 已录入）是「先复制再整目录删源」，
+        # 早期服务端只做 rmdir，源目录里有原图时必然失败，界面报「文件可能被占用」
+        probe_dir = ROOT / "文件夹批量录入" / "_i55_archive_probe"
+        probe_dir.mkdir(parents=True, exist_ok=True)
+        for i in range(3):
+            (probe_dir / f"img{i}.jpg").write_bytes(b"x" * 128)
+        rel = urllib.parse.quote("文件夹批量录入/_i55_archive_probe", safe="/")
+        code = _api(port, token, f"/api/fs/remove?path={rel}", b"", expect_error=True)
+        if code != 409:
+            return False, [f"非空目录未带 recursive 应 409（保护语义），实际 {code}"]
+        if not probe_dir.exists():
+            return False, ["409 时目录不应被删"]
+        code = _api(port, token, f"/api/fs/remove?path={rel}&recursive=1", b"", expect_error=True)
+        if code != 200 and probe_dir.exists():
+            return False, [f"recursive 删除非空目录应成功，实际 {code!r}"]
+        if probe_dir.exists():
+            return False, ["recursive 删除后目录应消失"]
+
         # 无 token 必须 403
         req = urllib.request.Request(f"http://127.0.0.1:{port}/api/ping")
         try:

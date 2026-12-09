@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-09T22:02:25",
- "builtAt": "2026-12-09T14:02:25Z",
+ "generated_at": "2026-12-09T23:22:09",
+ "builtAt": "2026-12-09T15:22:09Z",
  "SCHEMA": {
   "entry": [
    {
@@ -6207,6 +6207,64 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "mirage-ct-flash-02",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "flash",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "拱门",
+   "target": "下水道",
+   "title": "CT 拱门丢下水道瞬爆闪，原地双键直投",
+   "oneline": "拱门→下水道，双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "拱门",
+    "下水道"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-flash-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctgongmendiuxiashuidaoshunbaoshanyuandishuangjianzhitou",
+    "gongmen",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "ctgmdxsdsbsydsjzt",
+    "gm",
+    "xsd"
+   ]
+  },
+  {
    "id": "mirage-ct-flash-03",
    "map": "de_mirage",
    "side": "CT",
@@ -6268,6 +6326,470 @@ window.PLAYBOOK = {
     "rzzgmf",
     "j",
     "a1am"
+   ]
+  },
+  {
+   "id": "mirage-ct-flash-04",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "flash",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "垃圾桶",
+   "target": "长箱",
+   "title": "CT 垃圾桶外丢长箱单向闪，原地右键跳投",
+   "oneline": "垃圾桶→长箱，右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "垃圾桶",
+    "长箱"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-flash-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-flash-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-flash-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "cttongwaidiuxiangxiangshanyuandiyoujiantiaotou",
+    "tong",
+    "xiang"
+   ],
+   "pyi": [
+    "cttwdxxsydyjtt",
+    "t",
+    "x"
+   ]
+  },
+  {
+   "id": "mirage-ct-flash-05",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "跳台楼梯",
+   "target": "拱门",
+   "title": "CT 站跳台楼梯下丢拱门内单向闪，原地左键直投",
+   "oneline": "跳台楼梯→拱门，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台楼梯",
+    "拱门"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-flash-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-flash-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-flash-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctzhantiaotailoutixiadiugongmenneixiangshanyuandizuojianzhitou",
+    "tiaotailouti",
+    "gongmen"
+   ],
+   "pyi": [
+    "ctzttltxdgmnxsydzjzt",
+    "ttlt",
+    "gm"
+   ]
+  },
+  {
+   "id": "mirage-ct-flash-06",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "VIP",
+   "target": "下水道",
+   "title": "CT 站VIP丢下水道瞬爆闪，原地左键直投",
+   "oneline": "VIP→下水道，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "下水道"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-flash-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-flash-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-flash-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctzhanvipdiuxiashuidaoshunbaoshanyuandizuojianzhitou",
+    "vip",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "ctzvipdxsdsbsydzjzt",
+    "vip",
+    "xsd"
+   ]
+  },
+  {
+   "id": "mirage-ct-flash-07",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "flash",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 包点",
+   "target": "B 小",
+   "title": "CT B包点丢B小单向闪，原地右键跳投",
+   "oneline": "B 包点→B 小，右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "B 小"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-flash-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-flash-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-flash-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctbbaodiandiubxiaoxiangshanyuandiyoujiantiaotou",
+    "bbaodian",
+    "bxiao"
+   ],
+   "pyi": [
+    "ctbbddbxxsydyjtt",
+    "bbd",
+    "bx"
+   ]
+  },
+  {
+   "id": "mirage-ct-flash-08",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "flash",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "外围",
+   "target": "B 小",
+   "title": "CT B包外围丢B小单向闪，原地右键跳投",
+   "oneline": "外围→B 小，右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外围",
+    "B 小"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-flash-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-flash-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-flash-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctbbaowaidiubxiaoxiangshanyuandiyoujiantiaotou",
+    "wai",
+    "bxiao"
+   ],
+   "pyi": [
+    "ctbbwdbxxsydyjtt",
+    "w",
+    "bx"
+   ]
+  },
+  {
+   "id": "mirage-ct-he-02",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "he",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台楼梯",
+   "target": "拱门",
+   "title": "CT (拱门被封时)拱门外丢炸烟雷打B小 蹲着瞄第三块砖中间，蹲下右键跳投",
+   "oneline": "跳台楼梯→拱门，右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "postplant"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台楼梯",
+    "拱门"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-he-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-he-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-he-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctgongmenbeifengshigongmenwaidiuyanleibxiaodunmiaodisanzhongjiandunxiayoujiantiaotou",
+    "tiaotailouti",
+    "gongmen"
+   ],
+   "pyi": [
+    "ctgmbfsgmwdylbxdmdszjdxyjtt",
+    "ttlt",
+    "gm"
+   ]
+  },
+  {
+   "id": "mirage-ct-smoke-01",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": "中远匪口",
+   "title": "CT 警家丢匪口烟 瞄右下窗格中间，W左键跳投",
+   "oneline": "警家→中远匪口，W·左键·跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "中远匪口"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-smoke-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctjingjiadiufeikouyanmiaoyouxiazhongjianwzuojiantiaotou",
+    "jingjia",
+    "zhongyuanfeikou"
+   ],
+   "pyi": [
+    "ctjjdfkymyxzjwzjtt",
+    "jj",
+    "zyfk"
+   ]
+  },
+  {
+   "id": "mirage-ct-smoke-02",
+   "map": "de_mirage",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "警亭",
+   "target": "A 二楼 (宫殿)",
+   "title": "CT 警亭补A2楼烟 靠后墙 1y准心秒墙棱偏右一点，W一步左键跳投",
+   "oneline": "警亭→A 二楼 (宫殿)，W一步·左键·跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警亭",
+    "A 二楼 (宫殿)"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-ct-smoke-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctjingbua2louyanhouqiang1yzhunqianglengyouyidianwyibuzuojiantiaotou",
+    "jing",
+    "aerlougongdian"
+   ],
+   "pyi": [
+    "ctjba2lyhq1yzqlyydwybzjtt",
+    "j",
+    "aelgd"
    ]
   },
   {
@@ -6397,6 +6919,64 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "mirage-t-flash-02",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "沙袋",
+   "target": "中路",
+   "title": "T 沙袋丢中路闪，蹲下瞄标签右下左键直投",
+   "oneline": "沙袋→中路，蹲下左键",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "中路"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-flash-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tshadaidiuzhonglushandunxiamiaobiaoyouxiazuojianzhitou",
+    "shadai",
+    "zhonglu"
+   ],
+   "pyi": [
+    "tsddzlsdxmbyxzjzt",
+    "sd",
+    "zl"
+   ]
+  },
+  {
    "id": "mirage-t-flash-03",
    "map": "de_mirage",
    "side": "T",
@@ -6519,6 +7099,125 @@ window.PLAYBOOK = {
     "rzzsbx",
     "zyfk",
     "bx"
+   ]
+  },
+  {
+   "id": "mirage-t-flash-05",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 二楼",
+   "target": "二楼包位",
+   "title": "T B二楼丢B包全面闪，原地左键直投",
+   "oneline": "B 二楼→二楼包位，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 二楼",
+    "二楼包位"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-flash-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-flash-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-flash-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tberloudiubbaoquanmianshanyuandizuojianzhitou",
+    "berlou",
+    "erloubaowei"
+   ],
+   "pyi": [
+    "tbeldbbqmsydzjzt",
+    "bel",
+    "elbw"
+   ]
+  },
+  {
+   "id": "mirage-t-flash-07",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": "A1/A 门",
+   "title": "T 匪家丢A1外瞬爆闪 站枪棱瞄两面墙棱，原地左键跳投",
+   "oneline": "匪家→A1/A 门，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "A1/A 门"
+   ],
+   "tags": [],
+   "sets": [
+    "A包爆弹三件套"
+   ],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-flash-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-flash-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-flash-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tfeijiadiua1waishunbaoshanzhanqianglengmiaoliangmianqianglengyuandizuojiantiaotou",
+    "feijia",
+    "a1amen"
+   ],
+   "pyi": [
+    "tfjda1wsbszqlmlmqlydzjtt",
+    "fj",
+    "a1am"
    ]
   },
   {
@@ -7478,6 +8177,64 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "mirage-t-smoke-12",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪家",
+   "target": "中远匪口",
+   "title": "T 匪家丢匪口烟，原地左键直投",
+   "oneline": "匪家→中远匪口，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中远匪口"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-12/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tfeijiadiufeikouyanyuandizuojianzhitou",
+    "feijia",
+    "zhongyuanfeikou"
+   ],
+   "pyi": [
+    "tfjdfkyydzjzt",
+    "fj",
+    "zyfk"
+   ]
+  },
+  {
    "id": "mirage-t-smoke-13",
    "map": "de_mirage",
    "side": "T",
@@ -7694,6 +8451,9 @@ window.PLAYBOOK = {
     "A区",
     "中路"
    ],
+   "sets": [
+    "A包爆弹三件套"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -7861,6 +8621,180 @@ window.PLAYBOOK = {
     "gmncdjungley",
     "gm",
     "gmjungle"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-19",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": "拱门",
+   "title": "T 匪家丢拱门烟 瞄窗户右侧偏左一点，原地左键跳投",
+   "oneline": "匪家→拱门，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "拱门"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-19/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tfeijiadiugongmenyanmiaohuyoucezuoyidianyuandizuojiantiaotou",
+    "feijia",
+    "gongmen"
+   ],
+   "pyi": [
+    "tfjdgmymhyczydydzjtt",
+    "fj",
+    "gm"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-20",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": "跳台下",
+   "title": "T 匪家丢跳台下烟 瞄电线居中，蹲下左键跳投",
+   "oneline": "匪家→跳台下，蹲下·左键·跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "跳台下"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-20/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tfeijiadiutiaotaixiayanmiaodianxianzhongdunxiazuojiantiaotou",
+    "feijia",
+    "tiaotaixia"
+   ],
+   "pyi": [
+    "tfjdttxymdxzdxzjtt",
+    "fj",
+    "ttx"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-21",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": "B 小",
+   "title": "T 匪家丢B小烟，原地左键跳投",
+   "oneline": "匪家→B 小，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B 小"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-21/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tfeijiadiubxiaoyanyuandizuojiantiaotou",
+    "feijia",
+    "bxiao"
+   ],
+   "pyi": [
+    "tfjdbxyydzjtt",
+    "fj",
+    "bx"
    ]
   }
  ],
