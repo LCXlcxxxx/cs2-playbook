@@ -1,0 +1,24 @@
+---
+id: inferno-ct-smoke-05
+map: de_inferno
+side: CT
+type: smoke
+click: lmb
+move: stand
+action: jump
+origin: 草车
+target: 匪口
+title: CT 草车桶后补匪口双向烟，原地左键跳投
+oneline: 草车→匪口，左键跳投
+difficulty: normal
+phase: [default]
+status: draft
+spots: [草车, 匪口]
+tags: []
+related: []
+source:
+  kind: self
+  creator: 自己
+---
+
+

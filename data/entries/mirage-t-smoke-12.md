@@ -15,6 +15,7 @@ phase: [default]
 status: draft
 spots: [匪家, 中远匪口]
 tags: []
+sets: [匪家一点多用]
 related: []
 source:
   kind: self
