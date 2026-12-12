@@ -100,7 +100,8 @@ const state = {
   filterChips: new Set(),  // 快捷筛选 chips 选中的 id（I50，会话内不持久化，刷新即清）
 };
 
-const setsExpanded = new Set();   // 展开的套装名（会话内保持，不持久化，I47）
+const setsCollapsed = new Set();   // 被用户收起的套装名（会话内保持，不持久化）。默认全部展开——
+                                    // I62 唯一显示后成员只在包里出现，默认收起等于看不见（I47 时是叠加视图才敢默认收起）
 
 const data = window.PLAYBOOK;
 

@@ -223,9 +223,17 @@ def s1_sets_toggle(page, base):
     assert "📦 战术包" not in heads, "只看视图不应有 📦 战术包 分组头"
     assert "默认" not in heads and "爆点" not in heads, f"phase 分组头未隐藏: {heads}"
     assert H.mw_count(page, ".pkg-row") > 0, "只看视图应有套装行"
-    H.mw_click(page, ".pkg-row")
+    # I62：套装默认展开（成员只在包里出现，默认收起等于看不见）；点套装行=收起、再点=展开
+    first = page.evaluate("() => document.querySelector('.set-members .entry-row')?.dataset.id || null")
+    assert first, "只看视图默认应展开套装成员"
+    H.mw_click(page, ".pkg-row")   # 收起第一个套装
     page.wait_for_timeout(200)
-    assert H.mw_count(page, ".set-members .entry-row") > 0, "套装行应可展开"
+    gone = page.evaluate('(id) => !document.querySelector(`.set-members .entry-row[data-id="${id}"]`)', first)
+    assert gone, "点套装行应收起它的成员"
+    H.mw_click(page, ".pkg-row")   # 重新展开
+    page.wait_for_timeout(200)
+    back = page.evaluate('(id) => !!document.querySelector(`.set-members .entry-row[data-id="${id}"]`)', first)
+    assert back, "再点套装行应重新展开"
     H.mw_click(page, "#sets-toggle")   # 关
     page.wait_for_timeout(250)
     heads = H.mw_all_text(page, ".list-group-head")
@@ -233,7 +241,7 @@ def s1_sets_toggle(page, base):
 
 
 # ---------------------------------------------------------------- S2 列表
-@case("列表/分组结构（📦 区在 phase 分组前）")
+@case("列表/分组结构（📦 区在 phase 分组前）+ 道具唯一显示：每条恰好一行")
 def s2_groups(page, base):
     goto(page, base)
     go_entries(page)
@@ -242,13 +250,15 @@ def s2_groups(page, base):
         f"首组头应为 📦 战术包（Mirage 有套装且无收藏），实际 {heads}"
     assert "默认" in heads, f"应有 phase 分组头，实际 {heads}"
     assert heads.index("📦 战术包") < heads.index("默认"), "📦 区应在 phase 分组之前"
-    rows = H.mw_count(page, ".entry-row")
+    rows = row_ids(page)
     foot = H.mw_text(page, ".list-foot") or ""
     n = page.evaluate(
         """() => PLAYBOOK.entries.filter(e => e.map === 'de_mirage'
              && !['broken','retired'].includes(e.status)).length"""
     )
-    assert rows >= n, f"列表行 {rows} 少于可见条目 {n}（叠加视图允许重复但不少于）"
+    # I62：唯一显示取代叠加视图——行数必须恰好等于可见条目数，且没有任何 id 重复
+    assert len(rows) == n, f"唯一显示下列表行 {len(rows)} 应等于可见条目 {n}"
+    assert len(set(rows)) == n, "有道具在列表里重复出现"
     assert str(n) in foot, f"foot 计数 {foot!r} 应含 {n}"
 
 
@@ -256,7 +266,10 @@ def s2_groups(page, base):
 def s2_favs(page, base):
     goto(page, base)
     go_entries(page)
-    first_id = page.evaluate("() => document.querySelector('.entry-row')?.dataset.id")
+    # I62：列表首行是战术包成员（默认展开）——收藏置顶要用一条「不在包里」的道具来测
+    first_id = page.evaluate(
+        "() => [...document.querySelectorAll('.entry-row')].find(r => !r.closest('.set-members'))?.dataset.id")
+    assert first_id, "找不到不在战术包里的行"
     H.mw_click(page, f'.entry-row[data-id="{first_id}"] .fav-btn')
     page.wait_for_timeout(250)
     heads = H.mw_all_text(page, ".list-group-head")
@@ -269,28 +282,120 @@ def s2_favs(page, base):
     assert H.mw_all_text(page, ".list-group-head")[0] != "⭐ 收藏", "取消收藏应还原"
 
 
-@case("列表/sets 折叠展开与叠加视图")
+@case("列表/sets 收起展开与唯一显示（成员只在包里出现一次）")
 def s2_sets_fold(page, base):
     goto(page, base)
     go_entries(page)
-    total_before = H.mw_count(page, ".entry-row")
+    total = H.mw_count(page, ".entry-row")
     name = page.evaluate("() => document.querySelector('.pkg-row')?.dataset.setrow")
     assert name, "Mirage 应有套装"
+    members = page.evaluate(
+        "() => [...document.querySelector('.set-members').querySelectorAll('.entry-row')].map(r => r.dataset.id)")
+    assert members, "套装默认应展开（成员只在包里出现，默认收起等于看不见）"
+    for eid in members:
+        n = page.evaluate(
+            """(id) => document.querySelectorAll(`.entry-row[data-id="${id}"]`).length""", eid)
+        assert n == 1, f"唯一显示：{eid} 应只出现 1 次（在包里），实际 {n}"
+        leak = page.evaluate(
+            """(id) => { const r = document.querySelector(`.entry-row[data-id="${id}"]`);
+                        return !!r && !r.closest('.set-members'); }""", eid)
+        assert not leak, f"{eid} 不该出现在战术包以外的地方"
+    H.mw_click(page, f'.pkg-row[data-setrow="{name}"]')   # 收起
+    page.wait_for_timeout(250)
+    for eid in members:
+        n = page.evaluate(
+            """(id) => document.querySelectorAll(`.entry-row[data-id="${id}"]`).length""", eid)
+        assert n == 0, f"收起后 {eid} 不应掉回阶段分组（唯一显示），实际还有 {n} 行"
+    assert H.mw_count(page, ".entry-row") == total - len(members), "收起后行数应恰好少掉该套装的成员"
+    H.mw_click(page, f'.pkg-row[data-setrow="{name}"]')   # 展开
+    page.wait_for_timeout(200)
+    assert H.mw_count(page, ".entry-row") == total, "展开后行数应还原"
+
+
+@case("I62/道具唯一显示：收藏套装成员不置顶不重复，收起后 J/K 与回车跳过，缩略图墙同规则")
+def i62_unique_display(page, base):
+    goto(page, base)
+    go_entries(page)
+    info = page.evaluate("""() => {
+        const vis = data.entries.filter(entryMatch);
+        const inSet = new Set(vis.filter(e => (e.sets || []).length).map(e => e.id));
+        const rows = [...document.querySelectorAll('.entry-row')];
+        const ids = rows.map(r => r.dataset.id);
+        return {
+          vis: vis.length, rows: rows.length, setN: inSet.size,
+          dup: ids.filter((id, i) => ids.indexOf(id) !== i).length,
+          leak: rows.filter(r => inSet.has(r.dataset.id) && !r.closest('.set-members')).length,
+          heads: [...document.querySelectorAll('.list-group-head')].map(h => h.textContent.trim()),
+          allOpen: [...document.querySelectorAll('.pkg-row')].every(r => r.classList.contains('open')),
+        };
+    }""")
+    assert info["setN"] > 0 and info["allOpen"], f"套装应默认展开: {info}"
+    assert info["rows"] == info["vis"] and info["dup"] == 0, f"每条可见道具应恰好一行: {info}"
+    assert info["leak"] == 0, f"战术包成员泄漏到了别的分组: {info}"
+    assert "⭐ 收藏" not in info["heads"]
+    # 收藏一个套装成员：仍然只有一行、留在包里，不进「⭐ 收藏」组
+    mid = page.evaluate("() => document.querySelector('.set-members .entry-row').dataset.id")
+    H.mw_click(page, f'.set-members .entry-row[data-id="{mid}"] .fav-btn')
+    page.wait_for_timeout(250)
+    r1 = page.evaluate("""(id) => ({
+        n: document.querySelectorAll(`.entry-row[data-id="${id}"]`).length,
+        inSet: !!document.querySelector(`.set-members .entry-row[data-id="${id}"]`),
+        starred: document.querySelector(`.entry-row[data-id="${id}"] .fav-btn`)?.classList.contains('on'),
+        heads: [...document.querySelectorAll('.list-group-head')].map(h => h.textContent.trim()),
+        total: document.querySelectorAll('.entry-row').length })""", mid)
+    assert r1["n"] == 1 and r1["inSet"] and r1["starred"], f"收藏套装成员应仍只在包里出现一次: {r1}"
+    assert "⭐ 收藏" not in r1["heads"] and r1["total"] == info["rows"], \
+        f"收藏套装成员不应新增收藏组/重复行: {r1}"
+    H.mw_click(page, f'.set-members .entry-row[data-id="{mid}"] .fav-btn')   # 还原
+    page.wait_for_timeout(250)
+    # 收起第一个套装：成员整页不可见；J/K 与回车都跳过它们
+    name = page.evaluate("() => document.querySelector('.pkg-row').dataset.setrow")
+    hidden = page.evaluate(
+        "() => [...document.querySelector('.set-members').querySelectorAll('.entry-row')].map(r => r.dataset.id)")
     H.mw_click(page, f'.pkg-row[data-setrow="{name}"]')
     page.wait_for_timeout(250)
-    members = page.evaluate(
-        """() => [...document.querySelectorAll('.set-members .entry-row')]
-              .map(r => r.dataset.id)"""
-    )
-    assert members, "展开后应有成员行"
-    for eid in members:   # 叠加视图：成员在成员区与 phase 分组各一次
-        n = page.evaluate(
-            """(id) => document.querySelectorAll(`.entry-row[data-id="${id}"]`).length""", eid
-        )
-        assert n == 2, f"{eid} 应出现 2 次，实际 {n}"
-    H.mw_click(page, f'.pkg-row[data-setrow="{name}"]')   # 收起还原
+    page.evaluate("() => { state.listIdx = -1; }")
+    landed = []
+    for _ in range(8):
+        H.doc_press(page, "j")
+        page.wait_for_timeout(60)
+        landed.append(page.evaluate(
+            "() => ({ id: document.querySelector('.entry-row.hl')?.dataset.id || null, idx: state.listIdx })"))
+    assert landed[1]["id"], f"按 J 应有高亮行: {landed}"
+    for l in landed[1:]:
+        assert l["id"] not in hidden, f"J 停在了看不见的行上: {l} hidden={hidden}"
+    assert len({l["id"] for l in landed[1:]}) == len(landed) - 1, f"J 应每次前进一行: {landed}"
+    cur = None
+    for _ in range(3):
+        H.doc_press(page, "k")
+        page.wait_for_timeout(60)
+        cur = page.evaluate(
+            "() => ({ id: document.querySelector('.entry-row.hl')?.dataset.id || null, idx: state.listIdx })")
+        assert cur["id"] and cur["id"] not in hidden, f"K 停在了看不见的行上: {cur}"
+    # 回车打开的正是高亮的那条（不会是收起的成员）
+    H.doc_press(page, "Enter")
+    page.wait_for_timeout(300)
+    opened = page.evaluate("() => state.entryView?.id || null")
+    assert opened and opened == cur["id"], f"回车应打开高亮行: {opened} vs {cur}"
+    H.doc_press(page, "Backspace")
+    page.wait_for_timeout(250)
+    # 展开还原
+    H.mw_click(page, f'.pkg-row[data-setrow="{name}"]')
+    page.wait_for_timeout(250)
+    assert H.mw_count(page, ".entry-row") == info["rows"], "展开后应恢复每条一行"
+    # 缩略图墙同一规则：格数=可见条目数、不重复、套装成员都在包里
+    page.evaluate("() => [...document.querySelectorAll('.pb-view-btn')].find(b => b.dataset.view === 'wall').click()")
+    page.wait_for_timeout(300)
+    wall = page.evaluate("""() => {
+        const cells = [...document.querySelectorAll('.pb-wall-cell')];
+        const ids = cells.map(c => c.dataset.id);
+        const inSet = new Set(data.entries.filter(entryMatch).filter(e => (e.sets || []).length).map(e => e.id));
+        return { n: cells.length, dup: ids.filter((id, i) => ids.indexOf(id) !== i).length,
+                 leak: cells.filter(c => inSet.has(c.dataset.id) && !c.closest('.set-members')).length };
+    }""")
+    assert wall["n"] == info["vis"] and wall["dup"] == 0 and wall["leak"] == 0, f"缩略图墙也应唯一显示: {wall}"
+    page.evaluate("() => [...document.querySelectorAll('.pb-view-btn')].find(b => b.dataset.view === 'list').click()")
     page.wait_for_timeout(200)
-    assert H.mw_count(page, ".entry-row") == total_before, "收起后行数应还原"
 
 
 @case("列表/行渲染（投法着色/难度徽章/状态贴右/前缀弱化）")
@@ -1441,8 +1546,10 @@ def r3l2_lb(page, base):
       const c = document.querySelector('.pb-wall-cell');
       const e = entryRows.find(x => x.id === c.dataset.id) || PLAYBOOK.entries.find(x => x.id === c.dataset.id);
       let next = null;
-      for (let i = 1; i < entryRows.length; i++) {
-        if ((entryRows[i].images || []).length && entryRows[i].id !== e.id) { next = entryRows[i].title; break; }
+      // 连翻按 entryRows 数据序（DEV.md 坑⑨）——从首卡片自己的位置往后找。
+      // I62 后首卡片是战术包成员（默认展开），不再恰好是 entryRows[0]，起点必须按它自己的下标算
+      for (let i = entryRows.findIndex(x => x.id === e.id) + 1; i < entryRows.length; i++) {
+        if ((entryRows[i].images || []).length) { next = entryRows[i].title; break; }
       }
       return { id: e.id, title: e.title, img0: (e.images || [])[0].path, next };
     }""")
@@ -2519,7 +2626,7 @@ def s6_pixels(page, base):
 CASES = [
     s1_tab_and_map, s1_type_filter, s1_side_filter, s1_search_tokens,
     s1_chips, s1_sets_toggle,
-    s2_groups, s2_favs, s2_sets_fold, s2_row_render,
+    s2_groups, s2_favs, s2_sets_fold, i62_unique_display, s2_row_render,
     s3_detail_lightbox, s3_detail_nav,
     s4_editor_write,
     s5_layers, s5_timeline_sort,

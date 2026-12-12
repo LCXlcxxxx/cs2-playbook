@@ -104,7 +104,7 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 - **tab.reload() 有竞态且同 URL 命中内存缓存**：改完代码必须 `pb build`（自动 bump ?v=）后 `tabs.new()` 开新标签页；IAB 标签页会被环境跨轮回收（`tabs.list()` 变空属正常，重建即可）。
 - **toast 的 DOM 是 `#toast`（id）不是 `.toast` 类**——此前多轮断言读 null 的真因。
 - **合成 click 会把已激活的过滤再点关**：断言前先核对当前过滤状态（探针沿链四点复验再下结论）。
-- J/K 高亮步进按 **entryRows 数据序**（≠ DOM 分组序）；列表行选择器是 `.entry-row`（button）不是 `.card`；地图切换控件是 `#map-filter`；默认 Tab=战术板。
+- J/K 高亮步进按 **entryRows 数据序**（≠ DOM 分组序）；列表行选择器是 `.entry-row`（button）不是 `.card`；地图切换控件是 `#map-filter`；默认 Tab=战术板。**I62 后套装默认展开：列表首行 / 墙首卡片是套装成员，不等于 `entryRows[0]`**——用例别假设「第一个就是数据序第一条」，按它自己的下标算（`r3l2_lb` 踩过）；`moveListHighlight` 会跳过被收起套装里的条目（`listHiddenIds`）。
 - 行内交互元素（fav-btn / diffbtn 等）是 span 不是嵌套 button（entry-row 本身是 button），行 click handler 里 `closest` 命中即 return，不 stopPropagation。
 - mock FS 句柄必须实现真实 API 形态（`.entries()` async generator、`h.kind="directory"`、getFile 返回真 File/Blob）；异步渲染后断言前等 300ms；测试残留先怀疑再怀疑代码（localStorage 键：pb-entries-v1 / pb-tactics-v1 / pb-callouts-v2 / pb-retired-v1 / pb-favs / pb-map-order / pb-sort-map）。
 - Chrome 对 flex 项 `margin-left: auto` 的 getComputedStyle 返回 used value（0px）而非 "auto"——断言样式请查样式表规则（document.styleSheets.cssRules）而非计算样式。
@@ -130,7 +130,7 @@ tools\pb.cmd report                   :: 内容看板（缺图/draft/套装统�
 python tools\pb_app.py --root . --port 18777   :: I53 直连服务前台调试（Ctrl+C 停）
 ```
 
-- **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 47 项；I52 文件名识别 / I53 直连虚拟句柄 / I53E 直连端到端在末尾）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
+- **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 51 项，加上末尾自动调用的直连端到端 `bridge_smoke` 共 52；I61 归档守卫 / I62 唯一显示 / I52 文件名识别 / I53 直连虚拟句柄在末段）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
 - **I53/I61 端到端**在 `tools/tests/bridge_smoke.py`，由 `run_tests.py` 末尾自动调用（起真服务 + 真 http://127.0.0.1 页面〔桌面版同款〕+ file:// 页面，约 30–40 秒）；也可单独 `python -X utf8 tools\tests\bridge_smoke.py`。**随机端口 + 显式 `--token` + 隔离沙箱根目录**，与用户正在跑的桌面版零交集（I54：复用默认端口时，用户开着服务会导致新进程端口冲突退出、读到残留旧 token、全部 403 而被静默跳过；I61：早期还会覆盖/删除用户的端口文件）。覆盖面：API 往返与越界拒绝、递归删除、单实例探活、静态服务与 SVG MIME、页面接管、**直连下分拣台导入必须落盘并归档、报点自动保存走直连、补写图片改路径、刷新不归档未写盘修改、徽标自愈**（I61）、F5 续连、断线可重连。
 - 真实 playwright 的 evaluate 在**主世界**（与 IAB 隔离世界相反）——stub 可直接赋值顶层 let（rootPerm/rootDirHandle）；IAB 的 script 注入套路在真实 playwright 不需要。
 

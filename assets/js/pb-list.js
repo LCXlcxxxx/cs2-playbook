@@ -235,10 +235,14 @@ function collectSets(visible) {
   return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0], "zh"));
 }
 
+// I62：当前没有渲染行的可见条目（所在战术包全部被收起）。道具唯一显示后成员只在包里出现，
+// 收起=整页都没有这一行——J/K 高亮要跳过它们，不能停在看不见的行上。
+let listHiddenIds = new Set();
+
 // 套装折叠行：一行「📦 名称 (N 个道具)」，点击展开/收起成员行（复用 rowHtml）。
 // 类名用 pkg-row——.set-row 已被 ⚙ 设置弹层的行占用，不能撞。
 function setRowHtml(name, items) {
-  const open = setsExpanded.has(name);
+  const open = !setsCollapsed.has(name);
   return `
     <button class="pkg-row ${open ? "open" : ""}" data-setrow="${escapeHtml(name)}">
       <span class="set-fold">${open ? "▾" : "▸"}</span>
@@ -259,28 +263,34 @@ function entryListPanel(visible) {
 
   // 收藏置顶分组（I17）：收藏的条目从 phase 分组中剔除
   const favSet = new Set(favList());
-  const notFav = e => !favSet.has(e.id);
   const setsList = collectSets(visible);
+  // I62 道具唯一显示（用户定稿「移动到战术包里后则只在包里显示，不需要重复」）：
+  // 进了战术包的条目只在自己的包里出现，⭐ 收藏与 phase 分组只放「不在任何包里」的条目。
+  // 此前是叠加视图（包里一份、phase 分组里还有一份），同一条道具在页面上出现两次。
+  const inAnySet = new Set(setsList.flatMap(([, items]) => items.map(x => x.id)));
+  const loose = e => !inAnySet.has(e.id);
+  listHiddenIds = new Set(visible.filter(e => inAnySet.has(e.id)
+    && (e.sets || []).map(s => String(s || "").trim()).filter(Boolean)
+      .every(n => setsCollapsed.has(n))).map(e => e.id));
   const groups = [];
   if (state.setsOnly) {
     // 📦 只看视图（I47）：只显示套装折叠区（按名称排序），未分组条目收进「未分组」一行；
     // 收藏/phase 分组整体隐藏
     for (const [name, items] of setsList) groups.push({ set: name, items });
-    const inSet = new Set(setsList.flatMap(([, items]) => items.map(x => x.id)));
-    const rest = visible.filter(e => !inSet.has(e.id));
+    const rest = visible.filter(loose);
     if (rest.length) groups.push({ ph: "__noset", items: rest });
   } else {
-    const favItems = visible.filter(e => favSet.has(e.id));
+    const favItems = visible.filter(e => favSet.has(e.id) && loose(e));
     if (favItems.length) groups.push({ ph: "__fav", items: favItems });
-    // 📦 战术包折叠区（I47）：收藏区之后、phase 分组之前；套装是叠加视图，
-    // 成员条目仍保留在下方 phase 分组中
+    // 📦 战术包区（I47）：收藏区之后、phase 分组之前；成员只在这里出现（I62）
     if (setsList.length) groups.push({ setsZone: setsList });
     for (const ph of PHASE_ORDER) {
       // 按主阶段（第一个 phase）分组，一条只出现一次
-      const items = visible.filter(e => notFav(e) && (e.phase || [])[0] === ph);
+      const items = visible.filter(e => loose(e) && !favSet.has(e.id) && (e.phase || [])[0] === ph);
       if (items.length) groups.push({ ph, items });
     }
-    const rest = visible.filter(e => notFav(e) && !PHASE_ORDER.includes((e.phase || [])[0]));
+    const rest = visible.filter(e => loose(e) && !favSet.has(e.id)
+      && !PHASE_ORDER.includes((e.phase || [])[0]));
     if (rest.length) groups.push({ ph: "other", items: rest });
   }
 
@@ -324,7 +334,7 @@ function entryListPanel(visible) {
     const ebtn = ev.target.closest("[data-setedit]");
     if (ebtn) { openSetManager(ebtn.dataset.setedit); return; }       // I60：套装管理
     const name = row.dataset.setrow;
-    setsExpanded.has(name) ? setsExpanded.delete(name) : setsExpanded.add(name);
+    setsCollapsed.has(name) ? setsCollapsed.delete(name) : setsCollapsed.add(name);
     render();
   }));
   $$(".fav-btn", wrap).forEach(st => st.addEventListener("click", () => {
@@ -384,7 +394,7 @@ function openSetView(name) {
   $$("#tabs button").forEach(b => b.classList.toggle("active", b.dataset.tab === "entries"));
   state.setsOnly = true;
   refreshSetsToggle();
-  setsExpanded.add(name);
+  setsCollapsed.delete(name);   // 定位到的套装必须是展开的
   render();
   requestAnimationFrame(() => {
     const row = $$(".pkg-row").find(r => r.dataset.setrow === name);
@@ -434,7 +444,7 @@ function entryDetailPage(listOrder) {
       ${order.length > 1 ? `
         <button class="editor-btn" id="detail-prev">‹ 上一条</button>
         <button class="editor-btn" id="detail-next">下一条 ›</button>` : ""}
-      <button class="editor-btn" id="detail-fav" title="收藏后在列表置顶显示">${isFav(e.id) ? "★ 已收藏" : "☆ 收藏"}</button>
+      <button class="editor-btn" id="detail-fav" title="收藏后置顶显示；已进战术包的道具仍留在包内，不重复出现">${isFav(e.id) ? "★ 已收藏" : "☆ 收藏"}</button>
     </div>`;
   $("#detail-fav", wrap).addEventListener("click", ev => {
     toggleFav(e.id);
@@ -462,8 +472,16 @@ function stepEntryDetail(dir) {
 
 function moveListHighlight(dir) {
   if (!entryRows.length) return;
-  state.listIdx = Math.max(0, Math.min(state.listIdx + dir, entryRows.length - 1));
-  const row = document.querySelector(`.entry-row[data-id="${CSS.escape(entryRows[state.listIdx].id)}"]`);
+  // I62：收起的战术包里没有成员行（唯一显示后成员也不在别的分组里）——跳过当前没渲染出来的条目，
+  // 否则按 J 会停在一行看不见的条目上、像是「没反应」
+  let i = state.listIdx;
+  do {
+    const next = i + dir;
+    if (next < 0 || next >= entryRows.length) return;   // 到头不动（与原来的 clamp 一致）
+    i = next;
+  } while (listHiddenIds.has(entryRows[i].id));
+  state.listIdx = i;
+  const row = document.querySelector(`.entry-row[data-id="${CSS.escape(entryRows[i].id)}"]`);
   if (row) {
     $$(".entry-row.hl").forEach(r => r.classList.remove("hl"));
     row.classList.add("hl");
