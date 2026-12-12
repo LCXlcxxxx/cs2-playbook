@@ -75,9 +75,18 @@ _CTYPES = {
     ".jpeg": "image/jpeg",
     ".webp": "image/webp",
     ".gif": "image/gif",
+    ".svg": "image/svg+xml",          # I59：图标全是 SVG，漏了这条会让 <img> 全裂
+    ".ico": "image/x-icon",
+    ".woff": "font/woff",
+    ".woff2": "font/woff2",
+    ".ttf": "font/ttf",
+    ".mp4": "video/mp4",
+    ".webm": "video/webm",
     ".html": "text/html; charset=utf-8",
     ".js": "text/javascript; charset=utf-8",
+    ".mjs": "text/javascript; charset=utf-8",
     ".css": "text/css; charset=utf-8",
+    ".map": "application/json",
 }
 
 
@@ -205,13 +214,20 @@ class Handler(BaseHTTPRequestHandler):
         if not target.is_file():
             self._bytes(404, b"not found", "text/plain; charset=utf-8")
             return
-        ctype = _CTYPES.get(target.suffix.lower(), "application/octet-stream")
+        ctype = _CTYPES.get(target.suffix.lower())
+        if ctype is None:
+            # I59：未知类型不再用 octet-stream 静默返回——图片/字体被当成二进制下载会
+            # 直接裂成图标占位（SVG 就是这么裂的）。走文本探测兜底，仍按可读文本返回。
+            ctype = "text/plain; charset=utf-8"
         try:
             data = target.read_bytes()
         except OSError:
             self._bytes(500, b"read error", "text/plain; charset=utf-8")
             return
-        self._bytes(200, data, ctype, {"Cache-Control": "no-cache"})
+        # 图片/字体/媒体给短缓存（窗口重开不用重下），页面与脚本不缓存（改完刷新即时生效）
+        cache = ("max-age=3600" if ctype.startswith(("image/", "font/", "video/"))
+                 else "no-cache")
+        self._bytes(200, data, ctype, {"Cache-Control": cache})
 
     # ---------------- 动词 ----------------
     def do_OPTIONS(self):

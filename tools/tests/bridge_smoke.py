@@ -168,6 +168,15 @@ def run() -> tuple[bool, list[str]]:
         code, body = _get("/assets/js/pb-bridge.js")
         if code != 200 or b"PB_BRIDGE" not in body:
             return False, [f"静态脚本读取失败：{code}"]
+        # I59：SVG 图标必须以 image/svg+xml 返回，否则 <img> 全部裂成占位
+        try:
+            req = _ur.Request(f"http://127.0.0.1:{port}/assets/icons/icon-smoke.svg")
+            with _ur.urlopen(req, timeout=10) as r:
+                ctype = r.headers.get("Content-Type") or ""
+                if "svg" not in ctype:
+                    return False, [f"SVG 图标 Content-Type 应为 image/svg+xml，实际 {ctype!r}"]
+        except urllib.error.HTTPError as e:
+            return False, [f"SVG 图标读取失败：{e.code}"]
         code, _ = _get("/../tools/pb_app.py")
         if code == 200:
             return False, ["目录穿越不应被允许"]
