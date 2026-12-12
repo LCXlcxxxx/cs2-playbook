@@ -160,6 +160,10 @@ function bridgeFileHandle(relPath) {
   return {
     kind: "file",
     name: relPath.split("/").pop(),
+    // I61：既有写盘链路（writeCalloutsFileNow 等）动笔前会 queryPermission 探测授权。
+    // 虚拟句柄背后是本机服务，永远视为已授权——缺这两个方法时报点自动保存在直连下直接抛错。
+    async queryPermission() { return "granted"; },
+    async requestPermission() { return "granted"; },
     async getFile() {
       const res = await bridgeFetch(`/api/fs/read?path=${bridgeEnc(relPath)}`);
       const blob = await res.blob();
@@ -202,6 +206,8 @@ function bridgeDirHandle(relPath) {
   return {
     kind: "directory",
     name: relPath ? relPath.split("/").pop() : (PB_BRIDGE.root || ""),
+    async queryPermission() { return "granted"; },    // I61：同文件句柄
+    async requestPermission() { return "granted"; },
     async getDirectoryHandle(name, opts = {}) {
       const child = bridgeJoinPath(relPath, name);
       if (opts.create) {

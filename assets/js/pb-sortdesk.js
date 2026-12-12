@@ -83,10 +83,12 @@ async function renameEntry(oldId, newId, opts = {}) {
     for (const it of data.entries) {
       if (!Array.isArray(it.related) || !it.related.includes(oldId)) continue;
       it.related = it.related.map(x => (x === oldId ? newId : x));
-      await writeEntryFile(it);
+      const wroteRel = (await writeEntryFile(it)) === true;
       const o2 = entryOverrides();
       o2.edited = o2.edited || {}; o2.edited[it.id] = { ...it };
-      o2.savedAt[it.id] = isoNow(); o2.written[it.id] = true;
+      o2.savedAt = o2.savedAt || {}; o2.written = o2.written || {};
+      // I61：written 必须如实——写盘失败不能记成「已写」（否则下次 build 会把这笔修改当显示缓存退役掉）
+      o2.savedAt[it.id] = isoNow(); o2.written[it.id] = wroteRel;
       saveEntryOverrides(o2);
     }
     // tactics uses 改写（文本替换；tactics 目录通常为空，尽力而为）

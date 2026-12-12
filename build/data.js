@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-12T15:22:13",
- "builtAt": "2026-12-12T07:22:13Z",
+ "generated_at": "2026-12-12T17:35:56",
+ "builtAt": "2026-12-12T09:35:56Z",
  "SCHEMA": {
   "entry": [
    {
@@ -4492,6 +4492,64 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-ct-flash-01",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "flash",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "二箱",
+   "target": "喷泉",
+   "title": "CT 二箱后丢喷泉单向闪人同出，原地右键跳投",
+   "oneline": "二箱→喷泉，右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二箱",
+    "喷泉"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-flash-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "cterxianghoudiuxiangshanrentongchuyuandiyoujiantiaotou",
+    "erxiang",
+    ""
+   ],
+   "pyi": [
+    "ctexhdxsrtcydyjtt",
+    "ex",
+    ""
+   ]
+  },
+  {
    "id": "inferno-ct-flash-02",
    "map": "de_inferno",
    "side": "CT",
@@ -4552,6 +4610,352 @@ window.PLAYBOOK = {
     "majorbxs",
     "sd",
     "b"
+   ]
+  },
+  {
+   "id": "inferno-ct-flash-03",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "flash",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "棺材",
+   "target": "黄墙",
+   "title": "CT 站棺材后单向闪黄墙，原地右键跳投",
+   "oneline": "棺材→黄墙，右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "棺材",
+    "黄墙"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-flash-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-flash-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-flash-03/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctzhancaihouxiangshanhuangqiangyuandiyoujiantiaotou",
+    "cai",
+    "huangqiang"
+   ],
+   "pyi": [
+    "ctzchxshqydyjtt",
+    "c",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-flash-04",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "三箱",
+   "target": "三箱",
+   "title": "CT 站三箱丢单向闪，原地左键直投",
+   "oneline": "三箱→三箱，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "三箱"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-flash-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-flash-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-flash-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctzhansanxiangdiuxiangshanyuandizuojianzhitou",
+    "sanxiang",
+    "sanxiang"
+   ],
+   "pyi": [
+    "ctzsxdxsydzjzt",
+    "sx",
+    "sx"
+   ]
+  },
+  {
+   "id": "inferno-ct-flash-05",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "flash",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "沙袋",
+   "target": "香蕉道",
+   "title": "CT 站沙袋丢蕉道瞬爆闪，原地双键直投",
+   "oneline": "沙袋→香蕉道，双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "香蕉道"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-flash-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-flash-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-flash-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctzhanshadaidiudaoshunbaoshanyuandishuangjianzhitou",
+    "shadai",
+    "dao"
+   ],
+   "pyi": [
+    "ctzsdddsbsydsjzt",
+    "sd",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-ct-flash-06",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "一箱",
+   "target": "黄墙",
+   "title": "CT 站一箱后单向闪黄墙人闪同出，原地左键直投",
+   "oneline": "一箱→黄墙，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "一箱",
+    "黄墙"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-flash-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-flash-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-flash-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctzhanyixianghouxiangshanhuangqiangrenshantongchuyuandizuojianzhitou",
+    "yixiang",
+    "huangqiang"
+   ],
+   "pyi": [
+    "ctzyxhxshqrstcydzjzt",
+    "yx",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-flash-07",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 死点",
+   "target": "B 死点",
+   "title": "CT B死点单向闪 爆后拉出，原地左键直投",
+   "oneline": "B 死点→B 死点，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 死点"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-flash-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-flash-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-flash-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctbsidianxiangshanbaohouchuyuandizuojianzhitou",
+    "bsidian",
+    "bsidian"
+   ],
+   "pyi": [
+    "ctbsdxsbhcydzjzt",
+    "bsd",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-ct-he-01",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "he",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "木板/车位",
+   "target": "匪口",
+   "title": "CT 车位炸匪口雷，w或者shift+w一步跑投",
+   "oneline": "木板/车位→匪口，W一步左键",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "匪口"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-he-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-he-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-he-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctcheweifeikouleiwhuozheshiftwyibupaotou",
+    "banchewei",
+    "feikou"
+   ],
+   "pyi": [
+    "ctcwfklwhzshiftwybpt",
+    "bcw",
+    "fk"
    ]
   },
   {
@@ -4923,6 +5327,470 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-ct-smoke-05",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "草车",
+   "target": "匪口",
+   "title": "CT 草车桶后补匪口双向烟，原地左键跳投",
+   "oneline": "草车→匪口，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "草车",
+    "匪口"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctchetonghoubufeikoushuangxiangyanyuandizuojiantiaotou",
+    "che",
+    "feikou"
+   ],
+   "pyi": [
+    "ctcthbfksxyydzjtt",
+    "c",
+    "fk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-06",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "拱门",
+   "target": "连接",
+   "title": "CT 拱门外架A连接漏缝烟，原地双键直投",
+   "oneline": "拱门→连接，双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "拱门",
+    "连接"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctgongmenwaijiaalianjiefengyanyuandishuangjianzhitou",
+    "gongmen",
+    "lianjie"
+   ],
+   "pyi": [
+    "ctgmwjaljfyydsjzt",
+    "gm",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-07",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "direct",
+   "origin": "棺材",
+   "target": "黄墙",
+   "title": "CT 棺材被封烟时单向闪黄墙人同出，W跑投",
+   "oneline": "棺材→黄墙，跑左键",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "棺材",
+    "黄墙"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "跑左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctcaibeifengyanshixiangshanhuangqiangrentongchuwpaotou",
+    "cai",
+    "huangqiang"
+   ],
+   "pyi": [
+    "ctcbfysxshqrtcwpt",
+    "c",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-08",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": "匪口",
+   "title": "CT 教堂旁瞄小方块丢蕉道匪口烟，原地左键跳投",
+   "oneline": "教堂→匪口，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "匪口"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctjiaopangmiaoxiaofangdiudaofeikouyanyuandizuojiantiaotou",
+    "jiao",
+    "feikou"
+   ],
+   "pyi": [
+    "ctjpmxfddfkyydzjtt",
+    "j",
+    "fk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-09",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": "匪口",
+   "title": "CT 警家丢双向匪口烟 瞄大黑斑下的小黑斑，原地左键跳投",
+   "oneline": "警家→匪口，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "匪口"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-09/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctjingjiadiushuangxiangfeikouyanmiaodaheixiadexiaoheiyuandizuojiantiaotou",
+    "jingjia",
+    "feikou"
+   ],
+   "pyi": [
+    "ctjjdsxfkymdhxdxhydzjtt",
+    "jj",
+    "fk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-10",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "石板",
+   "target": "香蕉道",
+   "title": "CT 石板后丢蕉道卷帘门烟，原地左键直投",
+   "oneline": "石板→香蕉道，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "香蕉道"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-10/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctbanhoudiudaomenyanyuandizuojianzhitou",
+    "ban",
+    "dao"
+   ],
+   "pyi": [
+    "ctbhddmyydzjzt",
+    "b",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-11",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "书房",
+   "target": "连接",
+   "title": "CT 书房架A连接单向烟，原地左键直投",
+   "oneline": "书房→连接，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "书房",
+    "连接"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-11/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctfangjiaalianjiexiangyanyuandizuojianzhitou",
+    "fang",
+    "lianjie"
+   ],
+   "pyi": [
+    "ctfjaljxyydzjzt",
+    "f",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-12",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "小凹槽",
+   "target": "T字连接",
+   "title": "CT 小凹槽旁架T连接露缝烟，原地双键直投",
+   "oneline": "小凹槽→T字连接，双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "小凹槽",
+    "T字连接"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-12/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ctxiaopangjiatlianjielufengyanyuandishuangjianzhitou",
+    "xiao",
+    "tzilianjie"
+   ],
+   "pyi": [
+    "ctxpjtljlfyydsjzt",
+    "x",
+    "tzlj"
+   ]
+  },
+  {
    "id": "inferno-t-flash-01",
    "map": "de_inferno",
    "side": "T",
@@ -5224,6 +6092,64 @@ window.PLAYBOOK = {
     "bdjjss",
     "b",
     "sj"
+   ]
+  },
+  {
+   "id": "inferno-t-flash-07",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "侧道",
+   "target": "A二楼",
+   "title": "T 侧道进楼梯冲A二楼闪人同出，左侧对齐砖原地左键直投",
+   "oneline": "侧道→A二楼，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "侧道",
+    "A二楼"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-flash-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-flash-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-flash-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tcedaojinloutiaerloushanrentongchuzuoceduiyuandizuojianzhitou",
+    "cedao",
+    "aerlou"
+   ],
+   "pyi": [
+    "tcdjltaelsrtczcdydzjzt",
+    "cd",
+    "ael"
    ]
   },
   {
@@ -8198,6 +9124,9 @@ window.PLAYBOOK = {
     "中远匪口"
    ],
    "tags": [],
+   "sets": [
+    "匪家一点多用"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -8645,6 +9574,9 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [],
+   "sets": [
+    "匪家一点多用"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -8703,6 +9635,9 @@ window.PLAYBOOK = {
     "跳台下"
    ],
    "tags": [],
+   "sets": [
+    "匪家一点多用"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -8761,6 +9696,9 @@ window.PLAYBOOK = {
     "B 小"
    ],
    "tags": [],
+   "sets": [
+    "匪家一点多用"
+   ],
    "related": [],
    "source": {
     "kind": "self",

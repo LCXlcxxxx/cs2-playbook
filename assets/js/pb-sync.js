@@ -81,6 +81,9 @@ function saveRetiredStore(st) {
 
 // 「文件是唯一真相」对账（I19）：data.js 的 builtAt ≥ 暂存 savedAt ⇒ 文件已收录该修改，
 // 暂存自动退役进搁置区（显示回落磁盘值）。R4：无 builtAt 的旧产物视为 0，一律不退役。
+// I61：另一个必要条件是**该修改已写进文件**（written === true）。没写盘的暂存（没关联文件夹 /
+// 写盘被挡）并不在新的 build 里——此前照样退役，用户没落盘的录入就从列表里消失了
+// （「录过但没有了」的第二个开关；第一个是 initRootHandle 顶掉直连句柄）。
 function retireStaleOverrides() {
   const builtAt = (data && typeof data.builtAt === "string") ? data.builtAt : "";
   if (!builtAt) return 0;
@@ -96,6 +99,7 @@ function retireStaleOverrides() {
   let ovDirty = false;
   for (const [id, at] of Object.entries(ov.savedAt || {})) {
     if (!(builtAt >= at)) continue;
+    if (written[id] !== true) continue;   // I61：没写进文件的修改保持待写，永不退役
     const st = retiredStore();
     let item = null;
     if (ov.edited[id]) item = { ...ov.edited[id] };
@@ -121,7 +125,7 @@ function retireStaleOverrides() {
   const cov = calloutsOverlay();
   let covDirty = false;
   for (const [mapKey, snap] of Object.entries(cov)) {
-    if (!snap || !(builtAt >= snap.savedAt)) continue;
+    if (!snap || snap.written !== true || !(builtAt >= snap.savedAt)) continue;   // I61：同上
     const st = retiredStore();
     st.callouts[mapKey] = { item: { ...snap }, retiredAt: now };
     saveRetiredStore(st);
@@ -140,6 +144,7 @@ function retireStaleOverrides() {
   let tovDirty = false;
   for (const [id, at] of Object.entries(tov.savedAt || {})) {
     if (!(builtAt >= at)) continue;
+    if (twritten[id] !== true) continue;   // I61：同条目段——没写盘的修改不退役
     const st = retiredStore();
     let item = null;
     if (tov.edited[id]) item = { ...tov.edited[id] };
@@ -219,7 +224,22 @@ async function idbRootSet(key, val) {
   });
 }
 let rootPerm = "none";   // none | need-permission | ready（I17：句柄不再丢弃）
+
+// I61：本地直连已接管时，「项目文件夹」就是 pb-bridge.js 挂上的虚拟句柄，没有浏览器授权可刷新。
+// initRootHandle / initFsHandle 是为原生句柄写的（从 IndexedDB 取回句柄、问浏览器授权），
+// 直连模式下不能再跑那一套。
+function bridgeOwnsFiles() {
+  return typeof PB_BRIDGE !== "undefined" && PB_BRIDGE.available;
+}
 async function initRootHandle() {
+  if (bridgeOwnsFiles()) {
+    // I61（用户实测「68 条修改待写入文件」）：分拣台「全部导入」前会调本函数刷新授权旗标。
+    // 原生逻辑会用 IndexedDB 里的句柄（直连模式下是 null）把虚拟句柄顶掉、rootPerm 掉回 none——
+    // 于是导入的条目与图片只进浏览器暂存、硬盘上什么都没写，且这一页之后的所有修改都写不进
+    // 硬盘（⚡ 徽标仍是绿的，零提示），直到刷新。虚拟句柄不需要授权；万一被顶掉就重新挂回。
+    if (rootPerm !== "ready" || !rootDirHandle) await bridgeAttach();
+    return rootPerm === "ready" && !!rootDirHandle;
+  }
   if (!window.showDirectoryPicker) { rootPerm = "none"; return false; }
   try { rootDirHandle = (await idbRootGet("root")) || null; } catch { rootDirHandle = null; }
   if (!rootDirHandle) { rootPerm = "none"; return false; }
@@ -649,9 +669,17 @@ async function syncAllPending(silent = false) {
     if (!entry) { await removeIdbImage(key); delete idbURLCache[key]; continue; }   // 条目已删，清孤儿
     const path = await writeEntryImage(entry, slot, blob, ext);
     if (!path) { fail++; continue; }
+    // I61：图已落盘 → 条目里的 idb: 路径改回 media/ 真路径。此前只改 ov.edited，分拣台/离线新增的
+    // 条目在 ov.added 里改不到——补写后 IndexedDB 记录已删，图就一直显示占位图标到下次 build
+    const real = `media/${entry.map}/${entryId}/${path}`;
+    const fixPaths = item => {
+      const im = item?.images?.find(x => x.path === `idb:${key}`);
+      if (im) im.path = real;
+    };
     const ov = entryOverrides();
-    const im = ov.edited?.[entryId]?.images?.find(x => x.path === `idb:${key}`);
-    if (im) im.path = `media/${entry.map}/${entryId}/${path}`;
+    fixPaths(ov.edited?.[entryId]);
+    fixPaths((ov.added || []).find(a => a.id === entryId));
+    fixPaths(entry);   // 内存里正在显示的对象
     saveEntryOverrides(ov);
     await removeIdbImage(key);
     delete idbURLCache[key];
@@ -762,6 +790,8 @@ async function refreshSyncBadge() {
 async function onSyncBadgeClick() {
   const pendingN = await pendingWorkCount();
   if (pendingN > 0) {
+    // I61：直连可用但句柄被顶掉（历史 bug 残留态）——先挂回来再补写，别把人往不存在的 🔑 上引
+    if (bridgeOwnsFiles() && (rootPerm !== "ready" || !rootDirHandle)) await bridgeAttach();
     if (rootPerm !== "ready") {
       toast("这些修改要先写回项目文件（点 🔑 重新授权后自动写入）；bat 只负责把项目文件刷进页面和发布包");
       return;
@@ -1223,6 +1253,12 @@ let fsHandle = null;      // 关联的 data/callouts.json 文件句柄（Indexed
 let fsStatus = "init";    // ready | need-permission | need-link | unsupported | init
 
 async function initFsHandle() {
+  if (bridgeOwnsFiles()) {
+    // I61：报点文件的自动保存同样走直连虚拟句柄。原生逻辑会把句柄换成 null、fsStatus=need-link，
+    // 直连模式下打开一次报点编辑器，自动保存就静默退回「要手动选文件」
+    if (fsStatus !== "ready" || !fsHandle) await bridgeAttach();
+    return;
+  }
   if (!window.showOpenFilePicker) { fsStatus = "unsupported"; return; }
   try {
     fsHandle = (await idbGet("callouts")) || null;

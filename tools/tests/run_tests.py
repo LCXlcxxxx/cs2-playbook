@@ -1304,6 +1304,68 @@ def i60_set_manager(page, base):
     page.wait_for_timeout(600)
 
 
+@case("I61/没写进文件的修改永不退役：新 builtAt 下未写盘暂存保留、已写盘的才退役（条目/战术板/报点）")
+def i61_retire_guard(page, base):
+    """用户实测「之前录过的道具没有了」的第二个开关：对账只看 builtAt ≥ savedAt，
+    不看这笔修改有没有写进文件——没写盘的录入被当成「文件已收录」归档，从列表里消失。
+    （第一个开关=直连句柄被顶掉，见 bridge_smoke 的分拣台导入用例）"""
+    goto(page, base)
+    ids = page.evaluate("""() => PLAYBOOK.entries.filter(e => e.map === 'de_mirage'
+        && !['broken','retired'].includes(e.status)).slice(0, 2).map(e => e.id)""")
+    assert len(ids) == 2, f"需要两个 Mirage 条目做夹具：{ids}"
+    tids = page.evaluate("() => (PLAYBOOK.tactics || []).slice(0, 1).map(t => t.id)")
+    seeded = page.evaluate("""([a, b, tids]) => {
+        const old = '2020-01-01T00:00:00Z';   // 比 data.js 的 builtAt 还旧
+        const diskA = PLAYBOOK.entries.find(e => e.id === a), diskB = PLAYBOOK.entries.find(e => e.id === b);
+        const ov = { edited: {}, added: [], deleted: [], savedAt: {}, written: {} };
+        ov.edited[a] = { ...diskA, title: 'I61-未写盘-必须保留' }; ov.savedAt[a] = old; ov.written[a] = false;
+        ov.edited[b] = { ...diskB, title: 'I61-已写盘-应退役' }; ov.savedAt[b] = old; ov.written[b] = true;
+        ov.added.push({ ...diskA, id: 'i61-unsaved-add', title: 'I61-未写盘新增-必须保留' });
+        ov.savedAt['i61-unsaved-add'] = old; ov.written['i61-unsaved-add'] = false;
+        localStorage.setItem(ENTRY_OV_KEY, JSON.stringify(ov));
+        if (tids.length) {
+            const t = PLAYBOOK.tactics.find(x => x.id === tids[0]);
+            localStorage.setItem(TACTIC_OV_KEY, JSON.stringify({
+                edited: { [tids[0]]: { ...t, title: 'I61-战术板未写盘-必须保留' } },
+                added: [], deleted: [], savedAt: { [tids[0]]: old }, written: { [tids[0]]: false } }));
+        }
+        localStorage.setItem(EDITOR_KEY, JSON.stringify({
+            de_mirage: { savedAt: old, points: [{ name: 'I61未写盘点', u: 0.5, v: 0.5 }], removed: [], written: false },
+            de_dust2: { savedAt: old, points: [{ name: 'I61已写盘点', u: 0.5, v: 0.5 }], removed: [], written: true } }));
+        return { builtAt: PLAYBOOK.builtAt };
+    }""", [ids[0], ids[1], tids])
+    assert seeded["builtAt"], "data.js 缺 builtAt，用例无从判断"
+    res = page.evaluate("""([a, b, tids]) => {
+        const n = retireStaleOverrides();          // boot 的第一步就是这个（app.js init）
+        applyEntryOverrides(); applyTacticOverrides();
+        const ov = entryOverrides(), rst = retiredStore(), cov = calloutsOverlay(), tov = tacticOverrides();
+        return {
+          n,
+          editKept: ov.edited?.[a]?.title === 'I61-未写盘-必须保留' && ov.written?.[a] === false && !rst.entries[a],
+          writtenRetired: !ov.edited?.[b] && rst.entries[b]?.item?.title === 'I61-已写盘-应退役',
+          addKept: !!(ov.added || []).find(x => x.id === 'i61-unsaved-add'),
+          shown: data.entries.find(x => x.id === a)?.title === 'I61-未写盘-必须保留'
+                 && !!data.entries.find(x => x.id === 'i61-unsaved-add'),
+          tacKept: !tids.length || tov.edited?.[tids[0]]?.title === 'I61-战术板未写盘-必须保留',
+          calloutsKept: !!cov.de_mirage && cov.de_mirage.written === false && !rst.callouts.de_mirage,
+          calloutsWrittenRetired: !cov.de_dust2 && !!rst.callouts.de_dust2,
+        };
+    }""", [ids[0], ids[1], tids])
+    res["pending"] = page.evaluate("() => pendingWorkCount()")
+    assert res["editKept"], f"未写盘的条目修改被退役了：{res}"
+    assert res["addKept"] and res["shown"], f"未写盘的新增条目被退役了：{res}"
+    assert res["tacKept"], f"未写盘的战术板修改被退役了：{res}"
+    assert res["calloutsKept"], f"未写盘的报点修改被退役了：{res}"
+    assert res["pending"] == 3 + len(tids), f"未写盘的修改应全部保持「待写」：{res}"
+    # 已写盘的显示缓存照旧退役（文件确实已收录，才让显示回落磁盘值）
+    assert res["writtenRetired"] and res["calloutsWrittenRetired"] and res["n"] == 2, \
+        f"已写盘的暂存应正常退役进搁置区：{res}"
+    # 清理夹具
+    page.evaluate("""() => [ENTRY_OV_KEY, TACTIC_OV_KEY, EDITOR_KEY, RETIRED_KEY]
+        .forEach(k => localStorage.removeItem(k))""")
+    goto(page, base)
+
+
 @case("R3L2/行三簇：.row-left/.row-mid/.row-right 顺序与元素集合、两段空隙")
 def r3l2_row3cluster(page, base):
     goto(page, base); go_entries(page)
@@ -2480,6 +2542,7 @@ CASES = [
     r3l15_clear_on_empty,
     r3l18_columns_sideid,
     i60_set_manager,
+    i61_retire_guard,
     i52_name_guess,
     i53_bridge,
 r3l22_minimap,
