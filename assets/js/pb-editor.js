@@ -672,6 +672,215 @@ function openSpotPicker(mapKey, { mode = "origin", initial = "", onDone, onCance
   });
 }
 
+/* ---------------- I60：战术包管理面板（改名 / 批量标签 / 增删成员 / 删除套装）----------------
+   设计前提：sets 不是注册表，只是每条道具 .md 里的一个字符串数组（I47 定稿「文件是唯一权威」）。
+   因此「管理套装」＝批量改写成员条目的 sets 字段，全部走既有的覆盖层-写盘链（persistEntryEdits +
+   writeEntryFile + markEntryWritten），语义与在编辑器里逐条改完全一致，不引入新数据源。 */
+
+function openSetManager(name) {
+  if (pickerClose) pickerClose();
+  const membersOf = n => data.entries.filter(e => (Array.isArray(e.sets) ? e.sets : []).includes(n)
+    && !["broken", "retired"].includes(e.status));
+  const members = membersOf(name);
+  if (!members.length) { toast("这个战术包里没有可用道具"); return; }
+  const allSets = [...new Set(data.entries.flatMap(e => (Array.isArray(e.sets) ? e.sets : [])))];
+  // 候选成员：同地图、当前不在此套装里的条目（跨图混装没意义，按地图收敛）
+  const maps = [...new Set(members.map(e => e.map))];
+  const candidates = data.entries.filter(e => maps.includes(e.map)
+    && !(Array.isArray(e.sets) && e.sets.includes(name))
+    && !["broken", "retired"].includes(e.status));
+  const picked = new Set(members.map(e => e.id));   // 勾选中的成员（含原有）
+
+  const ov = document.createElement("div");
+  ov.className = "picker-overlay";
+  ov.innerHTML = `
+    <div class="picker-card pb-setmgr-card">
+      <div class="card-head"><h2>📦 编辑战术包</h2></div>
+
+      <div class="set-row">
+        <div class="set-label">套装名<span class="set-tip">改名会同步到所有成员条目</span></div>
+        <input class="manual-in" id="pb-sm-name" value="${escapeHtml(name)}"
+               placeholder="套装名" list="pb-sm-name-list">
+        <datalist id="pb-sm-name-list">
+          ${allSets.filter(s => s !== name).map(s => `<option value="${escapeHtml(s)}"></option>`).join("")}
+        </datalist>
+      </div>
+
+      <div class="set-row">
+        <div class="set-label">批量打标签<span class="set-tip">选中的成员会一起加上这些标签（已有的不重复）</span></div>
+        <span class="chips-row" id="pb-sm-tags"></span>
+        <span class="pick-row">
+          <input class="manual-in" id="pb-sm-tag-in" placeholder="输入标签回车添加，如：回防" style="max-width:280px">
+        </span>
+      </div>
+
+      <div class="set-row">
+        <div class="set-label">成员（${members.length} 个）
+          <span class="set-tip">取消勾选＝移出本套装（条目本身不会删除）</span></div>
+        <div class="pb-sm-members" id="pb-sm-members"></div>
+        ${candidates.length ? `<div class="set-label">可加入（同地图 ${maps.map(m => data.maps[m]?.cn || m).join("、")}）</div>
+        <div class="pb-sm-members" id="pb-sm-cands"></div>` : ""}
+      </div>
+
+      <div class="picker-foot">
+        <button type="button" class="editor-btn danger" id="pb-sm-del">删除整个套装</button>
+        <span class="picker-status" id="pb-sm-status">改动保存后立即写回条目文件</span>
+        <button type="button" class="editor-btn" id="pb-sm-cancel">取消</button>
+        <button type="button" class="editor-btn primary" id="pb-sm-save">保存</button>
+      </div>
+    </div>`;
+  document.body.appendChild(ov);
+
+  const newTags = new Set();
+  function drawTags() {
+    const box = $("#pb-sm-tags", ov);
+    box.innerHTML = [...newTags].map(t =>
+      `<span class="chip on">${escapeHtml(t)}<button type="button" class="chip-x" data-smtagx="${escapeHtml(t)}" title="删除">×</button></span>`
+    ).join("") || `<span class="chip-empty">未添加</span>`;
+    $$("[data-smtagx]", box).forEach(b => b.addEventListener("click", () => {
+      newTags.delete(b.dataset.smtagx); drawTags();
+    }));
+  }
+  function memberRow(e, inSet) {
+    return `<label class="pb-sm-row">
+      <input type="checkbox" data-sm-pick="${e.id}" ${inSet ? "checked" : ""}>
+      <img class="type-ico" src="${(TYPE_INFO[e.type] || {}).icon || "assets/icons/icon-he.svg"}" alt="">
+      <span class="pb-sm-title">${entryTitleHtml(e.title)}</span>
+      <span class="pb-sm-meta">${escapeHtml(e.origin || "")} → ${escapeHtml(targetDisplay(e))}</span>
+      <span class="pb-sm-st">${escapeHtml(STATUS_CN[e.status] || e.status)}</span>
+    </label>`;
+  }
+  function drawMembers() {
+    $("#pb-sm-members", ov).innerHTML = members.map(e => memberRow(e, true)).join("")
+      || `<div class="chip-empty">没有成员</div>`;
+    const candBox = $("#pb-sm-cands", ov);
+    if (candBox) {
+      candBox.innerHTML = candidates.map(e => memberRow(e, false)).join("")
+        || `<div class="chip-empty">同地图没有其他可加入的道具</div>`;
+    }
+    $$("[data-sm-pick]", ov).forEach(cb => cb.addEventListener("change", () => {
+      if (cb.checked) picked.add(cb.dataset.smPick); else picked.delete(cb.dataset.smPick);
+      drawStatus();
+    }));
+  }
+  function drawStatus() {
+    const el = $("#pb-sm-status", ov);
+    const nameNow = $("#pb-sm-name", ov).value.trim();
+    const changed = picked.size !== members.length
+      || [...picked].some(id => !members.some(m => m.id === id))
+      || nameNow !== name || newTags.size > 0;
+    el.textContent = changed ? `将修改 ${picked.size} 条道具` : "没有改动";
+  }
+  drawTags(); drawMembers();
+  $("#pb-sm-name", ov).addEventListener("input", drawStatus);
+  $("#pb-sm-tag-in", ov).addEventListener("keydown", ev => {
+    if (ev.key !== "Enter") return;
+    ev.preventDefault();
+    const v = ev.target.value.trim();
+    if (!v) return;
+    newTags.add(v); ev.target.value = ""; drawTags(); drawStatus();
+  });
+
+  const close = () => {
+    document.removeEventListener("keydown", onKey, true);
+    state.picking = false;
+    pickerClose = null;
+    ov.remove();
+    render();
+  };
+  function onKey(ev) {
+    if (ev.key === "Escape") { ev.preventDefault(); ev.stopPropagation(); close(); }
+  }
+  document.addEventListener("keydown", onKey, true);
+  pickerClose = close;
+  state.picking = true;
+
+  $("#pb-sm-cancel", ov).addEventListener("click", close);
+  ov.addEventListener("click", ev => { if (ev.target === ov) close(); });
+
+  async function applySets(plan) {
+    // plan = [{entry, next}]；next 是已经改好的完整条目对象
+    let wrote = 0;
+    for (const { entry, next } of plan) {
+      persistEntryEdits(next, entry);
+      const ok = await writeEntryFile(next);
+      if (ok) { markEntryWritten(next.id); wrote++; }
+    }
+    applyEntryOverrides();
+    refreshSyncBadge();
+    return { total: plan.length, wrote };
+  }
+
+  $("#pb-sm-save", ov).addEventListener("click", async ev => {
+    const btn = ev.currentTarget;
+    const nameNow = $("#pb-sm-name", ov).value.trim();
+    if (!nameNow) { toast("套装名不能为空"); return; }
+    if (/[,，"'、]/.test(nameNow)) { toast("套装名不能含逗号/引号（会导致 .md 往返丢失）"); return; }
+    const dup = allSets.includes(nameNow) && nameNow !== name;
+    if (dup && !btn.dataset.arm) {
+      btn.dataset.arm = "1";
+      btn.textContent = `并入「${nameNow}」？再点确认`;
+      setTimeout(() => { btn.dataset.arm = ""; btn.textContent = "保存"; }, 4000);
+      return;
+    }
+    btn.disabled = true; btn.textContent = "保存中…";
+
+    // 逐条计算新的 sets / tags：只动真正有变化的条目
+    const plan = [];
+    for (const e of data.entries) {
+      if (["broken", "retired"].includes(e.status)) continue;
+      const curSets = Array.isArray(e.sets) ? e.sets.slice() : [];
+      const curTags = Array.isArray(e.tags) ? e.tags.slice() : [];
+      const wasIn = curSets.includes(name);
+      const willBeIn = picked.has(e.id);
+
+      let nextSets = curSets.filter(s => s !== name);          // 先摘掉旧名（改名/移除共用）
+      if (willBeIn) nextSets.push(nameNow);                    // 再加回（可能是新名字）
+      nextSets = [...new Set(nextSets)];
+
+      let nextTags = curTags;
+      if (willBeIn && newTags.size) {
+        const add = [...newTags].filter(t => !curTags.includes(t));
+        if (add.length) nextTags = [...curTags, ...add];
+      }
+
+      const setsChanged = nextSets.length !== curSets.length
+        || nextSets.some((s, i) => s !== curSets[i]);
+      const tagsChanged = nextTags !== curTags;
+      if (setsChanged || tagsChanged) {
+        plan.push({ entry: e, next: { ...e, sets: nextSets, tags: nextTags } });
+      }
+    }
+
+    if (!plan.length) { btn.disabled = false; btn.textContent = "保存"; toast("没有需要修改的内容"); return; }
+    const { total, wrote } = await applySets(plan.map(p => ({ entry: p.entry, next: p.next })));
+    close();
+    toast(wrote === total
+      ? `已更新 ${total} 条道具并写回文件 ✓`
+      : `已更新 ${total} 条（其中 ${total - wrote} 条暂存浏览器，稍后自动补写）`);
+  });
+
+  $("#pb-sm-del", ov).addEventListener("click", async ev => {
+    const btn = ev.currentTarget;
+    if (!btn.dataset.arm) {
+      btn.dataset.arm = "1";
+      btn.textContent = `再点确认删除「${name}」`;
+      setTimeout(() => { btn.dataset.arm = ""; btn.textContent = "删除整个套装"; }, 4000);
+      return;
+    }
+    btn.disabled = true; btn.textContent = "删除中…";
+    const plan = members.map(e => ({
+      entry: e,
+      next: { ...e, sets: (Array.isArray(e.sets) ? e.sets : []).filter(s => s !== name) },
+    }));
+    const { total, wrote } = await applySets(plan);
+    close();
+    toast(wrote === total
+      ? `已从 ${total} 条道具里移除该套装（条目本身保留）✓`
+      : `已移除 ${total} 条（${total - wrote} 条暂存浏览器）`);
+  });
+}
+
 /* ---------------- 全局设置弹层（I17）---------------- */
 
 function openSettings() {

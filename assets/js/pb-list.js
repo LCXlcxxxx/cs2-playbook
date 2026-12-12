@@ -244,6 +244,8 @@ function setRowHtml(name, items) {
       <span class="set-fold">${open ? "▾" : "▸"}</span>
       <span class="row-title">📦 ${escapeHtml(name)}</span>
       <span class="runbook-btn" data-setrunbook="${escapeHtml(name)}" title="开战连翻：逐张翻看这套道具（Esc 退出）">🚀 开战</span>
+      <span class="runbook-btn pb-set-edit" data-setedit="${escapeHtml(name)}"
+            title="编辑这个战术包：改名 / 批量打标签 / 增删成员 / 删除套装">✏️ 编辑</span>
       <span class="set-count">${items.length} 个道具</span>
     </button>
     ${open ? `<div class="set-members">${groupItemsHtml(items)}</div>` : ""}`;
@@ -319,6 +321,8 @@ function entryListPanel(visible) {
   $$(".pkg-row", wrap).forEach(row => row.addEventListener("click", ev => {
     const rbtn = ev.target.closest("[data-setrunbook]");
     if (rbtn) { openSetRunbook(rbtn.dataset.setrunbook); return; }   // R2-B：开战连翻
+    const ebtn = ev.target.closest("[data-setedit]");
+    if (ebtn) { openSetManager(ebtn.dataset.setedit); return; }       // I60：套装管理
     const name = row.dataset.setrow;
     setsExpanded.has(name) ? setsExpanded.delete(name) : setsExpanded.add(name);
     render();

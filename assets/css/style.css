@@ -2332,6 +2332,35 @@ min-height 兜底，带图条目不受影响）；无「需要 hidden 被压制�
 /* I54：表里混着别的图的行（换了素材范围却还留着上次的行）——琥珀色提示 + 一键清理 */
 .sort-problem.pb-foreign { color: #ffcf70; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .sort-problem.pb-foreign .editor-btn.mini { padding: 2px 8px; font-size: 12px; }
+
+/* ================= I60：战术包管理面板 ================= */
+.pb-setmgr-card { width: min(760px, 96vw); max-height: 88vh; overflow-y: auto; }
+.pb-sm-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+.pb-sm-row:hover { background: var(--panel-2); border-color: var(--line); }
+.pb-sm-row input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); flex: none; }
+.pb-sm-row .type-ico { width: 20px; height: 20px; flex: none; }
+.pb-sm-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pb-sm-meta { font-size: 15px; color: var(--text-dim); white-space: nowrap; }
+.pb-sm-st { font-size: 14px; color: var(--text-dim); white-space: nowrap; flex: none; }
+.pb-sm-members {
+  max-height: 240px;
+  overflow-y: auto;
+  margin: 6px 0 4px;
+  padding: 4px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.pb-set-edit { color: #9ecbff; border-color: #3b5c86; background: rgba(90, 162, 247, 0.10); }
 .picker-quick {
   display: flex;
   flex-wrap: wrap;

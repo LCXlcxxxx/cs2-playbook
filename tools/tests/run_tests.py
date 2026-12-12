@@ -1178,6 +1178,132 @@ def i54_drop_draft_and_map_switch(page, base):
     }""")
 
 
+@case("I60/战术包管理面板：改名全部成员 + 批量标签 + 增删成员 + 删除套装")
+def i60_set_manager(page, base):
+    goto(page, base)
+    go_entries(page)
+    page.wait_for_timeout(500)
+    found = page.evaluate("""() => {
+        const btn = document.querySelector('[data-setedit]');
+        return btn ? btn.dataset.setedit : null;
+    }""")
+    assert found, "套装行应有「✏️ 编辑」入口（此前只有开战，无法管理）"
+    setname = found
+    orig = page.evaluate("""(n) => PLAYBOOK.entries
+        .filter(e => (e.sets || []).includes(n))
+        .map(e => ({ id: e.id, tags: [...(e.tags || [])] }))""", setname)
+    assert orig, f"套装 {setname} 应有成员"
+
+    # 打开面板 → 断言结构
+    page.evaluate("""(n) => {
+        const b = [...document.querySelectorAll('[data-setedit]')]
+            .find(x => x.dataset.setedit === n);
+        b.click();
+    }""", setname)
+    page.wait_for_timeout(600)
+    panel = page.evaluate("""() => ({
+        open: !!document.querySelector('.pb-setmgr-card'),
+        members: document.querySelectorAll('#pb-sm-members .pb-sm-row').length,
+        hasTags: !!document.querySelector('#pb-sm-tag-in'),
+        hasSave: !!document.querySelector('#pb-sm-save'),
+        hasDel: !!document.querySelector('#pb-sm-del'),
+    })""")
+    assert panel["open"] and panel["hasSave"] and panel["hasDel"], f"面板结构不全: {panel}"
+    assert panel["members"] == len(orig), f"成员数应 {len(orig)}: {panel}"
+
+    # 改名 + 批量标签（走 UI 输入）
+    NEW = setname + "-T60"
+    page.evaluate("""(args) => {
+        const [newName] = args;
+        const inp = document.querySelector('#pb-sm-name');
+        inp.value = newName;
+        inp.dispatchEvent(new Event('input', { bubbles: true }));
+        const tag = document.querySelector('#pb-sm-tag-in');
+        tag.value = 'T60标签';
+        tag.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }));
+    }""", [NEW])
+    page.wait_for_timeout(300)
+    page.evaluate("""() => document.querySelector('#pb-sm-save').click()""")
+    page.wait_for_timeout(2000)
+    after = page.evaluate("""(args) => {
+        const [oldN, newN] = args;
+        const ov = JSON.parse(localStorage.getItem('pb-entries-v1') || '{}');
+        const edited = Object.entries(ov.edited || {});
+        return {
+            newNameN: edited.filter(([, v]) => (v.sets || []).includes(newN)).length,
+            oldNameN: edited.filter(([, v]) => (v.sets || []).includes(oldN)).length,
+            taggedN: edited.filter(([, v]) => (v.tags || []).includes('T60标签')).length,
+        };
+    }""", [setname, NEW])
+    assert after["newNameN"] == len(orig), f"改名应对全部成员生效: {after}"
+    assert after["oldNameN"] == 0, f"旧名应清除: {after}"
+    assert after["taggedN"] == len(orig), f"批量标签应对全部成员生效: {after}"
+
+    # 再加一个成员：勾选一个候选
+    page.evaluate("""(newN) => {
+        const b = [...document.querySelectorAll('[data-setedit]')]
+            .find(x => x.dataset.setedit === newN);
+        b.click();
+    }""", NEW)
+    page.wait_for_timeout(600)
+    added = page.evaluate("""() => {
+        const cand = document.querySelector('#pb-sm-cands [data-sm-pick]');
+        if (!cand) return null;
+        cand.checked = true;
+        cand.dispatchEvent(new Event('change', { bubbles: true }));
+        return cand.dataset.smPick;
+    }""")
+    page.wait_for_timeout(300)
+    page.evaluate("""() => document.querySelector('#pb-sm-save').click()""")
+    page.wait_for_timeout(2000)
+    if added:
+        ok_add = page.evaluate("""(args) => {
+            const [id, newN] = args;
+            const ov = JSON.parse(localStorage.getItem('pb-entries-v1') || '{}');
+            const it = (ov.edited || {})[id];
+            return !!(it && (it.sets || []).includes(newN));
+        }""", [added, NEW])
+        assert ok_add, "新增成员应写入该条目的 sets"
+
+    # 删除整个套装
+    page.evaluate("""(newN) => {
+        const b = [...document.querySelectorAll('[data-setedit]')]
+            .find(x => x.dataset.setedit === newN);
+        b.click();
+    }""", NEW)
+    page.wait_for_timeout(600)
+    page.evaluate("""() => document.querySelector('#pb-sm-del').click()""")
+    page.wait_for_timeout(300)
+    page.evaluate("""() => document.querySelector('#pb-sm-del').click()""")   # 两段确认
+    page.wait_for_timeout(2000)
+    gone = page.evaluate("""(newN) => {
+        const ov = JSON.parse(localStorage.getItem('pb-entries-v1') || '{}');
+        return Object.values(ov.edited || {}).filter(v => (v.sets || []).includes(newN)).length;
+    }""", NEW)
+    assert gone == 0, f"删除套装后不应再有成员引用: {gone}"
+    # 条目本身必须还在（只摘 sets）
+    still = page.evaluate("""(ids) => ids.filter(id =>
+        (PLAYBOOK.entries || []).some(e => e.id === id)).length""", [e["id"] for e in orig])
+    assert still == len(orig), "删除套装不应删除条目本身"
+
+    # 清理：还原成原套装名并清掉测试标签
+    page.evaluate("""(args) => {
+        const [oldN, ids] = args;
+        const ov = JSON.parse(localStorage.getItem('pb-entries-v1') || '{}');
+        for (const id of ids) {
+            const it = (ov.edited || {})[id];
+            if (!it) continue;
+            it.sets = [oldN];
+            it.tags = (it.tags || []).filter(t => t !== 'T60标签');
+        }
+        localStorage.setItem('pb-entries-v1', JSON.stringify(ov));
+        location.reload();
+    }""", [setname, [e["id"] for e in orig]])
+    page.wait_for_load_state("domcontentloaded")
+    H.wait_boot(page)
+    page.wait_for_timeout(600)
+
+
 @case("R3L2/行三簇：.row-left/.row-mid/.row-right 顺序与元素集合、两段空隙")
 def r3l2_row3cluster(page, base):
     goto(page, base); go_entries(page)
@@ -2353,6 +2479,7 @@ CASES = [
     r3l12_sortext,
     r3l15_clear_on_empty,
     r3l18_columns_sideid,
+    i60_set_manager,
     i52_name_guess,
     i53_bridge,
 r3l22_minimap,
