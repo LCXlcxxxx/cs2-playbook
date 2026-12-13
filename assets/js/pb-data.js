@@ -36,8 +36,41 @@ function dumpTacticMd(t) {
       lines.push(`  - {${parts.join(", ")}}`);
     }
   }
-  lines.push("---", "", (t.body || "").trim());
+  // I64：没带正文原文的对象（构建产物 / 页面内保存）用切好的节还原，绝不能写成空正文
+  lines.push("---", "", tacticBodyOf(t).trim());
   return lines.join("\n") + "\n";
+}
+
+// I64：战术板正文在页面里有两种形态——编辑器/读盘拿到的是 body 原文，构建产物（data.js）只有按 ##
+// 切好的 sections（没有 body）。两者必须能互推，否则三处出事：① 页面内保存（划动线等）把没有 body
+// 的构建产物写回文件 = 文件里的 ## 要点被清空（界面当时还看得见，下次 build 后才发现）；
+// ② 没关联文件夹时编辑器正文框是空的；③ 新建板 / 改完正文，卡片一直显示旧的 sections（直到下次 build）。
+// 互推口径只在这三个函数里（writeTacticFile 写盘前还会优先取文件里现有的正文原文）。
+// 「这份对象自己带的正文」：undefined = 没带（构建产物），用节还原；"" = 明确清空，照写。
+function tacticBodyOf(t) {
+  if (t && typeof t.body === "string") return t.body;
+  return sectionsToBody(t && t.sections);
+}
+function sectionsToBody(sections) {
+  return (Array.isArray(sections) ? sections : []).map(s => {
+    const title = s && s.title ? `## ${s.title}\n` : "";   // 第一个 ## 之前的行属于无标题节
+    return title + (s && Array.isArray(s.lines) ? s.lines.join("\n") : "");
+  }).join("\n");
+}
+// 与 pb.py build 同规则：正文按 ## 分节，节内非空行各去首尾空白
+function tacticSections(body) {
+  const sections = [];
+  let cur = { title: "", lines: [] };
+  for (const line of String(body || "").split(/\r?\n/)) {
+    if (line.startsWith("## ")) {
+      if (cur.title || cur.lines.length) sections.push(cur);
+      cur = { title: line.slice(3).trim(), lines: [] };
+    } else if (line.trim()) {
+      cur.lines.push(line.trim());
+    }
+  }
+  if (cur.title || cur.lines.length) sections.push(cur);
+  return sections;
 }
 
 // 行内值小解析器（I39）：只处理 dumpTacticMd 会产出的形态（引号标量/行内数组/行内字典），

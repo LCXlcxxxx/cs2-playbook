@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import secrets
 import shutil
 import socket
@@ -219,6 +220,43 @@ JS_AFTER_RELOAD = """(id) => {
                            return b && !b.hidden ? b.textContent : null; })() };
 }"""
 
+# I64：走真实界面在板上划一条动线（✍️ 划动线 → 点步骤卡 → 地图两点）。板对象是构建产物、没有 body 原文，
+# 页面内保存原样把它写回文件——修之前文件里的 ## 要点会被清空，且写完不记账（顶栏一直挂「待写入」）。
+JS_BOARD_LINE = """async () => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const board = data.tactics.find(t => (t.sections || []).length >= 2 && typeof t.body === "undefined");
+  if (!board) return { skipped: true };
+  board.roles = [{ name: "I64探针" }];                                   // 只改内存：划线要求步骤已指派角色
+  board.timeline = [{ t: "1:30", role: 1, text: "I64 探针步骤" }];
+  const before = { map: state.map, layer: state.mapLayer, tl: state.tlBoard, manage: state.manage };
+  state.manage = true; document.body.classList.add("pb-manage");
+  state.map = board.map; state.mapLayer = "timeline"; state.tlBoard = board.id; render();
+  await sleep(350);
+  try {
+    document.querySelector("[data-tlline]").click();                     // ✍️ 划动线
+    await sleep(250);
+    const row = [...document.querySelectorAll(".tl-step")].find(r => r.textContent.includes("I64 探针步骤"));
+    row.dispatchEvent(new MouseEvent("click", { bubbles: true }));        // 选中步骤卡（与真实点击同路径）
+    await sleep(250);
+    if (!(tlLineDraw && tlLineDraw.oi != null)) return { error: "步骤卡没选中", oi: tlLineDraw && tlLineDraw.oi };
+    const el = document.querySelector(".map-card") || document.querySelector("#cards .card");
+    const rect = document.querySelector("img.radar").getBoundingClientRect();
+    for (const [u, v] of [[0.3, 0.3], [0.6, 0.55]]) {                     // 地图上点起点、终点
+      el.dispatchEvent(new MouseEvent("click", { bubbles: true,
+        clientX: rect.left + rect.width * u, clientY: rect.top + rect.height * v }));
+      await sleep(200);
+    }
+    await sleep(600);                                                    // 等写盘的 promise 落定
+    const ov = tacticOverrides();
+    return { id: board.id, first: board.sections[0].title, n: board.sections.length,
+             line: board.timeline[0].line || null, written: ov.written?.[board.id],
+             pending: await pendingWorkCount() };
+  } finally {
+    state.manage = before.manage; if (!before.manage) document.body.classList.remove("pb-manage");
+    state.map = before.map; state.mapLayer = before.layer; state.tlBoard = before.tl; render();
+  }
+}"""
+
 # I63：重建数据后重开——此刻浏览器里只剩「已写盘的显示缓存」，文件里就是同一份内容
 JS_BEFORE_REBUILD = """() => {
   const ov = entryOverrides(), cov = calloutsOverlay();
@@ -230,12 +268,15 @@ JS_BEFORE_REBUILD = """() => {
            builtAt: PLAYBOOK.builtAt, entries: PLAYBOOK.entries.length };
 }"""
 
-JS_AFTER_REBUILD = """(ids) => {
+JS_AFTER_REBUILD = """(arg) => {
   const ov = entryOverrides(), cov = calloutsOverlay(), tov = tacticOverrides(), rst = retiredStore();
   const badge = document.getElementById("sync-badge");
+  const board = PLAYBOOK.tactics.find(t => t.id === arg.board);
   return {
     builtAt: PLAYBOOK.builtAt,
-    inData: ids.filter(id => PLAYBOOK.entries.some(e => e.id === id)).length,   // 只存在于重建后数据里的条目
+    inData: arg.ids.filter(id => PLAYBOOK.entries.some(e => e.id === id)).length,   // 只存在于重建后数据里的条目
+    boardSections: (board && board.sections || []).length,
+    boardFirst: board && board.sections && board.sections[0] ? board.sections[0].title : null,
     available: PB_BRIDGE.available, rootPerm,
     left: Object.keys(ov.edited || {}).length + (ov.added || []).length + Object.keys(ov.savedAt || {}).length
         + Object.keys(cov).length + Object.keys(tov.edited || {}).length + (tov.added || []).length,
@@ -490,6 +531,24 @@ def run() -> tuple[bool, list[str]]:
                     need(bh_file.exists() and "I61 徽标补写" in bh_file.read_text(encoding="utf-8"),
                          "徽标补写的内容没落盘")
 
+                    # ---- I64：页面内保存（划动线）不许把文件里的 ## 要点正文清空 ----
+                    # （做 I63 时实证的老 bug：板对象是只有 sections、没有 body 的构建产物，原样写回 = 空正文）
+                    bl = page.evaluate(JS_BOARD_LINE)
+                    need(not bl.get("skipped"), f"前置：沙箱里应有一块带 ## 要点的板：{bl}")
+                    need(not bl.get("error") and bl["line"] and bl["line"]["from"] and bl["line"]["to"],
+                         f"走真实界面划动线没成功：{bl}")
+                    board_file = scratch / "tactics" / f"{bl['id']}.md"
+                    board_txt = board_file.read_text(encoding="utf-8")
+                    # 点击坐标取整会让坐标差千分之几（0.3 → 0.2995），按容差比
+                    lm = re.search(r"line: \{from: \[([\d.]+), ([\d.]+)\], to: \[([\d.]+), ([\d.]+)\]\}", board_txt)
+                    need(lm and all(abs(float(a) - b) < 0.01 for a, b in
+                                    zip(lm.groups(), [0.3, 0.3, 0.6, 0.55])),
+                         f"页面内保存没有把动线写进文件：{(lm or 'no line')!r} {bl}")
+                    need(board_txt.count("## ") >= 2 and f"## {bl['first']}" in board_txt,
+                         f"页面内保存（划动线）把文件里的要点正文清空了（数据丢失）：{board_txt[-160:]!r}")
+                    need(bl["written"] is True and bl["pending"] == 0,
+                         f"页面内保存写盘成功后必须记账（否则顶栏一直挂「待写入」）：{bl}")
+
                     # ---- I63：用户原场景——录入落盘 → 重建数据 → 下次打开 ----
                     # （用户实拍：昨天没改任何东西，今天打开顶栏挂「20 条修改已搁置」。
                     #   根因 = 对账只看时间戳不看内容；这里把整条链路原样走一遍）
@@ -505,10 +564,12 @@ def run() -> tuple[bool, list[str]]:
                     page.goto(f"{http_url}#pb-bridge={port}:{token}")
                     page.wait_for_load_state("domcontentloaded")
                     page.wait_for_timeout(2600)
-                    post = page.evaluate(JS_AFTER_REBUILD, [eid, sid, bh["id"]])
+                    post = page.evaluate(JS_AFTER_REBUILD, {"ids": [eid, sid, bh["id"]], "board": bl["id"]})
                     need(post["available"] and post["rootPerm"] == "ready", f"重建后重开页面未直连：{post}")
                     need(post["builtAt"] != pre["builtAt"] and post["inData"] == 3,
                          f"重开的页面没用上重建后的数据（测试没测到点子上）：pre={pre} post={post}")
+                    need(post["boardSections"] >= 2 and post["boardFirst"] == bl["first"],
+                         f"重建后板上的要点正文丢了（页面内保存曾把文件正文清空）：{post}")
                     need(post["retired"] == 0 and post["left"] == 0 and not post["badge"],
                          f"重建数据后重开，与文件一致的副本被搁置/留下了（用户看到的「N 条修改已搁置」就是这个）：{post}")
                 except AssertionError as e:
@@ -561,7 +622,7 @@ def run() -> tuple[bool, list[str]]:
             return False, [f"页面报错：{errs[:3]}"]
 
         notes.append(f"条目 {len(ents)} / 桌面版 http 直连：分拣台导入落盘+归档、报点自动保存、补写改路径、"
-                     f"刷新不归档未写盘修改、徽标自愈、重建数据后重开不搁置已落盘副本；file:// 续连 + 断线可重连 OK")
+                     f"刷新不归档未写盘修改、徽标自愈、重建数据后重开不搁置已落盘副本、页面内保存不清空板正文；file:// 续连 + 断线可重连 OK")
         return True, notes
     finally:
         if proc and proc.poll() is None:

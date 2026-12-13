@@ -76,6 +76,7 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 - **虚拟句柄必须实现 `queryPermission` / `requestPermission`（恒返回 `"granted"`）**：既有写盘链路动笔前会探测授权，缺这两个方法时 `writeCalloutsFileNow` 直接抛错——报点自动保存在直连下静默失效。
 - **退役只认已写盘的暂存（I61）**：`retireStaleOverrides` 三段（条目/报点/战术板）都带 `written === true` 守卫。没写盘的修改并不在新 build 里，按 `builtAt ≥ savedAt` 退役等于把用户没落盘的录入从列表里抹掉（与上一条叠加 = 用户看到的「录过但没有了」）。因此**每条写盘路径都必须如实记 `written`**（写成功才置 true）；`syncAllPending` 补写图片后要把 `ov.added`（不只 `ov.edited`）和内存条目的 `idb:` 路径一并改回 `media/`。
 - **退役前先比内容（I63，用户 2026-12-13 定稿「一致的直接清掉，只有真对不上才搁置并提醒」）**：`retireStaleOverrides` 对每条「已写盘 + builtAt ≥ savedAt」的暂存先过 `entryCopyInFile / tacticCopyInFile / calloutsTakenOver`——**副本是子集口径**：副本写了的每一项都要与 data.js 一致才算「文件已收录」（直接删暂存、不计数）；文件后来多出来的字段不算冲突；空白 ≈ 没写；集合类字段（`CMP_SET_KEYS`：标签/阶段/报点/战术包/关联/目标/引用/别名）不分先后；数字保留 6 位小数再比。**不一致才进搁置区并计数**，函数返回值与顶栏徽标都只算「真对不上」的条数。末尾 `sweepRetiredIdentical()` 把搁置区里与当前 data.js 一致的旧记录清掉（老版本留下的一批「已搁置」靠这一步一次性消失）。**新增不写进 .md 的派生字段必须加进 `CMP_SKIP_KEYS`**，否则每次 build 都会把所有暂存误判成「对不上」。战术板副本有两种正文形态：编辑器存的 `body` 原文（按 `tacticSections` 切成节再比，与 pb.py 同规则）、页面内保存（划动线等）存的构建产物 `sections`。
+- **战术板正文两形态必须互推（I64，2026-12-13 做 I63 时实证的老 bug）**：页面里正文有两种形态——编辑器/读盘拿到的是 `body` 原文，构建产物（data.js）只有按 `##` 切好的 `sections`（**没有 `body`**）。互推函数只在 pb-data.js 一处：`tacticSections(body)`（与 pb.py 同规则）/ `sectionsToBody(sections)` / `tacticBodyOf(t)`。三条纪律：① **`writeTacticFile` 收到没带 `body` 的对象（页面内保存：划动线、清除动线）时只换 frontmatter，正文以文件里现有的原文为准**（读不到文件才用节还原）——此前直接 `dumpTacticMd(board)`，`(t.body || "")` 写回空正文，**文件里的 `##` 要点被清空**，而界面当时还显示着旧节、下次 build 后才发现；`body === ""` 是「明确清空」照写，`undefined` 才是「没带」。② `applyTacticOverrides` 对带 `body` 的副本用 `tacticSections(body)` 重切 `sections`——卡片恒渲染 `sections`，此前新建板 / 改完正文要等下次 build 才显示。③ 编辑器正文框用 `tacticBodyOf(t)` 填——没关联文件夹时此前是空的。④ 页面内保存（`pb-tactics.js` 划线 / 清除动线两处）写盘成功后必须 `markTacticWritten(board.id)` 记帐——此前漏了，划完线顶栏一直挂「待写入」，下次开机还重复写一遍。**今后凡是把页面里的板对象写回文件，一律走 `writeTacticFile`，不要自己拼 `dumpTacticMd`。**
 - **hash 里的令牌必须保留**（I53b 的关键教训）：早期版本探测成功后 `history.replaceState` 把 hash 抹掉了，结果用户按 F5 就找不到服务、退回浏览器授权。现在保留 hash，另把配置存 `localStorage['pb-bridge-cfg']` 兜底——无 hash 直接打开 index.html 也能靠它恢复并补回 hash。
 - **心跳**：页面每 20 秒 ping 一次，窗口开着服务就不会因空闲退出；连续 3 次失败才判定断开，顶栏 ⚡ 变琥珀色「重连」，点一下 `bridgeReconnect()` 立刻重连。
 - `bridgeAttach()` 把虚拟根句柄赋给 `rootDirHandle`、`rootPerm="ready"`，`fsHandle` 指向 `data/callouts.json` 虚拟句柄、`fsStatus="ready"`——**既有 50 多处调用一行未改**。
@@ -115,6 +116,7 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 - **修 bug 的回归用例要做「撤掉修复必须失败」的反向验证**：I61 两个守卫各自撤掉后对应用例失败，才证明用例真拦得住——只跑绿不跑红等于没测（I53–I60 的直连用例全是绿的，却整整八轮没发现导入不落盘）。
 - **排查「数据没保存」先对三样东西**：顶栏徽标计数、磁盘文件修改时间、素材池文件夹时间。I61 就是靠「素材已归档（16:08）但条目文件没动」定位到导入链路的——归档走的是池扫描时抓到的句柄，写条目走的是被顶掉的 `rootDirHandle`。
 - **「对账」类逻辑必须拿真实文件全量比对验证（I63）**：比较器单测只能覆盖手写夹具；真实文件里有带引号的标题、多值目标、空数组、派生字段、`##` 分节正文等形态，手写夹具想不到。`i63_retire_identical` 把 `data/entries` 与 `tactics` 的**全部文件**读进来逐个过比较器（当前 145 + 8），`bridge_smoke` 再走一遍用户原场景（直连导入落盘 → 沙箱里真跑 `pb build` → 重开页面 → 搁置区必须为空、徽标不亮）。假阴性只在用户机器上暴露 = 没测。
+- **测试夹具必须是「真实数据形态」，别顺手给夹具补字段（I64）**：R3-L8 划线用例的板是手写的 `{ ..., body: '## 测试' }`——带了 `body`，而真实的构建产物**没有** `body`。于是「页面内保存清空文件要点」这个数据丢失 bug 从 2026-10-27 一直潜伏到 2026-12-13。造夹具优先从 `PLAYBOOK`（真实构建产物）里取，或用 `parseTacticMd(文件原文)`；要手写就先 `Object.keys` 对一下真实对象的键。涉及写盘的用例要**读回文件内容断言**（桩文件系统捕获 `createWritable().write` 的文本，或端到端里直接读沙箱文件），只断言「覆盖层里有」等于没测写盘。
 
 ## 7. 工具参考（开发会话专用）
 
@@ -132,8 +134,8 @@ tools\pb.cmd report                   :: 内容看板（缺图/draft/套装统�
 python tools\pb_app.py --root . --port 18777   :: I53 直连服务前台调试（Ctrl+C 停）
 ```
 
-- **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 52 项，加上末尾自动调用的直连端到端 `bridge_smoke` 共 53；I61 归档守卫 / I62 唯一显示 / I63 一致即清 / I52 文件名识别 / I53 直连虚拟句柄在末段）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
-- **I53/I61 端到端**在 `tools/tests/bridge_smoke.py`，由 `run_tests.py` 末尾自动调用（起真服务 + 真 http://127.0.0.1 页面〔桌面版同款〕+ file:// 页面，约 30–40 秒）；也可单独 `python -X utf8 tools\tests\bridge_smoke.py`。**随机端口 + 显式 `--token` + 隔离沙箱根目录**，与用户正在跑的桌面版零交集（I54：复用默认端口时，用户开着服务会导致新进程端口冲突退出、读到残留旧 token、全部 403 而被静默跳过；I61：早期还会覆盖/删除用户的端口文件）。覆盖面：API 往返与越界拒绝、递归删除、单实例探活、静态服务与 SVG MIME、页面接管、**直连下分拣台导入必须落盘并归档、报点自动保存走直连、补写图片改路径、刷新不归档未写盘修改、徽标自愈**（I61）、**重建数据后重开不搁置已落盘副本、不亮徽标**（I63：沙箱里复制一份 `tools/pb.py` 真跑 `pb build`，再重开同一浏览器配置）、F5 续连、断线可重连。
+- **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 53 项，加上末尾自动调用的直连端到端 `bridge_smoke` 共 54；I61 归档守卫 / I62 唯一显示 / I63 一致即清 / I64 战术板正文 / I52 文件名识别 / I53 直连虚拟句柄在末段）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
+- **I53/I61 端到端**在 `tools/tests/bridge_smoke.py`，由 `run_tests.py` 末尾自动调用（起真服务 + 真 http://127.0.0.1 页面〔桌面版同款〕+ file:// 页面，约 30–40 秒）；也可单独 `python -X utf8 tools\tests\bridge_smoke.py`。**随机端口 + 显式 `--token` + 隔离沙箱根目录**，与用户正在跑的桌面版零交集（I54：复用默认端口时，用户开着服务会导致新进程端口冲突退出、读到残留旧 token、全部 403 而被静默跳过；I61：早期还会覆盖/删除用户的端口文件）。覆盖面：API 往返与越界拒绝、递归删除、单实例探活、静态服务与 SVG MIME、页面接管、**直连下分拣台导入必须落盘并归档、报点自动保存走直连、补写图片改路径、刷新不归档未写盘修改、徽标自愈**（I61）、**重建数据后重开不搁置已落盘副本、不亮徽标**（I63：沙箱里复制一份 `tools/pb.py` 真跑 `pb build`，再重开同一浏览器配置）、**页面内保存（划动线）不清空文件里的要点正文**（I64）、F5 续连、断线可重连。
 - 真实 playwright 的 evaluate 在**主世界**（与 IAB 隔离世界相反）——stub 可直接赋值顶层 let（rootPerm/rootDirHandle）；IAB 的 script 注入套路在真实 playwright 不需要。
 
 - `build/report.md`：缺图清单、draft/verified 统计、战术包（sets）统计、拼音索引、问题清单。

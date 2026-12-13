@@ -56,11 +56,18 @@ function applyTacticOverrides() {
   let list = data.tactics.filter(t => !(ov.deleted || []).includes(t.id));
   list = list.map(t => {
     const ed = ov.edited?.[t.id];
-    return ed ? { ...t, ...ed } : t;
+    if (!ed) return t;
+    // I64：副本带了正文原文 = 以它为准重切节，卡片立刻显示新正文
+    // （此前合并后 sections 还是构建时的旧节：改完正文要等下次 build，新建板则一直不显示正文）
+    const merged = { ...t, ...ed };
+    if (typeof ed.body === "string") merged.sections = tacticSections(ed.body);
+    return merged;
   });
   for (const added of ov.added || []) {
     if (ov.edited?.[added.id]) continue;   // 防御：added 再编辑转 edited 后不得重复 push（I39 同构教训）
-    list.push({ ...added });
+    const a = { ...added };
+    if (typeof a.body === "string") a.sections = tacticSections(a.body);   // I64：新建板立刻显示正文
+    list.push(a);
   }
   data.tactics = list;
 }
@@ -149,21 +156,6 @@ function cmpMismatch(copy, built, extraSkip, path) {
 }
 function copyTakenOver(copy, built, extraSkip) {
   return cmpMismatch(copy, built, extraSkip, "") === null;
-}
-// 与 pb.py build 同规则：正文按 ## 分节，节内非空行各去首尾空白
-function tacticSections(body) {
-  const sections = [];
-  let cur = { title: "", lines: [] };
-  for (const line of String(body || "").split(/\r?\n/)) {
-    if (line.startsWith("## ")) {
-      if (cur.title || cur.lines.length) sections.push(cur);
-      cur = { title: line.slice(3).trim(), lines: [] };
-    } else if (line.trim()) {
-      cur.lines.push(line.trim());
-    }
-  }
-  if (cur.title || cur.lines.length) sections.push(cur);
-  return sections;
 }
 function builtEntryList() {
   // diskEntries = 覆盖层合并前的磁盘基线（app.js init 抓取）；直接调用本函数时它同样是纯净的
@@ -526,8 +518,20 @@ async function writeTacticFile(t) {
   const dir = await tacticsDir(true);
   if (!dir) return false;
   const fh = await dir.getFileHandle(`${t.id}.md`, { create: true });
+  // I64：这份对象没带正文原文（undefined = 构建产物 / 页面内保存的板）时，只换 frontmatter——
+  // 正文以文件里现有的原文为准（连排版一起保留），读不到文件才用切好的节还原。
+  // 此前直接写 (t.body || "")：划一条动线就把文件里的 ## 要点清空了，而界面当时还显示着旧节。
+  // 注意 body === "" 是「明确清空」，照写，不在这里拦。
+  let body = t.body;
+  if (typeof body !== "string") {
+    body = sectionsToBody(t.sections);
+    try {
+      const disk = parseTacticMd(await (await (await dir.getFileHandle(`${t.id}.md`)).getFile()).text());
+      if (disk && disk.id === t.id && typeof disk.body === "string" && disk.body.trim()) body = disk.body;
+    } catch { /* 文件还没有 / 读不了：用节还原 */ }
+  }
   const w = await fh.createWritable();
-  await w.write(dumpTacticMd(t));
+  await w.write(dumpTacticMd({ ...t, body }));
   await w.close();
   return true;
 }

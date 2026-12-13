@@ -1652,6 +1652,106 @@ def i63_retire_identical(page, base):
     goto(page, base)
 
 
+@case("I64/战术板正文两形态互推：页面内保存不清空文件要点、卡片即时显示正文、编辑器正文框有内容")
+def i64_tactic_body(page, base):
+    """做 I63 时实证的老 bug：构建出来的板只有切好的 sections、没有 body 原文；页面内保存（划动线）
+    把它原样写回文件 → 文件里的 ## 要点被清空（界面当时还显示旧节，下次 build 后才发现）。
+    同源的两个表现：新建/改正文的板要等 build 才显示正文；没关联文件夹时编辑器正文框是空的。
+    R3-L8 划线用例的夹具手写了 body: '## 测试'——与真实构建产物形态不同，所以一直没暴露。"""
+    goto(page, base)
+    tac_ids = sorted(p.stem for p in (ROOT / "tactics").glob("*.md"))
+    assert len(tac_ids) >= 3, f"真实战术板太少：{len(tac_ids)}"
+    res = page.evaluate("""async (tacs) => {
+        const out = {};
+        const raw = JSON.parse(JSON.stringify(PLAYBOOK.tactics));   // 真实构建产物（夹具一律从这里取）
+
+        // (a) 全库往返：只有 sections 的构建产物写出来读回，节一个不差；带 body 的读盘形态写出保真
+        const bad = [];
+        for (const id of tacs) {
+            const built = raw.find(t => t.id === id);
+            if (typeof built.body !== 'undefined') bad.push([id, '前置：构建产物不该带 body']);
+            const viaSections = parseTacticMd(dumpTacticMd(built));
+            if (JSON.stringify(tacticSections(viaSections.body)) !== JSON.stringify(built.sections))
+                bad.push([id, 'sections→body→sections 不还原']);
+            const txt = await (await fetch(`tactics/${encodeURIComponent(id)}.md`)).text();
+            const parsed = parseTacticMd(txt);
+            if (!dumpTacticMd(parsed).endsWith('---\\n\\n' + parsed.body.trim() + '\\n')) bad.push([id, 'body 形态写出不保真']);
+        }
+        out.roundTrip = bad;
+
+        const b = raw.find(t => (t.sections || []).length >= 2 && t.sections[0].title);
+        out.pick = b.id;
+        // (b) 编辑器（此刻没关联文件夹、读不了盘）：正文框由 sections 还原，不能是空的
+        const ed = tacticEditor(b.id);
+        const editorVal = ed.querySelector('#tf-body').value;
+        out.editorVal = editorVal.slice(0, 40);
+        out.editorOk = editorVal === sectionsToBody(b.sections) && editorVal.includes('## ' + b.sections[0].title);
+
+        // (c) 卡片即时显示：改正文 / 新建板，保存后立刻是新正文（不用等重建）
+        const tov = tacticOverrides();
+        tov.edited = { [b.id]: { ...b, body: '## I64 新节\\n- 新节的一行' } };
+        tov.added = []; tov.deleted = []; tov.savedAt = {}; tov.written = {};
+        saveTacticOverrides(tov);
+        applyTacticOverrides();
+        const card = tacticCard(data.tactics.find(t => t.id === b.id)).innerHTML;
+        out.cardFresh = card.includes('class="sec-title">I64 新节<') && !card.includes('class="sec-title">' + b.sections[0].title + '<');
+        tov.edited = {};
+        tov.added = [{ id: 'zz-plan-99', map: b.map, side: 'both', title: 'I64 新板', window: '整局', status: 'draft',
+                       uses: [], roles: [], timeline: [], body: '## 新板第一节\\n- 第一行' }];
+        saveTacticOverrides(tov);
+        applyTacticOverrides();
+        out.newBoardShown = tacticCard(data.tactics.find(t => t.id === 'zz-plan-99')).innerHTML.includes('class="sec-title">新板第一节<');
+        localStorage.removeItem(TACTIC_OV_KEY);
+
+        // (d) 写盘：桩文件系统里先放一份带空行排版的正文；页面内保存（没带 body 的板）只许换 frontmatter
+        const files = new Map();
+        const diskText = ['---', 'id: ' + b.id, 'map: ' + b.map, 'side: both', 'title: 盘上旧标题', 'window: 整局',
+                          'status: draft', 'uses: []', '---', '', '## ' + b.sections[0].title, '', '- 空行排版要保留', '',
+                          '## 第二节', '- 两行', ''].join('\\n');
+        files.set(b.id + '.md', diskText);
+        const mkFile = name => ({
+            kind: 'file', name,
+            getFile: async () => new File([files.get(name)], name),
+            createWritable: async () => { let buf = ''; return { write: async s => { buf = s; },
+                                                                close: async () => { files.set(name, buf); } }; },
+        });
+        const dir = { kind: 'directory',
+                      getFileHandle: async (name, o) => {
+                          if (!files.has(name)) { if (!(o && o.create)) throw new Error('NotFoundError'); files.set(name, ''); }
+                          return mkFile(name);
+                      },
+                      entries: async function* () { for (const n of [...files.keys()]) yield [n, mkFile(n)]; } };
+        const keep = { h: rootDirHandle, p: rootPerm };
+        rootDirHandle = { kind: 'directory', getDirectoryHandle: async n => { if (n === 'tactics') return dir; throw new Error('NotFoundError'); } };
+        rootPerm = 'ready';
+        const inPage = { ...b, title: 'I64 页面内保存' };   // 与 pb-tactics.js 划线完成时写回的对象同形：没有 body
+        delete inPage.body;
+        out.wrote = await writeTacticFile(inPage);
+        const got = parseTacticMd(files.get(b.id + '.md'));
+        out.inPage = { title: got.title, bodyKept: got.body === parseTacticMd(diskText).body };
+        // (e) 文件还不存在：用切好的节还原，不能写成空正文
+        const fresh = { ...raw[2] };
+        files.delete(fresh.id + '.md');
+        out.wroteFresh = await writeTacticFile(fresh);
+        out.freshBodyOk = JSON.stringify(tacticSections(parseTacticMd(files.get(fresh.id + '.md')).body))
+                          === JSON.stringify(raw[2].sections);
+        // (f) body === "" 是「明确清空」：照写，不能被「保留盘上正文」拦住
+        out.wroteClear = await writeTacticFile({ ...parseTacticMd(diskText.replace('盘上旧标题', '清空正文')), body: '' });
+        out.clearOk = parseTacticMd(files.get(b.id + '.md')).body.trim() === '';   // 解析器会留一个换行
+        rootDirHandle = keep.h; rootPerm = keep.p;
+        return out;
+    }""", tac_ids)
+    assert not res["roundTrip"], f"全库正文往返不保真：{res['roundTrip']}"
+    assert res["editorOk"], f"没关联文件夹时编辑器正文框应当显示要点（由 sections 还原）：{res['editorVal']!r}"
+    assert res["cardFresh"], "改正文保存后卡片应立刻显示新正文（旧节不该还在）"
+    assert res["newBoardShown"], "新建板的卡片应立刻显示正文"
+    assert res["wrote"] and res["inPage"]["title"] == "I64 页面内保存" and res["inPage"]["bodyKept"], \
+        f"页面内保存（划动线等）必须只换 frontmatter、正文原样保留：{res['inPage']}"
+    assert res["wroteFresh"] and res["freshBodyOk"], "文件还不存在时正文应由节还原，不能写成空"
+    assert res["wroteClear"] and res["clearOk"], "正文被明确清空时应当照写（body === ''）"
+    goto(page, base)
+
+
 @case("R3L2/行三簇：.row-left/.row-mid/.row-right 顺序与元素集合、两段空隙")
 def r3l2_row3cluster(page, base):
     goto(page, base); go_entries(page)
@@ -2830,7 +2930,7 @@ CASES = [
     r3l15_clear_on_empty,
     r3l18_columns_sideid,
     i60_set_manager,
-    i61_retire_guard, i63_retire_identical,
+    i61_retire_guard, i63_retire_identical, i64_tactic_body,
     i52_name_guess,
     i53_bridge,
 r3l22_minimap,

@@ -932,7 +932,7 @@ function setupTimelineLayer(el, mapKey) {
     strips.querySelectorAll("[data-tlline-clear]").forEach(btn => btn.addEventListener("click", ev => {
       ev.stopPropagation();
       const x = ordered[tlLineDraw.oi];
-      if (x) { delete x.st.line; persistTacticEdits(board, board); writeTacticFile(board).then(w => { if (w) { applyTacticOverrides(); refreshSyncBadge(); } }); }
+      if (x) { delete x.st.line; persistTacticEdits(board, board); writeTacticFile(board).then(w => { if (w) { markTacticWritten(board.id); applyTacticOverrides(); refreshSyncBadge(); } }); }
       tlLineDraw = null;
       render();
       toast("已清除这条自定义动线");
@@ -984,8 +984,10 @@ function setupTimelineLayer(el, mapKey) {
       const x = ordered[tlLineDraw.oi];
       if (!x) { tlLineDraw = null; return; }
       x.st.line = { from: [tlLineDraw.from.u, tlLineDraw.from.v], to: [+u.toFixed(4), +v.toFixed(4)] };   // 数据模型=[u,v] 数组（与 pin 一致）
+      // I64：board 是构建产物（没有 body 原文）——正文由 writeTacticFile 取文件里现有的，不会把要点清空；
+      // 写盘成功要 markTacticWritten 记帐（此前漏了：划完线顶栏一直挂「待写入」，下次开机还重复写一遍）
       persistTacticEdits(board, board);
-      writeTacticFile(board).then(w => { if (w) { applyTacticOverrides(); refreshSyncBadge(); } });
+      writeTacticFile(board).then(w => { if (w) { markTacticWritten(board.id); applyTacticOverrides(); refreshSyncBadge(); } });
       tlLineDraw = null;
       render();
       toast("动线已画好并保存（0.8s 内写盘）✓");

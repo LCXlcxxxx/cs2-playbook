@@ -1563,7 +1563,7 @@ function tacticEditor(idOrNew) {
       <div id="role-rows"></div>
       <span class="pick-row"><button type="button" class="editor-btn" id="role-add">＋ 加一个角色</button></span>
     </div>
-    <label class="notes-label">正文要点（用 ## 分节，一行一个要点）<textarea id="tf-body" rows="10">${escapeHtml(t.body || "")}</textarea></label>
+    <label class="notes-label">正文要点（用 ## 分节，一行一个要点）<textarea id="tf-body" rows="10">${escapeHtml(tacticBodyOf(t))}</textarea></label>
     <div class="editor-hint" id="tf-hint">${rootPerm === "ready"
       ? "已关联项目文件夹：保存直接写回 tactics/*.md。"
       : "未关联项目文件夹：保存先在浏览器生效；关联后自动写回文件。"} 双击「同步并打包.bat」更新发布包。</div>
