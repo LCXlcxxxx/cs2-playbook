@@ -1462,9 +1462,190 @@ def i61_retire_guard(page, base):
     assert res["tacKept"], f"未写盘的战术板修改被退役了：{res}"
     assert res["calloutsKept"], f"未写盘的报点修改被退役了：{res}"
     assert res["pending"] == 3 + len(tids), f"未写盘的修改应全部保持「待写」：{res}"
-    # 已写盘的显示缓存照旧退役（文件确实已收录，才让显示回落磁盘值）
+    # 已写盘、且内容与文件对不上的才进搁置区（内容一致的直接清掉——见 i63_retire_identical）
     assert res["writtenRetired"] and res["calloutsWrittenRetired"] and res["n"] == 2, \
-        f"已写盘的暂存应正常退役进搁置区：{res}"
+        f"已写盘且对不上的暂存应搁置留底：{res}"
+    # 清理夹具
+    page.evaluate("""() => [ENTRY_OV_KEY, TACTIC_OV_KEY, EDITOR_KEY, RETIRED_KEY]
+        .forEach(k => localStorage.removeItem(k))""")
+    goto(page, base)
+
+
+@case("I63/退役前先比内容：与文件一致的副本直接清掉、不搁置不亮徽标；对不上的才搁置（全库真实文件逐个比对 + 四类夹具 + 清扫旧搁置记录）")
+def i63_retire_identical(page, base):
+    """用户实拍（2026-12-13）：昨天没改任何东西，今天打开顶栏挂「20 条修改已搁置」。
+    根因 = 对账只看时间戳不看内容：正常录入 → 落盘 → 重建数据，浏览器里那份「显示缓存」
+    被整批搬进搁置区。现在副本与文件一致的直接清掉，只有内容真对不上的才留底并提醒。
+    比较器最怕假阴性（把正常录入误判成「对不上」），所以先拿全库真实文件逐个过。"""
+    goto(page, base)
+    ent_ids = sorted(p.stem for p in (ROOT / "data" / "entries").glob("*.md"))
+    tac_ids = sorted(p.stem for p in (ROOT / "tactics").glob("*.md"))
+    assert len(ent_ids) >= 50 and len(tac_ids) >= 3, f"真实文件太少，全量比对无意义：{len(ent_ids)}/{len(tac_ids)}"
+
+    # ① 全库真实文件：文件原文 → 页面解析（= 编辑器「打开即读盘」拿到的那份）→ 必须判「文件已收录」
+    full = page.evaluate("""async ([ents, tacs]) => {
+        const bad = [];
+        for (const id of ents) {
+            const txt = await (await fetch(`data/entries/${encodeURIComponent(id)}.md`)).text();
+            const copy = parseEntryMd(txt), built = PLAYBOOK.entries.find(e => e.id === id);
+            if (!copy || !built) { bad.push([id, 'missing']); continue; }
+            const k = cmpMismatch(copy, built);
+            if (k) bad.push([id, k, JSON.stringify(copy[k]), JSON.stringify(built[k])]);
+        }
+        const tbad = [];
+        for (const id of tacs) {
+            const txt = await (await fetch(`tactics/${encodeURIComponent(id)}.md`)).text();
+            const copy = parseTacticMd(txt), built = PLAYBOOK.tactics.find(t => t.id === id);
+            if (!copy || !built) { tbad.push([id, 'missing']); continue; }
+            if (!tacticCopyInFile(copy)) tbad.push([id, 'body 形态（编辑器保存的副本）']);
+            else if (!tacticCopyInFile({ ...built })) tbad.push([id, 'sections 形态（页面内保存的副本）']);
+        }
+        const cbad = [];
+        for (const [mk, pts] of Object.entries(PLAYBOOK.callouts || {})) {
+            if (mk.startsWith('_')) continue;
+            const whole = { points: JSON.parse(JSON.stringify(pts)), removed: [] };
+            const bare = { points: pts.map(c => ({ name: c.name, search: c.search, u: c.u, v: c.v })), removed: [] };
+            if (!calloutsTakenOver(whole, mk)) cbad.push(mk);
+            else if (!calloutsTakenOver(bare, mk)) cbad.push(mk + '（无拼音字段形态）');
+        }
+        return { bad, tbad, cbad, n: ents.length, tn: tacs.length };
+    }""", [ent_ids, tac_ids])
+    assert not full["bad"], f"真实条目文件被判成「与数据对不上」（正常录入会全被误报成搁置）：{full['bad'][:5]}"
+    assert not full["tbad"], f"真实战术板文件被判成「与数据对不上」：{full['tbad']}"
+    assert not full["cbad"], f"真实报点快照被判成「与数据对不上」：{full['cbad']}"
+
+    # ② 全部「已写盘 + 比 builtAt 还旧」的暂存（= 对账要退役的那批），分两拨验
+    res = page.evaluate("""async () => {
+        const old = '2020-01-01T00:00:00Z', GONE = 'i63-not-in-file';
+        const es = PLAYBOOK.entries.filter(e => e.map === 'de_mirage' && !['broken','retired'].includes(e.status));
+        const [x, y, z, w] = es;
+        const ts = PLAYBOOK.tactics.slice(0, 2);
+        const mir = JSON.parse(JSON.stringify(PLAYBOOK.callouts.de_mirage || []));
+        const dus = JSON.parse(JSON.stringify(PLAYBOOK.callouts.de_dust2 || []));
+        const mapList = Object.keys(PLAYBOOK.callouts || {}).filter(k => !k.startsWith('_') && (PLAYBOOK.callouts[k] || []).length);
+        const thirdMap = mapList.find(k => k !== 'de_mirage' && k !== 'de_dust2');       // 「点被挪动」夹具
+        const sweepMap = mapList.find(k => !['de_mirage', 'de_dust2', thirdMap].includes(k));   // 预埋旧搁置记录用
+        const clone = o => JSON.parse(JSON.stringify(o));
+        const keys = o => Object.keys(o || {}).sort();
+        const out = { picks: { x: x.id, y: y.id, z: z.id, w: w.id } };
+
+        // ---- A 挽：全部与文件一致 → 一份都不许进搁置区 ----
+        const t1 = ts[0], t2 = ts[1] || ts[0];
+        const t1txt = await (await fetch(`tactics/${encodeURIComponent(t1.id)}.md`)).text();
+        const tagged = es.slice().sort((p, q) => ((q.tags || []).length + (q.phase || []).length)
+                                                 - ((p.tags || []).length + (p.phase || []).length))[0];
+        const multi = es.find(e => Array.isArray(e.target) && e.target.length >= 2);
+        const normal = es.find(e => e.difficulty === 'normal');
+        const ov = { edited: {}, added: [], deleted: [], savedAt: {}, written: {} };
+        const mark = id => { ov.savedAt[id] = old; ov.written[id] = true; };
+        ov.edited[x.id] = { ...clone(x), oneline: x.oneline + '  ', notes: (x.notes || '') + ' \\n' };   // 首尾空白
+        mark(x.id);
+        ov.added.push({ id: y.id, map: y.map, side: y.side, type: y.type, click: y.click, move: y.move,   // 分拣台导入形态
+            action: y.action, origin: y.origin, target: y.target, title: y.title, oneline: y.oneline,
+            difficulty: y.difficulty, phase: y.phase, status: y.status, tags: y.tags || [], spots: y.spots,
+            related: [], source: { ...(y.source || {}), url: (y.source && y.source.url) || '' }, notes: '',
+            images: [{ slot: '1-stand', label: slotLabel('1-stand'), path: `media/${y.map}/${y.id}/1-stand.jpg` }] });
+        mark(y.id);
+        const noTags = { ...clone(z) }; delete noTags.tags;            // 文件后来补了标签：副本没写 = 不冲突
+        ov.edited[z.id] = noTags; mark(z.id);
+        if (tagged) { ov.edited[tagged.id] = { ...clone(tagged), tags: [...(tagged.tags || [])].reverse(), phase: [...(tagged.phase || [])].reverse() }; mark(tagged.id); }
+        if (multi) { const m = { ...clone(multi) }; m.target = [...m.target].reverse(); ov.edited[multi.id] = m; mark(multi.id); }
+        if (normal) { ov.edited[normal.id] = { ...clone(normal), difficulty: 3 }; mark(normal.id); }   // 旧数字难度
+        // 嵌套对象也是子集口径：文件后来补了署名/链接/第二个调点，副本里没有 = 不算冲突
+        const sub = es.find(e => e.source && (e.source.creator || e.source.url) && !ov.edited[e.id] && !ov.added.some(a => a.id === e.id));
+        if (sub) { ov.edited[sub.id] = { ...clone(sub), source: { kind: sub.source.kind } }; mark(sub.id); }
+        const pins = PLAYBOOK.entries.find(e => e.pin_targets && Object.keys(e.pin_targets).length >= 2
+                                              && !ov.edited[e.id] && !ov.added.some(a => a.id === e.id));
+        if (pins) { const first = Object.keys(pins.pin_targets)[0];
+                    ov.edited[pins.id] = { ...clone(pins), pin_targets: { [first]: pins.pin_targets[first] } }; mark(pins.id); }
+        out.subs = { sub: !!sub, pins: !!pins };
+        ov.deleted.push(GONE); mark(GONE);   // 删除已落盘（文件里确实没这条）
+        localStorage.setItem(ENTRY_OV_KEY, JSON.stringify(ov));
+        const tBody = parseTacticMd(t1txt);
+        const tSec = { ...t2, _renamedFrom: 'ignore-me' };
+        const tov = { edited: {}, added: [], deleted: [], savedAt: {}, written: {} };
+        tov.edited[tBody.id] = tBody; tov.savedAt[tBody.id] = old; tov.written[tBody.id] = true;
+        tov.edited[tSec.id] = tSec; tov.savedAt[tSec.id] = old; tov.written[tSec.id] = true;
+        localStorage.setItem(TACTIC_OV_KEY, JSON.stringify(tov));
+        localStorage.setItem(EDITOR_KEY, JSON.stringify({
+            de_mirage: { savedAt: old, points: clone(mir), removed: [], written: true },
+            de_dust2: { savedAt: old, points: dus.map(c => ({ name: c.name, search: c.search, u: c.u, v: c.v })),
+                        removed: ['I63 文件里本来就没有的点'], written: true } }));
+        out.nA = retireStaleOverrides();
+        const ovA = entryOverrides(), tovA = tacticOverrides(), covA = calloutsOverlay(), rstA = retiredStore();
+        out.leftA = { edited: keys(ovA.edited).length + (ovA.added || []).length + (ovA.deleted || []).length
+                        + keys(ovA.savedAt).length,
+                      tac: keys(tovA.edited).length + keys(tovA.savedAt).length,
+                      callouts: keys(covA).length,
+                      retired: keys(rstA.entries).length + keys(rstA.callouts).length + keys(rstA.tactics).length };
+        await refreshSyncBadge();
+        out.badgeA = (() => { const b = document.getElementById('sync-badge'); return b && !b.hidden ? b.textContent : null; })();
+
+        // ---- B 挽：内容真对不上 → 必须搁置并亮徽标；同时预埋「与文件一致的旧搁置记录」看清扫 ----
+        const ov2 = { edited: {}, added: [], deleted: [], savedAt: {}, written: {} };
+        const mark2 = id => { ov2.savedAt[id] = old; ov2.written[id] = true; };
+        ov2.edited[z.id] = { ...clone(z), title: 'I63 对不上' }; mark2(z.id);
+        ov2.deleted.push(w.id); mark2(w.id);                                   // 要删的条目文件里还在
+        ov2.added.push({ ...clone(y), id: GONE }); mark2(GONE);                 // 文件里没有这条
+        const crea = es.find(e => e.source && e.source.creator && ![z.id, w.id, y.id].includes(e.id));
+        if (crea) { ov2.edited[crea.id] = { ...clone(crea), source: { ...crea.source, creator: 'I63 署名对不上' } }; mark2(crea.id); }
+        out.picks.crea = crea ? crea.id : null;                                 // 嵌套里真改了一项
+        localStorage.setItem(ENTRY_OV_KEY, JSON.stringify(ov2));
+        const tov2 = { edited: {}, added: [], deleted: [], savedAt: {}, written: {} };
+        const put = (id, item) => { tov2.edited[id] = item; tov2.savedAt[id] = old; tov2.written[id] = true; };
+        put(tBody.id, { ...tBody, body: tBody.body + '\\n## I63 多出来的一节\\n- 多出来的一行' });   // 正文多一节（body 形态）
+        put(tSec.id, { ...tSec, sections: tSec.sections.map((s, i) => i === 0 ? { ...s, lines: [...s.lines, 'I63 多的一行'] } : s) });   // sections 形态
+        localStorage.setItem(TACTIC_OV_KEY, JSON.stringify(tov2));
+        localStorage.setItem(EDITOR_KEY, JSON.stringify({
+            de_mirage: { savedAt: old, points: [...clone(mir), { name: 'I63 多出来的点', u: 0.5, v: 0.5 }], removed: [], written: true },
+            de_dust2: { savedAt: old, points: clone(dus).slice(1), removed: [dus[0] && dus[0].name], written: true },
+            [thirdMap]: { savedAt: old, points: clone(PLAYBOOK.callouts[thirdMap]).map((p, i) => i === 0 ? { ...p, u: Math.min(1, p.u + 0.01) } : p),
+                          removed: [], written: true } }));
+                     // ↑ 三个报点夹具：多一个点 / 删一个点但文件里还在 / 第一个点被挪动
+        // 预埋搁置记录：三条与文件一致（应被清掉）、一条对不上（必须留下）
+        localStorage.setItem(RETIRED_KEY, JSON.stringify({
+            entries: { [x.id]: { item: clone(x), retiredAt: old },
+                       [y.id]: { item: { ...clone(y), title: 'I63 旧标题-对不上' }, retiredAt: old } },
+            callouts: { [sweepMap]: { item: { savedAt: old, points: clone(PLAYBOOK.callouts[sweepMap] || []), removed: [], written: true }, retiredAt: old } },
+            tactics: { [PLAYBOOK.tactics[2].id]: { item: clone(PLAYBOOK.tactics[2]), retiredAt: old } } }));
+        out.nB = retireStaleOverrides();
+        const rst = retiredStore();
+        out.store = { entries: keys(rst.entries), callouts: keys(rst.callouts), tactics: keys(rst.tactics) };
+        out.shelvedTitles = { z: rst.entries[z.id]?.item?.title, del: rst.entries[w.id]?.item?.deleted === true,
+                              gone: rst.entries[GONE]?.item?.id,
+                              crea: crea ? rst.entries[crea.id]?.item?.source?.creator : 'I63 署名对不上',
+                              tac: (rst.tactics[tBody.id]?.item?.body || '').includes('I63 多出来的一节'),
+                              tac2: !!rst.tactics[tSec.id]?.item?.sections?.[0]?.lines?.includes('I63 多的一行'),
+                              moved: rst.callouts[thirdMap]?.item?.points?.[0]?.u };
+        out.leftB = { edited: keys(entryOverrides().edited).length + (entryOverrides().added || []).length
+                        + (entryOverrides().deleted || []).length,
+                      tac: keys(tacticOverrides().edited).length, callouts: keys(calloutsOverlay()).length };
+        await refreshSyncBadge();
+        out.badgeB = (() => { const b = document.getElementById('sync-badge'); return b && !b.hidden ? b.textContent : null; })();
+        return out;
+    }""")
+    picks = res["picks"]
+    assert res["nA"] == 0 and not any(res["leftA"].values()), \
+        f"与文件一致的副本被当成修改留下来了（应直接清掉）：{res['nA']} / {res['leftA']}"
+    assert res["badgeA"] is None, f"全是与文件一致的副本，顶栏不该亮徽标：{res['badgeA']!r}"
+    assert all(res["subs"].values()), f"夹具没挑够（要一条带署名/链接的条目、一条有两个以上调点的条目）：{res['subs']}"
+    nb = 9 if picks.get("crea") else 8
+    assert res["nB"] == nb, f"对不上的应恰好 {nb} 份进搁置区（条目改/删/新增/嵌套署名 + 战术板正文×2 + 报点多/删/挪）：{res['nB']}"
+    st = res["store"]
+    want_entries = [picks["z"], picks["w"], "i63-not-in-file", picks["y"]] + ([picks["crea"]] if picks.get("crea") else [])
+    assert st["entries"] == sorted(want_entries) \
+        and len(st["callouts"]) == 3 and len(st["tactics"]) == 2, f"搁置区内容不对：{st}"
+    sh = res["shelvedTitles"]
+    assert sh["z"] == "I63 对不上" and sh["del"] is True and sh["gone"] == "i63-not-in-file" \
+        and sh["crea"] == "I63 署名对不上" \
+        and sh["tac"] is True and sh["tac2"] is True and isinstance(sh["moved"], float), \
+        f"搁置留底的内容不对（预埋的「旧标题」那条必须留下，其余与文件一致的三条必须被清掉）：{sh}"
+    assert not any(res["leftB"].values()), f"进搁置区后覆盖层里不该再留着：{res['leftB']}"
+    total = nb + 1   # + 预埋的那条「旧标题」
+    assert res["badgeB"] and res["badgeB"].startswith(f"● {total} 条修改与文件对不上"), f"徽标文案/计数不对：{res['badgeB']!r}"
+    page.wait_for_timeout(750)   # toast 延时 600ms
+    tip = page.evaluate("() => (document.getElementById('toast') || {}).textContent || ''")
+    assert "与文件内容对不上" in tip, f"搁置提示文案不对：{tip!r}"
     # 清理夹具
     page.evaluate("""() => [ENTRY_OV_KEY, TACTIC_OV_KEY, EDITOR_KEY, RETIRED_KEY]
         .forEach(k => localStorage.removeItem(k))""")
@@ -2649,7 +2830,7 @@ CASES = [
     r3l15_clear_on_empty,
     r3l18_columns_sideid,
     i60_set_manager,
-    i61_retire_guard,
+    i61_retire_guard, i63_retire_identical,
     i52_name_guess,
     i53_bridge,
 r3l22_minimap,

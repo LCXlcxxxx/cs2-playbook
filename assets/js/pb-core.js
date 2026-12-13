@@ -108,7 +108,7 @@ const data = window.PLAYBOOK;
 const ENTRY_OV_KEY = "pb-entries-v1";
 const TACTIC_OV_KEY = "pb-tactics-v1";   // 战术板覆盖层（I39）：与条目覆盖层同结构、同 I19 语义
 const EDITOR_KEY = "pb-callouts-v2";   // 报点编辑器覆盖层（按地图叠加）——恢复被误删的声明，修同步徽章失效
-const RETIRED_KEY = "pb-retired-v1";   // 搁置区：被 builtAt 对账退役的暂存留底（I19，绝不静默丢）
+const RETIRED_KEY = "pb-retired-v1";   // 搁置区：对账退役且内容与文件对不上的暂存留底（I19 起；I63 起一致的直接清掉，对不上才留底）
 const MOVE_EXTRA_KEY = "pb-move-extra";   // 自定义移动方式（值即显示名，I17）
 const FAVS_KEY = "pb-favs";   // 收藏的条目 id（浏览器本地，不进 .md，I17）
 

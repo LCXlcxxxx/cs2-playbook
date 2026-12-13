@@ -130,7 +130,7 @@ function init() {
   });
 
   diskEntries = JSON.parse(JSON.stringify(data.entries));   // 磁盘基线：必须在覆盖层合并前抓取（I19）
-  retireStaleOverrides();   // 「文件是唯一真相」对账：文件已收录的暂存退役进搁置区（I19）
+  retireStaleOverrides();   // 「文件是唯一真相」对账：文件已收录的暂存退役（I63：内容一致的直接清掉，对不上的才进搁置区）
   applyEntryOverrides();   // 本地编辑覆盖层（含增删）先生效
   applyTacticOverrides();   // 战术板覆盖层（I39）
   if (sessionStorage.getItem("pb-reset-done")) {

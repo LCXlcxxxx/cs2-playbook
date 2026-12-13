@@ -131,6 +131,20 @@ def _get(port: int, path: str):
         return e.code, b"", None
 
 
+def _rebuild_in_scratch(scratch: Path) -> tuple[int, str]:
+    """I63：在沙箱里真跑一次 `pb build`（= 用户双击「同步并打包.bat」的第一步）。
+
+    pb.py 按「自身所在目录的上一级」定项目根，所以把它（连同拼音表）复制进沙箱的 tools/ 再跑；
+    沙箱里没有的素材只产生 WARN（缺图槽），不会拦 build。返回 (退出码, 输出)。"""
+    (scratch / "tools").mkdir(exist_ok=True)
+    shutil.copy2(ROOT / "tools" / "pb.py", scratch / "tools" / "pb.py")
+    if (ROOT / "tools" / "pydict.json").is_file():
+        shutil.copy2(ROOT / "tools" / "pydict.json", scratch / "tools" / "pydict.json")
+    r = subprocess.run([_python_exe(), "-X", "utf8", "pb.py", "build"], cwd=str(scratch / "tools"),
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=180)
+    return r.returncode, (r.stdout or "") + (r.stderr or "")
+
+
 # ---- 页面脚本（非 f-string：JS 花括号原样保留）----
 # I61：分拣台导入前会调 initRootHandle()。原生逻辑会把虚拟句柄顶掉——导入只进浏览器暂存。
 JS_SORT_IMPORT = """async (arg) => {
@@ -175,9 +189,11 @@ JS_SYNC_PATCH = """async () => {
   const c = document.createElement("canvas"); c.width = c.height = 16;
   const ctx = c.getContext("2d"); ctx.fillStyle = "#369"; ctx.fillRect(0, 0, 16, 16);
   const blob = await new Promise(r => c.toBlob(r, "image/png"));
-  const id = "i61-added-01";
-  await putIdbImage(`${id}/1-stand`, blob, "png");
   const base = PLAYBOOK.entries.find(e => e.map === "de_mirage");
+  // I63：这条会留在沙箱里过一遍真 build，id 必须合规矩（lint 的 id 规则按 地图-阵营-类型- 前缀）
+  let id = base.id.replace(/-\\d+$/, "-97");
+  while (PLAYBOOK.entries.some(e => e.id === id)) id = id.replace(/-(\\d+)$/, (m, n) => `-${+n + 1}`);
+  await putIdbImage(`${id}/1-stand`, blob, "png");
   const ov = entryOverrides();
   ov.added = ov.added || []; ov.savedAt = ov.savedAt || {}; ov.written = ov.written || {};
   ov.added.push({ ...base, id, title: "I61 补写测试", images: [
@@ -188,13 +204,12 @@ JS_SYNC_PATCH = """async () => {
   const r = await syncAllPending(true);
   const mem = data.entries.find(x => x.id === id);
   const ov2 = entryOverrides();
-  return { ok: r.ok, fail: r.fail, memPath: mem?.images?.[0]?.path,
+  return { ok: r.ok, fail: r.fail, id, memPath: mem?.images?.[0]?.path,
            ovPath: (ov2.added.find(a => a.id === id))?.images?.[0]?.path,
            written: ov2.written[id] };
 }"""
 
-JS_AFTER_RELOAD = """() => {
-  const id = "i61-added-01";
+JS_AFTER_RELOAD = """(id) => {
   const ov = entryOverrides();
   const e = data.entries.find(x => x.id === id);
   return { written: ov.written?.[id], still: !!ov.added.find(a => a.id === id),
@@ -202,6 +217,32 @@ JS_AFTER_RELOAD = """() => {
            img: e?.images?.[0]?.path, rootPerm,
            badge: (() => { const b = document.getElementById("sync-badge");
                            return b && !b.hidden ? b.textContent : null; })() };
+}"""
+
+# I63：重建数据后重开——此刻浏览器里只剩「已写盘的显示缓存」，文件里就是同一份内容
+JS_BEFORE_REBUILD = """() => {
+  const ov = entryOverrides(), cov = calloutsOverlay();
+  return { edited: Object.keys(ov.edited || {}).length, added: (ov.added || []).length,
+           callouts: Object.keys(cov).length,
+           written: [...Object.values(ov.written || {}), ...Object.values(cov).map(s => s && s.written)],
+           retired: Object.keys(retiredStore().entries).length
+                    + Object.keys(retiredStore().callouts).length,
+           builtAt: PLAYBOOK.builtAt, entries: PLAYBOOK.entries.length };
+}"""
+
+JS_AFTER_REBUILD = """(ids) => {
+  const ov = entryOverrides(), cov = calloutsOverlay(), tov = tacticOverrides(), rst = retiredStore();
+  const badge = document.getElementById("sync-badge");
+  return {
+    builtAt: PLAYBOOK.builtAt,
+    inData: ids.filter(id => PLAYBOOK.entries.some(e => e.id === id)).length,   // 只存在于重建后数据里的条目
+    available: PB_BRIDGE.available, rootPerm,
+    left: Object.keys(ov.edited || {}).length + (ov.added || []).length + Object.keys(ov.savedAt || {}).length
+        + Object.keys(cov).length + Object.keys(tov.edited || {}).length + (tov.added || []).length,
+    retired: Object.keys(rst.entries).length + Object.keys(rst.callouts).length
+           + Object.keys(rst.tactics || {}).length,
+    badge: badge && !badge.hidden ? badge.textContent : null,
+  };
 }"""
 
 JS_BADGE_HEAL = """async () => {
@@ -418,26 +459,27 @@ def run() -> tuple[bool, list[str]]:
 
                     # ---- I61：补写图片后，新增条目的 idb: 路径要改回 media/（否则图显示占位到下次 build）----
                     sp = page.evaluate(JS_SYNC_PATCH)
+                    sid = sp["id"]
                     need(sp["ok"] == 1 and sp["fail"] == 0, f"补写图片失败：{sp}")
-                    need(sp["memPath"] == "media/de_mirage/i61-added-01/1-stand.png",
+                    need(sp["memPath"] == f"media/de_mirage/{sid}/1-stand.png",
                          f"内存里条目的图片路径没改回 media/：{sp['memPath']}")
-                    need(sp["ovPath"] == "media/de_mirage/i61-added-01/1-stand.png",
+                    need(sp["ovPath"] == f"media/de_mirage/{sid}/1-stand.png",
                          f"覆盖层 added 条目的图片路径没改回 media/：{sp['ovPath']}")
-                    need((scratch / "media" / "de_mirage" / "i61-added-01" / "1-stand.png").exists(),
+                    need((scratch / "media" / "de_mirage" / sid / "1-stand.png").exists(),
                          "补写的图片没落盘")
 
                     # ---- I53b：F5 刷新必须仍然直连 ----
                     # ---- I61：比数据文件还旧的「未写盘」修改，刷新时不得被归档，且要自动补写 ----
-                    need(not (scratch / "data" / "entries" / "i61-added-01.md").exists(), "前置：该条目此刻还没写盘")
+                    need(not (scratch / "data" / "entries" / f"{sid}.md").exists(), "前置：该条目此刻还没写盘")
                     page.reload(wait_until="domcontentloaded")
                     page.wait_for_timeout(2600)
                     need(page.evaluate("() => PB_BRIDGE.available && rootPerm === 'ready' && !!location.hash"),
                          "F5 刷新后直连丢失（会退回浏览器授权）")
-                    ar = page.evaluate(JS_AFTER_RELOAD)
+                    ar = page.evaluate(JS_AFTER_RELOAD, sid)
                     need(ar["still"] and not ar["retired"], f"未写盘的修改刷新后被归档了（用户录入会「消失」）：{ar}")
                     need(ar["written"] is True and ar["shown"], f"刷新时应自动补写该条目：{ar}")
-                    need((ar["img"] or "").startswith("media/de_mirage/i61-added-01/"), f"补写后图片路径异常：{ar['img']}")
-                    need((scratch / "data" / "entries" / "i61-added-01.md").exists(), "刷新后条目没有自动补写落盘")
+                    need((ar["img"] or "").startswith(f"media/de_mirage/{sid}/"), f"补写后图片路径异常：{ar['img']}")
+                    need((scratch / "data" / "entries" / f"{sid}.md").exists(), "刷新后条目没有自动补写落盘")
 
                     # ---- I61：黄色徽标「一键补写」在句柄被顶掉的残留态下要自愈 ----
                     bh = page.evaluate(JS_BADGE_HEAL)
@@ -447,10 +489,34 @@ def run() -> tuple[bool, list[str]]:
                     bh_file = scratch / "data" / "entries" / f"{bh['id']}.md"
                     need(bh_file.exists() and "I61 徽标补写" in bh_file.read_text(encoding="utf-8"),
                          "徽标补写的内容没落盘")
-                except AssertionError as e:
+
+                    # ---- I63：用户原场景——录入落盘 → 重建数据 → 下次打开 ----
+                    # （用户实拍：昨天没改任何东西，今天打开顶栏挂「20 条修改已搁置」。
+                    #   根因 = 对账只看时间戳不看内容；这里把整条链路原样走一遍）
+                    pre = page.evaluate(JS_BEFORE_REBUILD)
+                    need(pre["edited"] >= 1 and pre["added"] >= 2 and pre["callouts"] >= 1 and pre["retired"] == 0
+                         and all(w is True for w in pre["written"]),
+                         f"前置：此刻浏览器里应只剩「已写盘的显示缓存」：{pre}")
                     ctx.close()
+                    ctx = None
+                    code, log = _rebuild_in_scratch(scratch)
+                    need(code == 0, f"沙箱里重建数据失败（build 被 lint 拦下）：{log[-700:]}")
+                    ctx, page = open_ctx(tmp)
+                    page.goto(f"{http_url}#pb-bridge={port}:{token}")
+                    page.wait_for_load_state("domcontentloaded")
+                    page.wait_for_timeout(2600)
+                    post = page.evaluate(JS_AFTER_REBUILD, [eid, sid, bh["id"]])
+                    need(post["available"] and post["rootPerm"] == "ready", f"重建后重开页面未直连：{post}")
+                    need(post["builtAt"] != pre["builtAt"] and post["inData"] == 3,
+                         f"重开的页面没用上重建后的数据（测试没测到点子上）：pre={pre} post={post}")
+                    need(post["retired"] == 0 and post["left"] == 0 and not post["badge"],
+                         f"重建数据后重开，与文件一致的副本被搁置/留下了（用户看到的「N 条修改已搁置」就是这个）：{post}")
+                except AssertionError as e:
+                    if ctx is not None:
+                        ctx.close()
                     return fail(str(e))
-                ctx.close()
+                if ctx is not None:
+                    ctx.close()
 
                 # ============ 兜底方式：file:// 打开（一键启动.bat） ============
                 ctx, page = open_ctx(tmp)
@@ -495,7 +561,7 @@ def run() -> tuple[bool, list[str]]:
             return False, [f"页面报错：{errs[:3]}"]
 
         notes.append(f"条目 {len(ents)} / 桌面版 http 直连：分拣台导入落盘+归档、报点自动保存、补写改路径、"
-                     f"刷新不归档未写盘修改、徽标自愈；file:// 续连 + 断线可重连 OK")
+                     f"刷新不归档未写盘修改、徽标自愈、重建数据后重开不搁置已落盘副本；file:// 续连 + 断线可重连 OK")
         return True, notes
     finally:
         if proc and proc.poll() is None:

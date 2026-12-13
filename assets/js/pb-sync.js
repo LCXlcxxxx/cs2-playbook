@@ -79,16 +79,169 @@ function saveRetiredStore(st) {
   localStorage.setItem(RETIRED_KEY, JSON.stringify(st));
 }
 
-// 「文件是唯一真相」对账（I19）：data.js 的 builtAt ≥ 暂存 savedAt ⇒ 文件已收录该修改，
-// 暂存自动退役进搁置区（显示回落磁盘值）。R4：无 builtAt 的旧产物视为 0，一律不退役。
+/* ---- I63：退役前先比内容（用户 2026-12-13 定稿「一致的直接清掉，只有真对不上才搁置并提醒」）----
+   已写盘的暂存只是「显示缓存」：下次 build 后文件里就是同一份内容。旧逻辑不看内容、一律搬进
+   搁置区并亮徽标——用户正常录一批道具，下次打开顶栏就挂「N 条修改已搁置」，像出了什么事
+   （2026-12-13 用户实拍：昨天没改任何东西，打开显示「20 条修改已搁置」）。 */
+// 不写进 .md 的派生字段（build 时现算）：不参与比对。**新增派生字段必须加进来**，
+// 否则每次 build 都会把所有暂存误判成「对不上」。
+const CMP_SKIP_KEYS = new Set(["images", "missing", "pyf", "pyi", "throw_badge"]);
+// 集合类字段：先后无关，排序后再比（文件被整理过顺序不算内容变了）
+const CMP_SET_KEYS = new Set(["tags", "phase", "spots", "sets", "related", "target", "uses", "search"]);
+// 归一化后再比：空白 ≈ 没写（null）、空数组/空对象 ≈ 没写、数字样式的字符串按数字、
+// 数字只留 6 位小数（写盘时的舍入差异不算「对不上」）、文本统一换行并去首尾空白
+function cmpNorm(v) {
+  if (v === undefined || v === null) return null;
+  if (typeof v === "number") return Number.isFinite(v) ? +v.toFixed(6) : null;
+  if (typeof v === "string") {
+    const s = v.replace(/\r\n?/g, "\n").trim();
+    if (!s) return null;
+    return /^-?\d+(?:\.\d+)?$/.test(s) ? +(+s).toFixed(6) : s;
+  }
+  if (typeof v === "boolean") return v;
+  if (Array.isArray(v)) {
+    const a = v.map(cmpNorm).filter(x => x !== null);
+    return a.length ? a : null;
+  }
+  if (typeof v === "object") {
+    const o = {};
+    for (const k of Object.keys(v).sort()) {
+      if (k.startsWith("_")) continue;   // _renamedFrom 之类的进程内标记不落盘
+      const n = cmpNorm(v[k]);
+      if (n !== null) o[k] = n;
+    }
+    return Object.keys(o).length ? o : null;
+  }
+  return null;
+}
+function cmpSame(key, a, b) {
+  if (CMP_SET_KEYS.has(key)) {
+    const set = v => {
+      const n = cmpNorm(Array.isArray(v) ? v : [v]);
+      return (n || []).map(x => JSON.stringify(x)).sort();
+    };
+    return JSON.stringify(set(a)) === JSON.stringify(set(b));
+  }
+  return JSON.stringify(cmpNorm(a)) === JSON.stringify(cmpNorm(b));
+}
+const isPlainObj = v => !!v && typeof v === "object" && !Array.isArray(v);
+// 副本 ⊆ 文件：副本写了的每一项内容，文件（当前 data.js）里都必须一致——嵌套对象（source、
+// pin_targets…）同样按这个口径递归；文件后来多出来的字段（哪怕只是嵌套里多一项）不算冲突，
+// 因为文件是唯一权威，副本里没有的东西谈不上「被改掉」。数组整体比（有先后次序），集合类键除外。
+// 返回第一处对不上的字段路径（没有 = null）；比对口径改动时 i63 用例靠它报出是哪个字段。
+function cmpMismatch(copy, built, extraSkip, path) {
+  if (cmpNorm(copy) === null) return null;   // 空白 ≈ 没写
+  if (built === undefined || built === null) return path || "(文件里没有这条)";
+  if (isPlainObj(copy) && isPlainObj(built)) {
+    for (const k of Object.keys(copy)) {
+      if (k.startsWith("_") || CMP_SKIP_KEYS.has(k) || (extraSkip && extraSkip.has(k))) continue;
+      const d = cmpMismatch(copy[k], built[k], extraSkip, path ? `${path}.${k}` : k);
+      if (d) return d;
+    }
+    return null;
+  }
+  const key = path || "";
+  // 难度：旧覆盖层里可能是数字档位（I51 前），两边都归一成枚举再比
+  if (key === "difficulty" && cmpNorm(built) !== null) {
+    return diffEnum(copy) === diffEnum(built) ? null : key;
+  }
+  return cmpSame(key.split(".").pop(), copy, built) ? null : key;
+}
+function copyTakenOver(copy, built, extraSkip) {
+  return cmpMismatch(copy, built, extraSkip, "") === null;
+}
+// 与 pb.py build 同规则：正文按 ## 分节，节内非空行各去首尾空白
+function tacticSections(body) {
+  const sections = [];
+  let cur = { title: "", lines: [] };
+  for (const line of String(body || "").split(/\r?\n/)) {
+    if (line.startsWith("## ")) {
+      if (cur.title || cur.lines.length) sections.push(cur);
+      cur = { title: line.slice(3).trim(), lines: [] };
+    } else if (line.trim()) {
+      cur.lines.push(line.trim());
+    }
+  }
+  if (cur.title || cur.lines.length) sections.push(cur);
+  return sections;
+}
+function builtEntryList() {
+  // diskEntries = 覆盖层合并前的磁盘基线（app.js init 抓取）；直接调用本函数时它同样是纯净的
+  return (typeof diskEntries !== "undefined" && diskEntries.length) ? diskEntries : (data.entries || []);
+}
+// 以下三个「已被文件收录」判定：true = 文件里就是这份内容，暂存/搁置记录可以直接清掉
+function entryCopyInFile(item) {
+  if (!item || typeof item !== "object") return false;
+  const built = builtEntryList().find(e => e.id === item.id);
+  if (item.deleted) return !built;   // 删除已落盘 = 文件里确实没有它了
+  if (!built) return false;          // 文件里没有这条 = 对不上
+  return copyTakenOver(item, built);
+}
+function tacticCopyInFile(item) {
+  if (!item || typeof item !== "object") return false;
+  const built = (data.tactics || []).find(t => t.id === item.id);
+  if (item.deleted) return !built;
+  if (!built) return false;
+  const builtSec = built.sections || [];
+  // 正文两种形态：编辑器存的是 body 原文；页面内保存（划动线等）存的是构建产物，只有 sections
+  if (typeof item.body === "string") {
+    if (item.body.trim() && !cmpSame("sections", tacticSections(item.body), builtSec)) return false;
+  } else if (Array.isArray(item.sections) && item.sections.length) {
+    if (!cmpSame("sections", item.sections, builtSec)) return false;
+  }
+  return copyTakenOver(item, built, new Set(["body", "sections"]));
+}
+function calloutsTakenOver(snap, mapKey) {
+  if (!snap || typeof snap !== "object" || !Array.isArray(snap.points)) return false;
+  const byName = new Map(((data.callouts || {})[mapKey] || []).map(c => [normSpot(c.name), c]));
+  const kept = new Set(snap.points.map(p => normSpot(p.name)));
+  for (const n of snap.removed || []) {
+    const k = normSpot(n);
+    if (kept.has(k)) continue;          // 删了又加回来/改回原名：这条删除作废（与写盘同规则）
+    if (byName.has(k)) return false;    // 文件里这个点还在 = 删除没落盘
+  }
+  for (const p of snap.points) {
+    const c = byName.get(normSpot(p.name));
+    if (!c) return false;               // 文件里没有这个点
+    if (!copyTakenOver(p, c, new Set(["name"]))) return false;   // name 是查找键（已按 normSpot 对上）
+  }
+  return true;
+}
+// I63：搁置区里已有的旧记录按同一口径清扫——老版本不看内容，把「与文件一致的副本」也搁置了
+function sweepRetiredIdentical() {
+  const st = retiredStore();
+  let n = 0;
+  for (const [id, rec] of Object.entries(st.entries)) {
+    if (rec && rec.item && entryCopyInFile(rec.item)) { delete st.entries[id]; n++; }
+  }
+  for (const [mapKey, rec] of Object.entries(st.callouts)) {
+    if (rec && rec.item && calloutsTakenOver(rec.item, mapKey)) { delete st.callouts[mapKey]; n++; }
+  }
+  for (const [id, rec] of Object.entries(st.tactics || {})) {
+    if (rec && rec.item && tacticCopyInFile(rec.item)) { delete st.tactics[id]; n++; }
+  }
+  if (n) saveRetiredStore(st);
+  return n;
+}
+
+// 「文件是唯一真相」对账（I19）：data.js 的 builtAt ≥ 暂存 savedAt ⇒ 文件已收录该修改，暂存自动退役。
+// R4：无 builtAt 的旧产物视为 0，一律不退役。
 // I61：另一个必要条件是**该修改已写进文件**（written === true）。没写盘的暂存（没关联文件夹 /
 // 写盘被挡）并不在新的 build 里——此前照样退役，用户没落盘的录入就从列表里消失了
 // （「录过但没有了」的第二个开关；第一个是 initRootHandle 顶掉直连句柄）。
+// I63：退役前先比内容——副本与文件一致的直接清掉（不搁置、不计数）；只有对不上的才进搁置区。
+// 返回值与顶栏徽标同口径 = 「真对不上」的条数。
 function retireStaleOverrides() {
   const builtAt = (data && typeof data.builtAt === "string") ? data.builtAt : "";
   if (!builtAt) return 0;
-  let retiredN = 0;
+  let retiredN = 0;   // 内容对不上、进了搁置区的
+  let clearedN = 0;   // 与文件一致、直接清掉的（不打扰用户，只记控制台）
   const now = isoNow();
+  const shelve = (kind, id, item) => {
+    const st = retiredStore();
+    st[kind][id] = { item, retiredAt: now };
+    saveRetiredStore(st);
+  };
 
   // 条目覆盖层：edited / added / deleted 共用 savedAt 映射
   const ov = entryOverrides();
@@ -100,12 +253,12 @@ function retireStaleOverrides() {
   for (const [id, at] of Object.entries(ov.savedAt || {})) {
     if (!(builtAt >= at)) continue;
     if (written[id] !== true) continue;   // I61：没写进文件的修改保持待写，永不退役
-    const st = retiredStore();
     let item = null;
     if (ov.edited[id]) item = { ...ov.edited[id] };
     else { const a = ov.added.find(x => x.id === id); if (a) item = { ...a }; }
     if (!item && ov.deleted.includes(id)) item = { id, deleted: true };
-    if (item) { st.entries[id] = { item, retiredAt: now }; saveRetiredStore(st); }
+    if (item && entryCopyInFile(item)) clearedN++;                     // I63：文件里就是这份内容
+    else if (item) { shelve("entries", id, item); retiredN++; }        // 内容真对不上：留底并提醒
     delete ov.savedAt[id];
     delete written[id];
     delete ov.edited[id];
@@ -114,7 +267,6 @@ function retireStaleOverrides() {
     const di = ov.deleted.indexOf(id);
     if (di >= 0) ov.deleted.splice(di, 1);
     ovDirty = true;
-    retiredN++;
   }
   if (ovDirty) {
     ov.written = written;
@@ -126,12 +278,10 @@ function retireStaleOverrides() {
   let covDirty = false;
   for (const [mapKey, snap] of Object.entries(cov)) {
     if (!snap || snap.written !== true || !(builtAt >= snap.savedAt)) continue;   // I61：同上
-    const st = retiredStore();
-    st.callouts[mapKey] = { item: { ...snap }, retiredAt: now };
-    saveRetiredStore(st);
+    if (calloutsTakenOver(snap, mapKey)) clearedN++;                   // I63：文件里就是这份报点
+    else { shelve("callouts", mapKey, { ...snap }); retiredN++; }
     delete cov[mapKey];
     covDirty = true;
-    retiredN++;
   }
   if (covDirty) localStorage.setItem(EDITOR_KEY, JSON.stringify(cov));
 
@@ -145,12 +295,12 @@ function retireStaleOverrides() {
   for (const [id, at] of Object.entries(tov.savedAt || {})) {
     if (!(builtAt >= at)) continue;
     if (twritten[id] !== true) continue;   // I61：同条目段——没写盘的修改不退役
-    const st = retiredStore();
     let item = null;
     if (tov.edited[id]) item = { ...tov.edited[id] };
     else { const a = tov.added.find(x => x.id === id); if (a) item = { ...a }; }
     if (!item && tov.deleted.includes(id)) item = { id, deleted: true };
-    if (item) { st.tactics[id] = { item, retiredAt: now }; saveRetiredStore(st); }
+    if (item && tacticCopyInFile(item)) clearedN++;                    // I63：文件里就是这块板
+    else if (item) { shelve("tactics", id, item); retiredN++; }
     delete tov.savedAt[id];
     delete twritten[id];
     delete tov.edited[id];
@@ -159,15 +309,17 @@ function retireStaleOverrides() {
     const di = tov.deleted.indexOf(id);
     if (di >= 0) tov.deleted.splice(di, 1);
     tovDirty = true;
-    retiredN++;
   }
   if (tovDirty) {
     tov.written = twritten;
     saveTacticOverrides(tov);
   }
 
+  // I63：搁置区里已有的旧记录按同一口径清扫（老版本把与文件一致的副本也搁置了）
+  const sweptN = sweepRetiredIdentical();
+  if (clearedN || sweptN) console.info(`[pb] ${clearedN + sweptN} 份本地副本与文件内容一致，已自动清理`);
   if (retiredN) {
-    setTimeout(() => toast(`${retiredN} 条浏览器旧修改已被文件更新取代，已自动归档留底（⚙ 设置可查看/导出）`), 600);
+    setTimeout(() => toast(`${retiredN} 条本地修改与文件内容对不上，已放进 ⚙ 设置的「被搁置的本地修改」留底（点顶栏徽标可查看）`), 600);
   }
   return retiredN;
 }
@@ -781,7 +933,7 @@ async function refreshSyncBadge() {
   badge.hidden = !(pendingN > 0 || retiredN > 0);
   badge.textContent = pendingN > 0
     ? `● ${pendingN} 条修改待写入文件`
-    : retiredN > 0 ? `● ${retiredN} 条修改已搁置（文件曾更新）` : "";
+    : retiredN > 0 ? `● ${retiredN} 条修改与文件对不上（已搁置）` : "";
   refreshTopbarAuth();   // I42：顶栏 🔑/🔗 按钮显隐与徽标同源刷新
 }
 

@@ -919,7 +919,7 @@ function openSettings() {
         </span>
       </div>
       <div class="set-row">
-        <div class="set-label">被搁置的本地修改<span class="set-tip">文件更新后，没来得及写进文件的浏览器旧修改自动移到这里留底，绝不丢失</span></div>
+        <div class="set-label">被搁置的本地修改<span class="set-tip">写进文件后、文件内容又被改动的浏览器旧修改自动移到这里留底，绝不丢失；和文件内容一致的会自动清掉，不会出现在这里</span></div>
         <span class="chips-row" id="set-retired"></span>
         <span class="pick-row">
           <button type="button" class="editor-btn" id="set-retired-export">导出留底（JSON）</button>
@@ -1025,8 +1025,9 @@ function openSettings() {
     const st = retiredStore();
     const en = Object.keys(st.entries).length;
     const co = Object.keys(st.callouts).length;
-    $("#set-retired", ov).innerHTML = (en || co)
-      ? `<span class="chip on">条目修改 ${en} 条</span><span class="chip on">报点修改 ${co} 张图</span>`
+    const ta = Object.keys(st.tactics || {}).length;
+    $("#set-retired", ov).innerHTML = (en || co || ta)
+      ? `<span class="chip on">条目修改 ${en} 条</span><span class="chip on">报点修改 ${co} 张图</span>${ta ? `<span class="chip on">战术板 ${ta} 块</span>` : ""}`
       : `<span class="chip-empty">暂无搁置记录</span>`;
   }
   function close() {
