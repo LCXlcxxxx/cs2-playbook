@@ -184,6 +184,26 @@ source:
 
 夹具正文
 """,
+    # I65：已删除的旧枚举值（蹲跳投 / 单独的 Shift）——各报一条 ERROR 并说明怎么改
+    "mirage-t-smoke-94.md": """---
+id: mirage-t-smoke-94
+map: de_mirage
+side: T
+type: smoke
+click: lmb
+move: shift
+action: crouch-jump
+origin: 沙袋
+target: Jungle
+title: R1C夹具-旧枚举值
+oneline: 测试
+difficulty: easy
+phase: [default]
+status: draft
+---
+
+夹具正文
+""",
     # frontmatter 语法错误（键名非法）
     "dust2-t-smoke-94.md": """---
 id: dust2-t-smoke-94

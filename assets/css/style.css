@@ -1071,6 +1071,11 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
 }
 .chip-x:hover { color: #ff9a9a; }
 .chip-empty { font-size: 15px; color: var(--text-dim); }
+/* I65：⚙「移动方式」——每项后面的「在用条数」、改名输入框 */
+.pb-mv-n { font-style: normal; font-size: 14px; opacity: .65; }
+.pb-mv-edit { width: 8em; min-width: 0; padding: 0 4px; font-size: 15px; }
+button.chip[data-mv-show] { color: var(--text-dim); cursor: pointer; font-family: inherit; }
+button.chip[data-mv-show]:hover { color: var(--text); border-color: var(--accent); }
 /* 标签建议 chips（I48 编辑器）：常用词 + 全库已有标签，点击即加 */
 .tag-suggest { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .tag-sug {

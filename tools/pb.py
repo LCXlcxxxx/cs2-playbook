@@ -55,12 +55,12 @@ FIELD_REGISTRY = {
          "lint": "enum", "cn": "键位（三字段必填，组合即完整投法）"},
         {"key": "move", "type": "scalar", "required": True, "dump_order": 6,
          "default": "stand", "import_merge": True,
-         "enum": [["stand", "原地"], ["crouch", "蹲下"], ["w", "W 前进"], ["walk-step", "W 一步"],
-                  ["shift", "Shift"], ["shift-w", "Shift+W"], ["run", "跑"]],
+         "enum": [["stand", "原地"], ["crouch", "蹲下"], ["w", "W"], ["walk-step", "W一步"],
+                  ["shift-w", "静步W"], ["run", "跑"]],
          "lint": "enum_warn_custom", "cn": "移动方式（自定义值经 ⚙ 设置，lint WARN）"},
         {"key": "action", "type": "scalar", "required": True, "enum_check": True, "dump_order": 7,
          "default": "direct", "import_merge": True,
-         "enum": [["direct", "直接投"], ["jump", "跳投"], ["crouch-jump", "蹲跳投"]],
+         "enum": [["direct", "直接投"], ["jump", "跳投"]],
          "lint": "enum", "cn": "投掷方式"},
         {"key": "origin", "type": "scalar", "required": True, "dump_order": 8,
          "import_merge": True, "new_value": "待补中文地标",
@@ -150,11 +150,16 @@ TACTIC_REQUIRED = [f["key"] for f in FIELD_REGISTRY["tactic"] if f.get("required
 # I51：数字难度 → 三档枚举的一次性映射（1-2→easy / 3→normal / 4-5→hard）
 DIFF_MIGRATE = {1: "easy", 2: "easy", 3: "normal", 4: "hard", 5: "hard"}
 
-# 投法徽章中文表（与 app.js throwBadge 严格同串，CHECK-01 验证过 63 组合）
-BADGE_MOVE = {"stand": "", "crouch": "蹲下", "w": "W", "walk-step": "W一步",
-              "shift": "Shift", "shift-w": "Shift+W", "run": "跑"}
+# 投法徽章中文表（与 pb-core.js throwBadge 严格同串——I65 起由 i65_move_options 用例逐组合比对）
+BADGE_MOVE = {"stand": "", "crouch": "蹲下", "w": "W", "walk-step": "W一步", "shift-w": "静步W", "run": "跑"}
 BADGE_CLICK = {"lmb": "左键", "rmb": "右键", "both": "双键"}
-BADGE_ACTION = {"direct": "", "jump": "跳投", "crouch-jump": "蹲跳投"}
+BADGE_ACTION = {"direct": "", "jump": "跳投"}
+# I65（2026-12-13 用户定稿）收紧的两个旧枚举值——文件里再出现就报 ERROR 并说明怎么改
+#（查看器侧对浏览器覆盖层/分拣台草稿/朋友修改包里的旧值会自动归一，见 pb-core.js normalizeThrow）
+LEGACY_THROW = {
+    ("action", "crouch-jump"): "蹲跳投已并入「蹲下 + 跳投」：改成 action: jump，move 原为 stand 时改 crouch",
+    ("move", "shift"): "单独的 Shift 已删除（没有方向键等于不动）：改成 move: shift-w（静步W）",
+}
 STATUS_CN = {"draft": "待验证", "verified": "已实测", "broken": "已失效", "retired": "弃用"}
 TYPE_CN = {"smoke": "烟雾", "flash": "闪光", "molotov": "燃烧", "he": "高爆"}
 
@@ -624,9 +629,13 @@ def lint():
                 continue
             field = _f["key"]
             if fm.get(field) not in ENUMS[field]:
-                add("ERROR", name, f"{field} 枚举非法: {fm.get(field)!r}（允许 {ENUMS[field]}）")
-        # move 允许自定义（查看器 ⚙ 设置里加的，如「蹲下」转正前的过渡）
-        if fm.get("move") not in ENUMS["move"]:
+                hint = LEGACY_THROW.get((field, fm.get(field)))
+                add("ERROR", name, f"{field} 枚举非法: {fm.get(field)!r}（允许 {ENUMS[field]}）"
+                    + (f"——旧值：{hint}" if hint else ""))
+        # move 允许自定义（查看器 ⚙ 设置「移动方式」里加的）；单独的 Shift 是已删除的旧值（I65）
+        if fm.get("move") == "shift":
+            add("ERROR", name, f"move 旧值已删除: 'shift'——{LEGACY_THROW[('move', 'shift')]}")
+        elif fm.get("move") not in ENUMS["move"]:
             add("WARN", name, f"move 为自定义值: {fm.get('move')!r}（内置枚举外，确认是有意的）")
         phase = fm.get("phase")
         phase_vals = phase if isinstance(phase, list) else [phase]

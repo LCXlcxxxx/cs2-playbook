@@ -110,6 +110,7 @@ const TACTIC_OV_KEY = "pb-tactics-v1";   // 战术板覆盖层（I39）：与条
 const EDITOR_KEY = "pb-callouts-v2";   // 报点编辑器覆盖层（按地图叠加）——恢复被误删的声明，修同步徽章失效
 const RETIRED_KEY = "pb-retired-v1";   // 搁置区：对账退役且内容与文件对不上的暂存留底（I19 起；I63 起一致的直接清掉，对不上才留底）
 const MOVE_EXTRA_KEY = "pb-move-extra";   // 自定义移动方式（值即显示名，I17）
+const MOVE_PREFS_KEY = "pb-move-prefs";   // I65：内置移动方式的改名/隐藏 { names:{值:显示名}, hidden:[值] }——只改显示不改值，浏览器本地
 const FAVS_KEY = "pb-favs";   // 收藏的条目 id（浏览器本地，不进 .md，I17）
 
 // 与 pb.py 的 builtAt 同格式（UTC YYYY-MM-DDTHH:MM:SSZ），可直接字符串比较（I19）
@@ -125,9 +126,45 @@ function moveExtra() {
 function saveMoveExtra(arr) {
   localStorage.setItem(MOVE_EXTRA_KEY, JSON.stringify(arr));
 }
-// 内置移动枚举的显示名集合（编辑器/分拣台共用子集，用于去重与迁移，I28）
+// I65：内置移动方式的默认显示名——与 pb.py 的 FIELD_REGISTRY.enum 中文、BADGE_MOVE 三处同串（改一处必须 grep 另两处）。
+// 值的权威来源仍是 pb.py 注册表（经 SCHEMA 进页面），这里只管「默认叫什么」；「原地」在徽章里省略不显示。
+// 2026-12-13 用户定稿：删掉单独的 Shift（没有方向键等于不动），Shift+W 改叫「静步W」；
+// 「蹲跳投」不再单列（= 移动「蹲下」+ 投掷「跳投」）。
+const MOVE_DEFAULTS = [["stand", "原地"], ["crouch", "蹲下"], ["w", "W"], ["walk-step", "W一步"], ["shift-w", "静步W"], ["run", "跑"]];
+const ACTION_DEFAULTS = [["direct", "直接投"], ["jump", "跳投"]];
+function movePrefs() {
+  try {
+    const v = JSON.parse(localStorage.getItem(MOVE_PREFS_KEY) || "null");
+    if (v && typeof v === "object" && !Array.isArray(v)) {
+      return { names: (v.names && typeof v.names === "object" && !Array.isArray(v.names)) ? v.names : {},
+               hidden: Array.isArray(v.hidden) ? v.hidden.filter(x => typeof x === "string") : [] };
+    }
+  } catch { /* 忽略坏数据 */ }
+  return { names: {}, hidden: [] };
+}
+function saveMovePrefs(p) {
+  localStorage.setItem(MOVE_PREFS_KEY, JSON.stringify(p));
+}
+function defaultMoveName(v) {
+  const d = MOVE_DEFAULTS.find(p => p[0] === v);
+  return d ? d[1] : "";
+}
+function moveNameOverride(v) {
+  const n = movePrefs().names[v];
+  return (typeof n === "string" && n.trim()) ? n.trim() : "";
+}
+// 唯一的取名入口：用户改名 → 默认名 → 原值（自定义移动直接显示原值，I17）
+function moveName(v) {
+  if (v === undefined || v === null || v === "") return "";
+  return moveNameOverride(v) || defaultMoveName(v) || String(v);
+}
+// 内置移动枚举的显示名集合（编辑器/分拣台共用，用于去重与迁移，I28）
 function builtinMoveNames() {
-  return new Set(["原地", "蹲下", "W", "W 前进", "W一步", "W 一步", "Shift", "Shift+W", "跑"]);
+  return new Set(MOVE_DEFAULTS.map(([v]) => moveName(v)));
+}
+// 内置移动方式的「值」（stand/crouch/…）不能当自定义项的名字：同值会在下拉里被去重，变成一个看不见也删不掉的项（I65）
+function isReservedMoveValue(v) {
+  return MOVE_DEFAULTS.some(([bv]) => bv === v);
 }
 // boot 一次性迁移（I28）：清掉与内置显示名同名的自定义项（如旧预置「蹲下」，crouch 转正后重复）
 function migrateMoveExtra() {
@@ -135,11 +172,42 @@ function migrateMoveExtra() {
   const kept = moveExtra().filter(m => !builtinMoveNames().has(m));
   if (kept.length !== moveExtra().length) saveMoveExtra(kept);
 }
-// 编辑器/分拣台移动下拉共用的选项列表：内置优先，自定义项按显示名去重后追加（I28）
+// 编辑器/分拣台移动下拉共用的选项列表（I65）：内置项按当前名字显示、被隐藏的不列，自定义项去重后追加。
+// builtinPairs 传 SCHEMA 的内置枚举（值的权威来源）；没传就用默认表。
 function moveChoices(builtinPairs) {
-  const names = new Set(builtinPairs.map(p => p[1]));
-  return builtinPairs.concat(
-    moveExtra().filter(m => !names.has(m) && !builtinMoveNames().has(m)).map(m => [m, m]));
+  const base = (Array.isArray(builtinPairs) && builtinPairs.length ? builtinPairs : MOVE_DEFAULTS)
+    .map(([v, cn]) => [v, moveNameOverride(v) || defaultMoveName(v) || cn || String(v)]);
+  const { hidden } = movePrefs();
+  const visible = base.filter(([v]) => !hidden.includes(v));
+  const names = new Set(visible.map(p => p[1]));
+  const vals = new Set(visible.map(p => p[0]));
+  return visible.concat(moveExtra().filter(m => !names.has(m) && !vals.has(m)).map(m => [m, m]));
+}
+// 下拉选项里必须有「当前值」：条目正在用的移动方式被隐藏、或自定义项被删之后，<select> 找不到当前值会
+// 静默选中第一项，一保存就把字段改掉（I65）。补一项提示用户；label 可自定义文案（投掷字段的旧值用）。
+function withCurrentOption(pairs, cur, label) {
+  if (cur === undefined || cur === null || cur === "" || pairs.some(p => p[0] === cur)) return pairs;
+  return pairs.concat([[cur, label ? label(cur) : moveName(cur) + "（已隐藏）"]]);
+}
+// 按当前移动方式名字重算全部条目的投法徽章（data.js 里的 throw_badge 是 pb.py 按默认名算的）。
+// 开机一次（app.js init）+ ⚙「移动方式」里改名之后。
+function refreshThrowBadges() {
+  if (!data) return;
+  for (const e of data.entries) e.throw_badge = throwBadge(e.click, e.move, e.action);
+}
+// I65：枚举收紧后的旧值归一——浏览器覆盖层 / 分拣台草稿 / 朋友修改包里可能还留着旧值。原地修改，返回是否有改动。
+//   action: crouch-jump（蹲跳投）= 蹲下 + 跳投 → action: jump，move 原来是原地时改蹲下
+//   move: shift（单独的 Shift）→ shift-w（静步W）
+function normalizeThrow(e) {
+  if (!e || typeof e !== "object") return false;
+  let changed = false;
+  if (e.action === "crouch-jump") {
+    e.action = "jump";
+    if (!e.move || e.move === "stand") e.move = "crouch";
+    changed = true;
+  }
+  if (e.move === "shift") { e.move = "shift-w"; changed = true; }
+  return changed;
 }
 function favList() {
   try {
@@ -156,10 +224,9 @@ function toggleFav(id) {
 }
 
 function throwBadge(click, move, action) {
-  const M = { stand: "", crouch: "蹲下", w: "W", "walk-step": "W一步", shift: "Shift", "shift-w": "Shift+W", run: "跑" };
   const C = { lmb: "左键", rmb: "右键", both: "双键" };
-  const A = { direct: "", jump: "跳投", "crouch-jump": "蹲跳投" };
-  const mv = move in M ? M[move] : String(move || "");   // 自定义移动直接显示原值（I17）
+  const A = { direct: "", jump: "跳投" };
+  const mv = move === "stand" ? "" : moveName(move);   // 原地省略不显示；其余按当前名字（自定义移动显示原值，I17）
   const parts = [mv, C[click] || "", A[action] || ""].filter(Boolean);
   if (parts.length >= 3) return parts.join("·");
   if (parts.length === 0) return "直接投";
@@ -171,8 +238,8 @@ function throwBadge(click, move, action) {
 // 文案不动——规范要求徽章必显示文案，颜色只是辅助识别。
 function throwBadgeClass(e) {
   if (!e) return "";
-  if (e.action === "jump" || e.action === "crouch-jump") return "bt-jump";
-  if (["w", "walk-step", "shift", "shift-w", "run"].includes(e.move)) return "bt-run";
+  if (e.action === "jump") return "bt-jump";
+  if (["w", "walk-step", "shift-w", "run"].includes(e.move)) return "bt-run";
   if ((e.move || "stand") === "stand" && (e.action || "direct") === "direct") return "bt-direct";
   return "";
 }

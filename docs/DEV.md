@@ -90,7 +90,7 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 字段知识单一真相源 = tools/pb.py 的 `FIELD_REGISTRY`（entry/tactic 两节；键/类型/required/enum[值+中文名]/default/dump_order/dump_empty_array/import_merge/lint 规则名/cn）。build 注入 `window.PLAYBOOK.SCHEMA`，JS 侧经 pb-core 的 `schemaEnumPairs/schemaEnumValues/schemaImportMergeKeys` 消费（SCHEMA 缺失 warn 一次回落内置兜底）。
 
 - **加字段 = 改 pb.py 注册表 + 必要 UI 特化**（如 chips 输入、难度 Radio、报点选择器这类特化交互留在编辑器原样）；dump 键序、new 模板、导入净化与合并清单、编辑器选项随注册表自动跟随。
-- **JS 侧禁止再新增硬编码字段数组**——提交前 grep 自查：`pb-editor.js/pb-sync.js/pb-data.js` 内不得出现新的 `["title", "oneline", ...]` 式字段清单或 `["lmb", "左键"]` 式枚举字面量（现有：I34 表单校准 FIELDS=UI 特化保留、分拣台短标签 select=UI 特化保留、throwBadge/PHASE_CN 等中文显示表=显示层契约）。
+- **JS 侧禁止再新增硬编码字段数组**——提交前 grep 自查：`pb-editor.js/pb-sync.js/pb-data.js` 内不得出现新的 `["title", "oneline", ...]` 式字段清单或 `["lmb", "左键"]` 式枚举字面量（现有：I34 表单校准 FIELDS=UI 特化保留、分拣台短标签 select=UI 特化保留、throwBadge/PHASE_CN 等中文显示表=显示层契约）。**I65：移动/投掷的内置选项字面量全部收口到 pb-core.js（`MOVE_DEFAULTS` / `ACTION_DEFAULTS`），pb-editor / pb-sortdesk 不再各留一份 fallback。**
 - lint 规则两类：`enum_check: True` 的标量枚举由通用循环驱动；跨字段/内容级规则（id_pattern、source_kind、sets_shapes、pin_uv、timeline_steps 等）以 rule id 记录在字段 `lint` 键，实现在 lint() 内——改规则文案必须先跑 tools/tests/lint_fixtures.py 快照对比。
 
 ## 5. 迭代五步清单（缺一不可）
@@ -108,7 +108,7 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 - **合成 click 会把已激活的过滤再点关**：断言前先核对当前过滤状态（探针沿链四点复验再下结论）。
 - J/K 高亮步进按 **entryRows 数据序**（≠ DOM 分组序）；列表行选择器是 `.entry-row`（button）不是 `.card`；地图切换控件是 `#map-filter`；默认 Tab=战术板。**I62 后套装默认展开：列表首行 / 墙首卡片是套装成员，不等于 `entryRows[0]`**——用例别假设「第一个就是数据序第一条」，按它自己的下标算（`r3l2_lb` 踩过）；`moveListHighlight` 会跳过被收起套装里的条目（`listHiddenIds`）。
 - 行内交互元素（fav-btn / diffbtn 等）是 span 不是嵌套 button（entry-row 本身是 button），行 click handler 里 `closest` 命中即 return，不 stopPropagation。
-- mock FS 句柄必须实现真实 API 形态（`.entries()` async generator、`h.kind="directory"`、getFile 返回真 File/Blob）；异步渲染后断言前等 300ms；测试残留先怀疑再怀疑代码（localStorage 键：pb-entries-v1 / pb-tactics-v1 / pb-callouts-v2 / pb-retired-v1 / pb-favs / pb-map-order / pb-sort-map）。
+- mock FS 句柄必须实现真实 API 形态（`.entries()` async generator、`h.kind="directory"`、getFile 返回真 File/Blob）；异步渲染后断言前等 300ms；测试残留先怀疑再怀疑代码（localStorage 键：pb-entries-v1 / pb-tactics-v1 / pb-callouts-v2 / pb-retired-v1 / pb-favs / pb-map-order / pb-sort-map / pb-sort-draft-v1 / pb-move-extra / pb-move-prefs）。
 - Chrome 对 flex 项 `margin-left: auto` 的 getComputedStyle 返回 used value（0px）而非 "auto"——断言样式请查样式表规则（document.styleSheets.cssRules）而非计算样式。
 - 列表分组头（.list-group-head）与行（.entry-row）是**平级兄弟**不是容器包裹——「某组首行」= 文档序下一个 .entry-row，不是组头.nextElementSibling.querySelectorAll。
 - 测试用例必须自建状态（自己 goto + 切 Tab）并按显式注册表排序——按函数名字母序执行时，靠前用例遗留状态会污染后续全部断言（R1-A 首跑 4/16 的真因）。
@@ -117,6 +117,7 @@ assets/js/ 十一文件加载序（index.html 同序，禁 ES module——file:/
 - **排查「数据没保存」先对三样东西**：顶栏徽标计数、磁盘文件修改时间、素材池文件夹时间。I61 就是靠「素材已归档（16:08）但条目文件没动」定位到导入链路的——归档走的是池扫描时抓到的句柄，写条目走的是被顶掉的 `rootDirHandle`。
 - **「对账」类逻辑必须拿真实文件全量比对验证（I63）**：比较器单测只能覆盖手写夹具；真实文件里有带引号的标题、多值目标、空数组、派生字段、`##` 分节正文等形态，手写夹具想不到。`i63_retire_identical` 把 `data/entries` 与 `tactics` 的**全部文件**读进来逐个过比较器（当前 145 + 8），`bridge_smoke` 再走一遍用户原场景（直连导入落盘 → 沙箱里真跑 `pb build` → 重开页面 → 搁置区必须为空、徽标不亮）。假阴性只在用户机器上暴露 = 没测。
 - **测试夹具必须是「真实数据形态」，别顺手给夹具补字段（I64）**：R3-L8 划线用例的板是手写的 `{ ..., body: '## 测试' }`——带了 `body`，而真实的构建产物**没有** `body`。于是「页面内保存清空文件要点」这个数据丢失 bug 从 2026-10-27 一直潜伏到 2026-12-13。造夹具优先从 `PLAYBOOK`（真实构建产物）里取，或用 `parseTacticMd(文件原文)`；要手写就先 `Object.keys` 对一下真实对象的键。涉及写盘的用例要**读回文件内容断言**（桩文件系统捕获 `createWritable().write` 的文本，或端到端里直接读沙箱文件），只断言「覆盖层里有」等于没测写盘。
+- **枚举/词表的用例要拿「用户真会写的词」逐个过（I65）**：R3-L14 关键词表的「蹲」只认「蹲投」两个字，用户实际写的是「蹲下左键直投」——识别不到只能手动改，潜伏到 2026-12-13 才被用户报出来。词表类功能加用例时，把日常说法的变体列全（蹲下/蹲投/蹲着、静步W/静步/Shift+W、蹲跳投），别只测当初写代码时想到的那一个。**下拉框类用例要测「当前值不在选项里」**：`<select>` 找不到当前值会静默选中第一项，保存即改数据。
 
 ## 7. 工具参考（开发会话专用）
 
@@ -134,13 +135,15 @@ tools\pb.cmd report                   :: 内容看板（缺图/draft/套装统�
 python tools\pb_app.py --root . --port 18777   :: I53 直连服务前台调试（Ctrl+C 停）
 ```
 
-- **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 53 项，加上末尾自动调用的直连端到端 `bridge_smoke` 共 54；I61 归档守卫 / I62 唯一显示 / I63 一致即清 / I64 战术板正文 / I52 文件名识别 / I53 直连虚拟句柄在末段）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
+- **回归套件**（tools/tests/）：用例清单以 `run_tests.py` 的 CASES 注册表为准（当前 55 项，加上末尾自动调用的直连端到端 `bridge_smoke` 共 56；I61 归档守卫 / I62 唯一显示 / I63 一致即清 / I64 战术板正文 / I65 枚举收敛与移动方式管理 / I52 文件名识别（含 I65 词表）/ I53 直连虚拟句柄在末段）+ 两视口三页像素比对。基线在 `tools/tests/baseline/`（入库），产物在 `build/_tests/`（不入库）。**改了行为（UI.md 规格）→ 删 baseline 对应 png 重跑一遍生成新基线，再跑一遍确认确定性**；纯重构（R1-B/C/D）不许动基线。
 - **I53/I61 端到端**在 `tools/tests/bridge_smoke.py`，由 `run_tests.py` 末尾自动调用（起真服务 + 真 http://127.0.0.1 页面〔桌面版同款〕+ file:// 页面，约 30–40 秒）；也可单独 `python -X utf8 tools\tests\bridge_smoke.py`。**随机端口 + 显式 `--token` + 隔离沙箱根目录**，与用户正在跑的桌面版零交集（I54：复用默认端口时，用户开着服务会导致新进程端口冲突退出、读到残留旧 token、全部 403 而被静默跳过；I61：早期还会覆盖/删除用户的端口文件）。覆盖面：API 往返与越界拒绝、递归删除、单实例探活、静态服务与 SVG MIME、页面接管、**直连下分拣台导入必须落盘并归档、报点自动保存走直连、补写图片改路径、刷新不归档未写盘修改、徽标自愈**（I61）、**重建数据后重开不搁置已落盘副本、不亮徽标**（I63：沙箱里复制一份 `tools/pb.py` 真跑 `pb build`，再重开同一浏览器配置）、**页面内保存（划动线）不清空文件里的要点正文**（I64）、F5 续连、断线可重连。
 - 真实 playwright 的 evaluate 在**主世界**（与 IAB 隔离世界相反）——stub 可直接赋值顶层 let（rootPerm/rootDirHandle）；IAB 的 script 注入套路在真实 playwright 不需要。
 
 - `build/report.md`：缺图清单、draft/verified 统计、战术包（sets）统计、拼音索引、问题清单。
 - 「同步并打包.bat」= build + pack，使用者的唯一入口；开发会话验证 bat 直接 `call "同步并打包.bat"`。
-- 双端对称纪律：投法徽章/枚举/中文表在 pb.py 与 app.js 各一份（CHECK-01 验证过 63 组合），**改一处必须 grep 另一处**；mdScalar/mdKey 与 pb.py dump_doc/dkey 同理（字典键引号规则以读端 _KEY_RE 裸键白名单为准）。
+- 双端对称纪律：投法徽章/枚举/中文表在 pb.py 与 app.js 各一份，**改一处必须 grep 另一处**；I65 起由 `i65_throw_enum` 用例逐组合比对（pb.py `ENUMS` ↔ 页面 `SCHEMA` 的值集合、`throw_badge()` ↔ `throwBadge()` 的输出），不再靠人眼。**移动方式默认显示名有三处**：pb.py `FIELD_REGISTRY.entry.move.enum` 的中文（→ SCHEMA）、pb.py `BADGE_MOVE`（→ data.js 的 `throw_badge`）、pb-core.js `MOVE_DEFAULTS`（→ 徽章 / 两个下拉 / ⚙ 列表）——三处必须同串。mdScalar/mdKey 与 pb.py dump_doc/dkey 同理（字典键引号规则以读端 _KEY_RE 裸键白名单为准）。
+- **移动方式的改名/隐藏是浏览器级偏好（I65）**：存 `localStorage['pb-move-prefs']` = `{ names: {值: 显示名}, hidden: [值] }`，只改显示不改值。`moveName(v)` 是唯一的取名入口（偏好 → 默认 → 原值），`moveChoices()` 是编辑器与分拣台共用的选项入口（过滤 hidden、追加 `pb-move-extra` 自定义项）。data.js 里的 `throw_badge` 是 pb.py 按默认名算的，所以开机 `refreshThrowBadges()` 用当前名字重算一遍（app.js init，在 `diskEntries` 快照前），⚙ 里改完也调它 + `render()`。**发布包里的徽章仍是 pb.py 的默认名**——用户想让朋友的包也用新名字，得改默认名（上面三处）。内置项被隐藏后条目照常显示；编辑器下拉对「条目正在用但已不在选项里」的值会补一项标「已隐藏」，否则 `<select>` 会静默落到第一项、保存时把 move 改掉（I65 之前删自定义项就有这个坑）。
+- **枚举收紧后的旧值归一（I65）**：`normalizeThrow(obj)` 原地把 `action: crouch-jump` 改成 `jump`（move 原是原地时改蹲下）、`move: shift` 改成 `shift-w`。必须在**三个入口**都做，少一个就会出事：① `entryOverrides()` 读到即改并写回——否则补写会把旧值写回文件（lint 报枚举非法卡 build），I63 对账也会把它误判成「对不上」；② 分拣台 `restoreSortDraft`——草稿行里的旧值会原样导入；③ `sanitizeImportEntry`——朋友的旧修改包。今后再删/改枚举值，照这三处走。
 
 ## 8. 环境速查（2026-10 现状）
 

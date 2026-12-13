@@ -18,6 +18,12 @@ function entryOverrides() {
         ov.savedAt = savedAt;
         localStorage.setItem(ENTRY_OV_KEY, JSON.stringify(ov));
       }
+      // I65：枚举收紧后的旧值归一（蹲跳投→蹲下+跳投、单独的 Shift→静步W），读到即改并写回——
+      // 不改的话：开机补写会把旧值写回文件（lint 报枚举非法卡 build），对账也会把它误判成「对不上」
+      let legacy = false;
+      for (const it of Object.values(ov.edited || {})) if (normalizeThrow(it)) legacy = true;
+      for (const it of ov.added || []) if (normalizeThrow(it)) legacy = true;
+      if (legacy) localStorage.setItem(ENTRY_OV_KEY, JSON.stringify(ov));
       return ov;
     }
   } catch { /* 忽略坏数据 */ }
@@ -1078,6 +1084,7 @@ function throwWarns(e) {
 // 导入前数据净化：枚举外的值落回默认，difficulty 兜底归一三档（I51：数字旧值按 1-2/3/4-5 折算）——保证导入后 pb lint 0 ERROR
 // 枚举值读注册表（R1-C）；phase 仍走 PHASE_ORDER（显示分组序，与枚举序不同面）
 function sanitizeImportEntry(e) {
+  normalizeThrow(e);   // I65：旧修改包里的「蹲跳投」/单独的 Shift 归一成现在的写法（先于下面的枚举兜底）
   if (!schemaEnumValues("entry", "side").includes(e.side)) e.side = "T";
   if (!schemaEnumValues("entry", "type").includes(e.type)) e.type = "smoke";
   if (!schemaEnumValues("entry", "click").includes(e.click)) e.click = "lmb";

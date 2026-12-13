@@ -404,7 +404,7 @@ def s2_row_render(page, base):
     go_entries(page)
     jump_id = page.evaluate(
         """() => PLAYBOOK.entries.find(e => e.map === 'de_mirage'
-             && (e.action === 'jump' || e.action === 'crouch-jump')
+             && e.action === 'jump'
              && !['broken','retired'].includes(e.status))?.id"""
     )
     if jump_id:
@@ -1752,6 +1752,319 @@ def i64_tactic_body(page, base):
     goto(page, base)
 
 
+@case("I65/枚举收敛：投掷只剩 直接投/跳投、移动无单独 Shift；pb.py 徽章表 ↔ 页面徽章逐组合同串；全库无旧值")
+def i65_throw_enum(page, base):
+    """用户 2026-12-13 定稿：「蹲跳投」和移动里的「蹲下」重复、没用 → 删（= 蹲下 + 跳投）；
+    删单独的 Shift（没有方向键等于不动），Shift+W 改叫「静步W」。
+    投法徽章的中文表在 pb.py 与页面各一份——这里拿真 pb.py 逐组合比对，改一处漏一处直接红
+    （此前只有「改一处必须 grep 另一处」的口头纪律）。文件名识别见 R3L12 用例。"""
+    goto(page, base)
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("pb_i65", ROOT / "tools" / "pb.py")
+    pb = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pb)
+    reg = {f["key"]: f for f in pb.FIELD_REGISTRY["entry"]}
+    py_moves, py_actions = pb.ENUMS["move"], pb.ENUMS["action"]
+    assert py_moves == ["stand", "crouch", "w", "walk-step", "shift-w", "run"], f"pb.py 移动枚举: {py_moves}"
+    assert py_actions == ["direct", "jump"], f"pb.py 投掷枚举: {py_actions}"
+    assert [cn for v, cn in reg["move"]["enum"] if v != "stand"] == [pb.BADGE_MOVE[v] for v in py_moves[1:]], \
+        "pb.py 注册表中文与徽章表 BADGE_MOVE 不同串"
+    assert set(pb.LEGACY_THROW) == {("action", "crouch-jump"), ("move", "shift")}, "旧值提示表不对"
+    res = page.evaluate("""(pyMoves) => {
+        const out = {};
+        out.schemaMoves = schemaEnumPairs('entry', 'move');
+        out.schemaActions = schemaEnumPairs('entry', 'action');
+        out.defaults = MOVE_DEFAULTS.map(p => p.slice());
+        const clicks = schemaEnumPairs('entry', 'click').map(p => p[0]);
+        const acts = schemaEnumPairs('entry', 'action').map(p => p[0]);
+        const badges = {}, combo = [];
+        for (const c of clicks) for (const m of pyMoves.concat(['半蹲'])) for (const a of acts) {
+          const k = c + '|' + m + '|' + a;
+          combo.push(k); badges[k] = throwBadge(c, m, a);
+        }
+        out.combo = combo; out.badges = badges;
+        out.built = PLAYBOOK.entries.map(e => [e.id, e.click, e.move, e.action, e.throw_badge]);
+        out.live = data.entries.map(e => [e.id, e.click, e.move, e.action, e.throw_badge]);
+        return out;
+    }""", py_moves)
+    assert [p[0] for p in res["schemaMoves"]] == py_moves and [p[0] for p in res["schemaActions"]] == py_actions, \
+        f"页面 SCHEMA 枚举与 pb.py 不一致：{res['schemaMoves']} / {res['schemaActions']}"
+    assert res["schemaMoves"] == res["defaults"], \
+        f"SCHEMA 中文与 pb-core MOVE_DEFAULTS 不同串：{res['schemaMoves']} vs {res['defaults']}"
+    assert len(res["combo"]) >= 3 * 7 * 2, f"组合数不对：{len(res['combo'])}"
+    for key in res["combo"]:
+        c, m, a = key.split("|")
+        assert res["badges"][key] == pb.throw_badge(c, m, a), \
+            f"徽章不同串 {key}：页面 {res['badges'][key]!r} vs pb.py {pb.throw_badge(c, m, a)!r}"
+    for key, want in {"both|shift-w|jump": "静步W·双键·跳投", "lmb|crouch|jump": "蹲下·左键·跳投",
+                      "lmb|半蹲|direct": "半蹲左键", "rmb|stand|direct": "右键轻抛",
+                      "lmb|stand|direct": "左键直投"}.items():
+        assert res["badges"][key] == pb.throw_badge(*key.split("|")) == want, f"徽章文案 {key}: {res['badges'][key]!r}"
+    for eid, click, move, action, badge in res["built"]:
+        assert move in py_moves and action in py_actions, f"{eid} 用了枚举外的值：move={move!r} action={action!r}"
+        assert badge == pb.throw_badge(click, move, action), f"{eid} 的 throw_badge 与三字段对不上：{badge!r}"
+    assert res["built"] == res["live"], "开机后 data.entries 的投法三字段/徽章与构建产物不一致（本用例没有改名/隐藏）"
+    # 「蹲跳投」唯一在用的那条已迁移成 蹲下 + 跳投（文件与构建产物都是）
+    mig = (ROOT / "data" / "entries" / "dust2-t-smoke-mid-arch-teses.md").read_text(encoding="utf-8").splitlines()
+    assert "move: crouch" in mig and "action: jump" in mig and not any("crouch-jump" in ln for ln in mig), \
+        "迁移条目文件不对（应为 move: crouch + action: jump）"
+    got = next(r for r in res["built"] if r[0] == "dust2-t-smoke-mid-arch-teses")
+    assert got[2:4] == ["crouch", "jump"] and got[4] == "蹲下·左键·跳投", f"迁移条目构建后不对：{got!r}"
+
+
+@case("I65/⚙「移动方式」：内置项改名/隐藏/恢复/恢复默认，自定义项增/改名（在用条目跟着改并写盘）/删；下拉保住当前值；旧值归一")
+def i65_move_options(page, base):
+    """用户 2026-12-13：自定义移动方式只能增加，想改已有方式没有入口（删 Shift、Shift+W 改静步W）。
+    全程走真实控件（点 chip 上的 ✎/×、输入框回车/Esc、恢复默认按钮），不直接调内部函数。"""
+    goto(page, base)
+    set_manage(page, True)
+    page.evaluate(STUB_JS)   # 桩文件系统：只捕获写盘（window.__writes）
+    res = page.evaluate("""async () => {
+      const out = {};
+      const $m = s => document.querySelector(s);
+      const chips = () => [...document.querySelectorAll('#set-moves [data-mv-chip]')].map(c => ({
+        v: c.dataset.mvChip,
+        n: [...c.childNodes].filter(x => x.nodeType === 3).map(x => x.textContent).join(''),
+        used: Number((c.querySelector('.pb-mv-n') || {}).textContent || 0) }));
+      const wait = ms => new Promise(r => setTimeout(r, ms));
+      const key = (el, k) => el.dispatchEvent(new KeyboardEvent('keydown', { key: k, bubbles: true, cancelable: true }));
+      const toastText = () => document.getElementById('toast').textContent;
+      const rename = async (v, name, k = 'Enter') => {
+        document.querySelector('#set-moves [data-mv-rename="' + v + '"]').click();
+        const inp = $m('#set-moves .pb-mv-edit');
+        const before = inp.value;
+        inp.value = name;
+        key(inp, k);
+        await wait(300);
+        return before;
+      };
+      const cur = (id, sel) => { const s = entryEditor(id).querySelector(sel);
+        return [s.value, s.selectedOptions[0].textContent]; };
+      const entry = id => { const e = data.entries.find(x => x.id === id); return [e.move, e.action, e.throw_badge]; };
+
+      openSettings();
+      // (a) 初始：六个内置项按默认名、带在用条数；没有单独的 Shift；没有自定义项
+      out.list0 = chips();
+      out.choices0 = moveChoices();
+      out.usedOk = chips().every(c => c.used === data.entries.filter(e => e.move === c.v).length);
+      out.hiddenRow0 = $m('#set-moves-hidden').textContent;
+      out.resetHidden0 = $m('#set-move-reset').hidden;
+
+      // (b) 隐藏内置「跑」：下拉里没了；在用的道具照常显示；编辑器/分拣台行下拉保住当前值并标「已隐藏」
+      const runId = data.entries.find(e => e.move === 'run').id;
+      $m('#set-moves [data-mv-hide="run"]').click();
+      out.hideRun = { values: moveChoices().map(p => p[0]), prefs: movePrefs(),
+                      hiddenRow: $m('#set-moves-hidden').textContent, badge: entry(runId)[2],
+                      toast: toastText(), resetShown: !$m('#set-move-reset').hidden };
+      out.editorHidden = cur(runId, '#ef-move');
+      const sd = document.createElement('div');
+      sd.innerHTML = sortCellSelect('run', withCurrentOption(moveChoices(), 'run'), 'move', { uid: 'u1' });
+      out.sortHidden = [sd.querySelector('select').value, sd.querySelector('option:checked').textContent];
+      $m('#set-moves-hidden [data-mv-show="run"]').click();
+      out.showRun = { values: moveChoices().map(p => p[0]), hiddenRow: $m('#set-moves-hidden').textContent };
+
+      // (c) 内置项改名：Esc 放弃；回车生效（下拉、徽章同步）；改回默认名=撤销；撞名拦下
+      out.escBefore = await rename('walk-step', '走一步', 'Escape');
+      out.afterEsc = { chips: chips().map(c => [c.v, c.n]), open: !!$m('#set-moves'), prefs: movePrefs() };
+      await rename('walk-step', '走一步');
+      const ws = data.entries.find(e => e.move === 'walk-step');
+      out.renamed = { name: moveName('walk-step'), badge: ws.throw_badge,
+                      want: throwBadge(ws.click, ws.move, ws.action), api: throwBadge('lmb', 'walk-step', 'jump'),
+                      chips: chips().map(c => [c.v, c.n]), choices: moveChoices().map(p => p[1]),
+                      stored: JSON.parse(localStorage.getItem('pb-move-prefs')), toast: toastText() };
+      await rename('walk-step', 'W一步');
+      out.reverted = movePrefs();
+      await rename('walk-step', '走一步');
+      await rename('crouch', '走一步');
+      out.dup = { crouch: moveName('crouch'), toast: toastText() };
+
+      // (d) 自定义项：添加（重名拦下）→ 有条道具在用 → 改名（值跟着换、覆盖层与文件都改）→ 删除（在用的照常显示）
+      const add = name => { const inp = $m('#set-move-in'); inp.value = name; key(inp, 'Enter'); return inp.value; };
+      add('半蹲');
+      out.dupAdd = { left: add('半蹲'), toast: toastText() };
+      out.reservedAdd = { left: add('crouch'), toast: toastText(), extra: moveExtra() };   // 内置项的值不能当自定义名
+      out.added = { extra: moveExtra(), chips: chips().map(c => [c.v, c.n]) };
+      const x = JSON.parse(JSON.stringify(PLAYBOOK.entries.find(e => e.click === 'lmb' && e.move === 'stand' && e.action === 'direct')));
+      out.xId = x.id;
+      persistEntryEdits(Object.assign({}, x, { move: '半蹲' }), x);
+      applyEntryOverrides();                 // 与编辑器「保存」同序：先进覆盖层，再合并回 data.entries
+      $m('#set-done').click();
+      openSettings();                       // 重开 = 在用条数按最新数据重算；改名要还在
+      out.reopen = chips().map(c => [c.v, c.n]);
+      out.inUse = { chip: chips().find(c => c.v === '半蹲'), entry: entry(x.id) };
+      await rename('半蹲', 'run');
+      out.reservedRename = { extra: moveExtra(), entry: entry(x.id)[0], toast: toastText() };
+      await rename('半蹲', '半蹲跳');
+      const ov = entryOverrides();
+      const md = (window.__writes['root/data/entries/' + x.id + '.md'] || '').split('\\n');
+      out.customRenamed = { extra: moveExtra(), entry: entry(x.id),
+                            ov: ov.edited[x.id] && [ov.edited[x.id].move, ov.written[x.id]],
+                            file: [md.find(l => l.startsWith('move:')), md.find(l => l.startsWith('action:'))],
+                            chips: chips().map(c => [c.v, c.n]), toast: toastText() };
+      $m('#set-moves [data-mv-hide="半蹲跳"]').click();
+      out.customDeleted = { extra: moveExtra(), values: moveChoices().map(p => p[0]), entry: entry(x.id),
+                            editor: cur(x.id, '#ef-move'), toast: toastText() };
+
+      // (e) 恢复默认：内置项的名字和隐藏都复位；自定义项不动
+      add('小碎步');
+      $m('#set-moves [data-mv-hide="run"]').click();
+      $m('#set-move-reset').click();
+      out.reset = { chips: chips().map(c => [c.v, c.n]), choices: moveChoices().map(p => p[1]), extra: moveExtra(),
+                    stored: localStorage.getItem('pb-move-prefs'), hiddenRow: $m('#set-moves-hidden').textContent,
+                    resetHidden: $m('#set-move-reset').hidden, toast: toastText() };
+      $m('#set-done').click();
+      out.closed = !document.querySelector('.settings-card');
+
+      // (f) 旧值归一：函数本体 / 浏览器覆盖层读到即改并写回 / 朋友修改包
+      const n1 = { action: 'crouch-jump', move: 'stand' }, n2 = { action: 'crouch-jump', move: 'w' },
+            n3 = { move: 'shift' }, n4 = { action: 'jump', move: 'crouch' };
+      const n = [n1, n2, n3, n4];
+      out.norm = [normalizeThrow(n1), normalizeThrow(n2), normalizeThrow(n3), normalizeThrow(n4)].map((r, i) => [r, n[i]]);
+      const raw = JSON.parse(JSON.stringify(PLAYBOOK.entries.slice(0, 3)));
+      const legacy = { edited: {}, added: [], deleted: [], savedAt: {}, written: {} };
+      legacy.edited[raw[0].id] = Object.assign({}, raw[0], { action: 'crouch-jump', move: 'stand' });
+      legacy.edited[raw[1].id] = Object.assign({}, raw[1], { move: 'shift' });
+      legacy.added.push(Object.assign({}, raw[2], { id: 'zz-t-smoke-99', move: 'shift', action: 'crouch-jump' }));
+      localStorage.setItem(ENTRY_OV_KEY, JSON.stringify(legacy));
+      const ovl = entryOverrides();
+      const stored = JSON.parse(localStorage.getItem(ENTRY_OV_KEY));
+      out.ovNorm = { p: [ovl.edited[raw[0].id].action, ovl.edited[raw[0].id].move], q: ovl.edited[raw[1].id].move,
+                         added: [ovl.added[0].move, ovl.added[0].action],
+                         storedOk: stored.edited[raw[0].id].action === 'jump' && stored.edited[raw[1].id].move === 'shift-w' };
+      applyEntryOverrides();
+      out.ovBadge = entry(raw[0].id);
+      localStorage.removeItem(ENTRY_OV_KEY);
+      applyEntryOverrides();
+      const imp = [sanitizeImportEntry({ side: 'T', type: 'smoke', click: 'lmb', move: 'shift', action: 'crouch-jump', phase: ['default'], difficulty: 'easy' }),
+                   sanitizeImportEntry({ side: 'T', type: 'smoke', click: 'lmb', move: 'w', action: 'crouch-jump', phase: ['default'], difficulty: 'easy' }),
+                   sanitizeImportEntry({ side: 'T', type: 'smoke', click: 'lmb', move: 'crouch', action: 'jump', phase: ['default'], difficulty: 'easy' })];
+      out.import = imp.map(e => [e.move, e.action]);
+      rootDirHandle = null; rootPerm = 'none';
+      return out;
+    }""")
+    DEFAULT = [("stand", "原地"), ("crouch", "蹲下"), ("w", "W"), ("walk-step", "W一步"), ("shift-w", "静步W"), ("run", "跑")]
+
+    def names(rows):
+        return [(c["v"], c["n"]) for c in rows]
+
+    # (a)
+    assert names(res["list0"]) == DEFAULT, f"⚙ 移动方式初始列表不对：{names(res['list0'])}"
+    assert res["usedOk"], "每项的「在用条数」应等于当前用这个移动方式的道具数"
+    assert [(p[0], p[1]) for p in res["choices0"]] == DEFAULT and res["hiddenRow0"] == "" and res["resetHidden0"] is True, \
+        f"初始下拉/隐藏行/恢复默认按钮不对：{res['choices0']}"
+    # (b)
+    hr = res["hideRun"]
+    assert "run" not in hr["values"] and hr["prefs"]["hidden"] == ["run"] and "跑 ↺" in hr["hiddenRow"], f"隐藏内置项：{hr}"
+    assert hr["badge"].startswith("跑") and hr["resetShown"] and "在用" in hr["toast"], f"隐藏后道具应照常显示、按钮出现、有提示：{hr}"
+    assert res["editorHidden"] == ["run", "跑（已隐藏）"], f"编辑器下拉必须保住当前值并标「已隐藏」：{res['editorHidden']}"
+    assert res["sortHidden"] == ["run", "跑（已隐藏）"], f"分拣台行下拉必须保住当前值：{res['sortHidden']}"
+    assert "run" in res["showRun"]["values"] and res["showRun"]["hiddenRow"] == "", f"恢复到下拉：{res['showRun']}"
+    # (c)
+    assert res["escBefore"] == "W一步", "改名输入框应带出当前名字"
+    ae = res["afterEsc"]
+    assert [(v, n) for v, n in ae["chips"]] == DEFAULT and ae["open"] is True \
+        and ae["prefs"] == {"names": {}, "hidden": []}, \
+        f"Esc 应只放弃改名、不关设置弹层：{ae}"
+    rn = res["renamed"]
+    assert rn["name"] == "走一步" and rn["badge"] == rn["want"] and "走一步" in rn["badge"] and "W一步" not in rn["badge"] \
+        and rn["api"] == "走一步·左键·跳投", f"内置项改名后徽章应跟着换：{rn}"
+    assert ("walk-step", "走一步") in [tuple(c) for c in rn["chips"]] and "走一步" in rn["choices"] \
+        and "W一步" not in rn["choices"] \
+        and rn["stored"] == {"names": {"walk-step": "走一步"}, "hidden": []}, f"改名后的列表/下拉/存储不对：{rn}"
+    assert res["reverted"] == {"names": {}, "hidden": []}, f"改回默认名应撤销改名记录：{res['reverted']}"
+    assert res["dup"]["crouch"] == "蹲下" and "已经有叫「走一步」" in res["dup"]["toast"], f"撞名应拦下：{res['dup']}"
+    # (d)
+    assert res["dupAdd"]["left"] == "" and "已经有叫「半蹲」" in res["dupAdd"]["toast"], f"重复添加应拦下：{res['dupAdd']}"
+    ra = res["reservedAdd"]
+    assert ra["left"] == "" and "已经有叫「crouch」" in ra["toast"] and ra["extra"] == ["半蹲"], \
+        f"内置移动方式的值不能当自定义项的名字（会变成看不见也删不掉的项）：{ra}"
+    assert res["added"]["extra"] == ["半蹲"] and tuple(res["added"]["chips"][-1]) == ("半蹲", "半蹲"), f"添加自定义项：{res['added']}"
+    assert ("walk-step", "走一步") in [tuple(c) for c in res["reopen"]], "改名关掉设置再打开应还在"
+    iu = res["inUse"]
+    assert iu["chip"]["used"] == 1 and iu["entry"][0] == "半蹲" and iu["entry"][2].startswith("半蹲"), f"在用条数/徽章：{iu}"
+    assert res["reservedRename"] == {"extra": ["半蹲"], "entry": "半蹲", "toast": "已经有叫「run」的移动方式了"}, \
+        f"自定义项不能改成内置项的值：{res['reservedRename']}"
+    cr = res["customRenamed"]
+    assert cr["extra"] == ["半蹲跳"] and cr["entry"][0] == "半蹲跳" and cr["ov"] == ["半蹲跳", True], \
+        f"自定义项改名=换值：在用条目、覆盖层都要跟着改：{cr}"
+    assert cr["file"][0] and cr["file"][0].startswith("move:") and "半蹲跳" in cr["file"][0] and cr["file"][1], \
+        f"自定义项改名后文件应写回新值：{cr['file']}"
+    assert "已写入文件" in cr["toast"] and ("半蹲跳", "半蹲跳") in [tuple(c) for c in cr["chips"]] \
+        and ("半蹲", "半蹲") not in [tuple(c) for c in cr["chips"]], f"{cr}"
+    cd = res["customDeleted"]
+    assert cd["extra"] == [] and "半蹲跳" not in cd["values"] and cd["entry"][0] == "半蹲跳" \
+        and cd["editor"] == ["半蹲跳", "半蹲跳（已隐藏）"] and "在用" in cd["toast"], f"删除自定义项：{cd}"
+    # (e)
+    rs = res["reset"]
+    assert [(v, n) for v, n in rs["chips"][:6]] == DEFAULT and [tuple(c) for c in rs["chips"][6:]] == [("小碎步", "小碎步")] \
+        and rs["extra"] == ["小碎步"] and rs["stored"] is None and rs["hiddenRow"] == "" and rs["resetHidden"] is True, \
+        f"恢复默认：内置项复位、自定义项不动：{rs}"
+    assert res["closed"] is True, "「完成」应关闭设置弹层"
+    # (f)
+    assert res["norm"] == [[True, {"action": "jump", "move": "crouch"}], [True, {"action": "jump", "move": "w"}],
+                           [True, {"move": "shift-w"}], [False, {"action": "jump", "move": "crouch"}]], f"归一函数：{res['norm']}"
+    assert res["ovNorm"] == {"p": ["jump", "crouch"], "q": "shift-w", "added": ["shift-w", "jump"], "storedOk": True}, \
+        f"浏览器覆盖层里的旧值读到即归一：{res['ovNorm']}"
+    assert res["ovBadge"][0] == "crouch" and res["ovBadge"][1] == "jump" and res["ovBadge"][2].startswith("蹲下"), \
+        f"归一后的条目应按 蹲下+跳投 显示：{res['ovBadge']}"
+    assert res["import"] == [["shift-w", "jump"], ["w", "jump"], ["crouch", "jump"]], \
+        f"朋友修改包里的旧值应归一（原是非原地的移动方式保持不动）：{res['import']}"
+
+    # (g) 分拣台：下拉用同一份名字；被隐藏/已删的移动方式在行里保住当前值；旧草稿恢复时归一
+    page.evaluate("""() => {
+      localStorage.setItem('pb-move-prefs', JSON.stringify({ names: { crouch: '蹲行' }, hidden: ['run'] }));
+      localStorage.removeItem('pb-sort-draft-v1');
+      openSortStation(); sortSt.rows = [];
+      const r = sortAddRow(); r.title = '在用被隐藏的行'; r.origin = '警家'; r.targets = ['中门']; r.type = 'smoke'; r.move = 'run';
+      drawSortStation();
+    }""")
+    page.wait_for_timeout(300)
+    sd = page.evaluate("""() => {
+      const s = document.querySelector('#sort-station select[data-k="move"]');
+      return { value: s.value, label: s.selectedOptions[0].textContent,
+               labels: [...s.options].map(o => o.textContent) };
+    }""")
+    assert sd["value"] == "run" and sd["label"] == "跑（已隐藏）", f"分拣台行下拉应保住被隐藏的当前值：{sd}"
+    assert "蹲行" in sd["labels"] and "蹲下" not in sd["labels"] and "跑" not in sd["labels"], f"分拣台下拉应用 ⚙ 里的名字：{sd}"
+    page.evaluate("""() => {
+      // 旧版本存下的草稿长这样（值还是 蹲跳投 / 单独的 Shift）——原样写进 localStorage，再走真实的「恢复」入口
+      const d = { savedAt: Date.now(), globalMap: sortSt.globalMap, src: { mode: 'self', creator: '', url: '' },
+                  rows: [Object.assign(sortStripRow(sortSt.rows[0]), { title: '旧草稿', move: 'shift', action: 'crouch-jump' })] };
+      localStorage.setItem('pb-sort-draft-v1', JSON.stringify(d));
+      closeSortStation(); sortSt.rows = []; openSortStation();
+    }""")
+    page.wait_for_timeout(300)
+    assert page.evaluate("() => !!document.getElementById('draft-restore')"), "重开分拣台未出现草稿恢复确认"
+    H.mw_click(page, "#dr-keep")
+    page.wait_for_timeout(300)
+    dr = page.evaluate("() => ({ n: sortSt.rows.length, move: sortSt.rows[0] && sortSt.rows[0].move, action: sortSt.rows[0] && sortSt.rows[0].action })")
+    assert dr == {"n": 1, "move": "shift-w", "action": "jump"}, f"旧草稿恢复时应归一成现在的写法：{dr}"
+    page.evaluate("""() => { closeSortStation(); sortSt.rows = [];
+      localStorage.removeItem('pb-sort-draft-v1'); localStorage.removeItem('pb-move-prefs'); }""")
+
+    # (h) 真实开机链路：换一个「上次改过名、隐藏过」的浏览器配置打开——列表用的 throw_badge 必须是新名字
+    browser = page.context.browser
+    ctx2 = browser.new_context()
+    ctx2.add_init_script("try { localStorage.setItem('pb-move-prefs', "
+                         "JSON.stringify({ names: { crouch: '蹲行', 'walk-step': '走一步' }, hidden: ['run'] })); } catch (e) {}")
+    p2 = ctx2.new_page()
+    errs2 = []
+    p2.on("pageerror", lambda e: errs2.append(str(e)))
+    goto(p2, base)
+    boot = p2.evaluate("""() => {
+        const pick = m => { const e = data.entries.find(x => x.move === m); return e ? e.throw_badge : null; };
+        return { crouch: pick('crouch'), walk: pick('walk-step'), run: pick('run'),
+                 names: moveChoices().map(p => p[1]) };
+    }""")
+    ctx2.close()
+    assert not errs2, f"改名配置下开机有页面错误：{errs2}"
+    assert boot["crouch"] and "蹲行" in boot["crouch"] and "蹲下" not in boot["crouch"], f"开机后列表徽章应是改过的名字：{boot}"
+    assert boot["walk"] and boot["walk"].startswith("走一步") and boot["run"] and boot["run"].startswith("跑"), \
+        f"开机后徽章：改名生效、隐藏只影响下拉：{boot}"
+    assert "蹲行" in boot["names"] and "走一步" in boot["names"] and "跑" not in boot["names"], f"开机后下拉：{boot['names']}"
+    goto(page, base)
+
+
 @case("R3L2/行三簇：.row-left/.row-mid/.row-right 顺序与元素集合、两段空隙")
 def r3l2_row3cluster(page, base):
     goto(page, base); go_entries(page)
@@ -2362,36 +2675,62 @@ def r3l12_sortext(page, base):
       const cb = document.querySelector('.sort-table input[data-k="verified"]');
       return { checked: cb.checked, row: window._r.verified };
     }""") == {"checked": False, "row": False}, "实测列默认应不勾"
-    # 1c. 文件名关键词抓字段（R3-L14）：类型/投掷/移动/键位 + 真实标题防误伤（跳台≠跳投）
-    page.evaluate("""async () => {
+    # 1c. 文件名关键词抓字段（R3-L14 + I65）：类型/投掷/移动/键位 + 真实标题防误伤（跳台≠跳投）
+    #     I65（用户实测「蹲下左键直投」识别不到「蹲下」）：蹲这一档原先只认「蹲投」两个字；
+    #     「蹲跳投」不再单列 = 蹲下 + 跳投（同时填 move 和 action）；Shift+W 改叫静步W（「静步」也认）
+    names = {
+        "a": "flamez-警家W跳投闪.png",
+        "b": "双键右墙火.png",
+        "c": "B门蹲跳投烟.png",
+        "d": "跳台连接口烟.png",
+        "e": "右键轻抛火.png",
+        "f": "T 沙袋丢中路闪，蹲下左键直投 (1).jpg",
+        "g": "CT 警家丢A大单向烟，左键蹲投.jpg",
+        "h": "匪口丢跳台下烟，蹲下左键跳投.jpg",
+        "i": "A小丢连接烟，静步W左键跳投.jpg",
+        "j": "B 二楼丢B 连接烟，蹲跳投.jpg",
+        "k": "中路丢VIP烟，蹲着右键直投.png",
+        "l": "后花园丢B门烟，Shift+W左键跳投.jpg",
+    }
+    page.evaluate("""async (names) => {
       const mk = (name) => ({ kind: 'pool', item: { group: '炙热沙城II', name,
         handle: { getFile: async () => new Blob(['x']) }, url: null } });
-      window._a = sortAddRow(); window._a.targets = ['中门'];
-      await sortPutToSlot(window._a, '1-stand', mk('flamez-警家W跳投闪.png'));
-      window._b = sortAddRow(); window._b.targets = ['中门'];
-      await sortPutToSlot(window._b, '1-stand', mk('双键右墙火.png'));
-      window._c = sortAddRow(); window._c.targets = ['中门'];
-      await sortPutToSlot(window._c, '1-stand', mk('B门蹲跳投烟.png'));
-      window._d = sortAddRow(); window._d.targets = ['中门'];
-      await sortPutToSlot(window._d, '1-stand', mk('跳台连接口烟.png'));
-      window._e = sortAddRow(); window._e.targets = ['中门'];
-      await sortPutToSlot(window._e, '1-stand', mk('右键轻抛火.png'));
-    }""")
+      window._kw = {};
+      for (const [k, n] of Object.entries(names)) {
+        const r = sortAddRow(); r.targets = ['中门'];
+        await sortPutToSlot(r, '1-stand', mk(n));
+        window._kw[k] = r;
+      }
+    }""", names)
     page.wait_for_timeout(300)
     fx = page.evaluate("""() => {
       const g = r => ({ type: r.type, click: r.click, move: r.move, action: r.action, title: r.title });
-      return { a: g(window._a), b: g(window._b), c: g(window._c), d: g(window._d), e: g(window._e) };
+      return Object.fromEntries(Object.entries(window._kw).map(([k, r]) => [k, g(r)]));
     }""")
     assert fx["a"]["title"] == "flamez-警家W跳投闪" and fx["a"]["type"] == "flash" \
         and fx["a"]["move"] == "w" and fx["a"]["action"] == "jump", f"W跳投闪: {fx['a']!r}"
     assert fx["b"]["click"] == "both" and fx["b"]["type"] == "molotov" \
         and fx["b"]["action"] == "jump", f"双键火（无投掷词应保持默认 jump）: {fx['b']!r}"
-    assert fx["c"]["action"] == "crouch-jump" and fx["c"]["type"] == "smoke", f"蹲跳投烟: {fx['c']!r}"
+    assert fx["c"]["action"] == "jump" and fx["c"]["move"] == "crouch" and fx["c"]["type"] == "smoke", \
+        f"蹲跳投烟（= 蹲下 + 跳投，I65 起不再有 crouch-jump）: {fx['c']!r}"
     assert fx["d"]["action"] == "jump" and fx["d"]["move"] == "stand", \
         f"「跳台」不应误触跳投/跑投: {fx['d']!r}"
     assert fx["e"]["click"] == "rmb" and fx["e"]["type"] == "molotov" \
         and fx["e"]["action"] == "direct", f"右键轻抛火: {fx['e']!r}"
-    page.evaluate("() => { sortSt.rows = sortSt.rows.filter(r => ![window._a, window._b, window._c, window._d, window._e].includes(r)); }")
+    want = {
+        "f": ("flash", "lmb", "crouch", "direct"),    # 用户报的那一种：蹲下 + 键位 + 直投
+        "g": ("smoke", "lmb", "crouch", "jump"),      # 左键蹲投（无投掷词 → 保持默认）
+        "h": ("smoke", "lmb", "crouch", "jump"),
+        "i": ("smoke", "lmb", "shift-w", "jump"),     # 静步W
+        "j": ("smoke", "lmb", "crouch", "jump"),
+        "k": ("smoke", "rmb", "crouch", "direct"),
+        "l": ("smoke", "lmb", "shift-w", "jump"),     # 旧写法 Shift+W 照样认
+    }
+    for key, (typ, click, move, action) in want.items():
+        got = fx[key]
+        assert (got["type"], got["click"], got["move"], got["action"]) == (typ, click, move, action), \
+            f"文件名「{names[key]}」识别不对：{got!r}（应为 {typ}/{click}/{move}/{action}）"
+    page.evaluate("() => { sortSt.rows = sortSt.rows.filter(r => !Object.values(window._kw).includes(r)); }")
     # 1b. 标题自动读图名（R3-L13）：放 1-stand 时取文件名词干；IMG_xxx 类不导入；手动标题不覆盖
     page.evaluate("""async () => {
       window._r2 = sortAddRow();
@@ -2931,6 +3270,7 @@ CASES = [
     r3l18_columns_sideid,
     i60_set_manager,
     i61_retire_guard, i63_retire_identical, i64_tactic_body,
+    i65_throw_enum, i65_move_options,
     i52_name_guess,
     i53_bridge,
 r3l22_minimap,

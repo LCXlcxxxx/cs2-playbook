@@ -43,8 +43,8 @@ map: de_mirage
 side: T                  # T | CT | both
 type: smoke              # smoke | flash | molotov | he
 click: lmb               # lmb | rmb | both —— 三字段必填，组合即完整投法
-move: stand              # stand | crouch | w | walk-step | shift | shift-w | run
-action: jump             # direct | jump | crouch-jump
+move: stand              # stand | crouch | w | walk-step | shift-w | run
+action: jump             # direct | jump
 origin: T 出生点白箱      # 中文地标（报点表里的名字）
 target: window           # 报点名；多落点用行内数组
 title: 封窗户烟
@@ -58,7 +58,7 @@ sets: [A区爆弹]           # 可选：战术包（自由中文名数组，跨 
 spots: [跳台, 宫殿巷道]   # 报点关联（对应 callouts.json 的 name，精确过滤）
 ```
 可选字段：`checked`（仅 verified 必填，YYYY-MM-DD 实测日期）、`coords`（getpos 回填）、`related`（条目互链）、`pin_origin` / `pin_target(s)`（图层显示坐标覆写 `[u, v]` 0~1，键=报点名，含空格键须引号）。正文只写 ≤5 行注意事项（缝在哪、什么时候别用）。
-**投法标签由三字段自动组合**，也是卡片必显示的徽章文案：`lmb+stand+jump` →「左键跳投」；`both+shift-w+jump` →「Shift+W·双键·跳投」；`rmb+stand+direct` →「右键轻抛」。lint 校验三字段枚举，禁止自由文本——组合写错等于练错。编辑器/列表/详情的交互行为见 docs/UI.md。
+**投法标签由三字段自动组合**，也是卡片必显示的徽章文案：`lmb+stand+jump` →「左键跳投」；`both+shift-w+jump` →「静步W·双键·跳投」；`rmb+stand+direct` →「右键轻抛」。lint 校验三字段枚举，禁止自由文本——组合写错等于练错。**枚举定稿（2026-12-13 I65，用户定稿）**：`action` 只有直投/跳投——「蹲跳投」= 移动「蹲下」+ 投掷「跳投」，不再单列；`move` 不含单独的 Shift（没有方向键等于不动），`shift-w` 的显示名是「静步W」。使用者可在 ⚙ 设置里给移动方式**改名 / 从下拉里隐藏 / 恢复默认**，自定义项可增删改名——改名与隐藏只改显示、不改值、只存本浏览器；默认显示名以 pb.py 的注册表为准。编辑器/列表/详情的交互行为见 docs/UI.md。
 **素材命名规范（I52，2026-12-02）**：`<阵营> <起点><动词>目标，<投法>`，例 `CT 书房架A连接单向烟，原地左键直投 (1).jpg`。分拣台放图时按此格式自动识别 `side`/`origin`/`target`（报点表 name+search 别名做词典，长词优先；**只填能确定的，拿不准留空**；自动填入的格子显示 ✨/淡黄底提示核对，人工改过的不再覆盖）。规范全文见 docs/RECORD.md 与 help.html。
 ### 3.2 战术板 `tactics/<id>.md`
 ```yaml

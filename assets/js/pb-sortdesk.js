@@ -266,16 +266,18 @@ async function sortPutToSlot(row, slotName, payload) {
 }
 
 // R3-L14：文件名关键词 → 字段（每组按数组序=长词优先，防「跳投」被短词截胡；各字段首个命中生效）
+// I65（用户实测「蹲下左键直投」识别不到「蹲下」）：蹲这一档原先只认「蹲投」两个字——补上日常说法；
+// 「蹲跳投」不再单列（action 只剩 直投/跳投）＝ 蹲下 + 跳投，所以同时填 move 和 action 两个字段；
+// 单独的 Shift 已删（没有方向键等于不动），Shift+W 改叫静步W——「静步」也认。
 const TITLE_HINTS = [
-  [/蹲跳投|蹲跳/, "action", "crouch-jump"],
+  [/蹲跳投|蹲跳/, "action", "jump"],
   [/跳投/, "action", "jump"],
   [/直投|平投|轻抛/, "action", "direct"],
   [/跑一步|走一步|W一步/i, "move", "walk-step"],
   [/W跳投|W投/i, "move", "w"],
   [/跑投|跑动/, "move", "run"],
-  [/Shift\+?W/i, "move", "shift-w"],
-  [/Shift/i, "move", "shift"],
-  [/蹲投/, "move", "crouch"],
+  [/静步|Shift\+?W/i, "move", "shift-w"],
+  [/蹲跳投|蹲跳|蹲下|蹲投|蹲着/, "move", "crouch"],
   [/双键/, "click", "both"],
   [/右键/, "click", "rmb"],
   [/左键/, "click", "lmb"],
@@ -552,6 +554,7 @@ async function restoreSortDraft(draft) {
     row.originPin = Array.isArray(row.originPin) ? row.originPin : null;
     row.sideAuto = !!row.sideAuto; row.originAuto = !!row.originAuto; row.targetAuto = !!row.targetAuto;
     row.sideTouched = !!row.sideTouched; row.originTouched = !!row.originTouched; row.targetTouched = !!row.targetTouched;
+    normalizeThrow(row);   // I65：草稿里的旧枚举值（蹲跳投 / 单独的 Shift）归一成现在的写法
     for (const [slot, meta] of Object.entries(dr.slots || {})) {
       if (!meta) continue;
       if (meta.src === "pool" && meta.poolKey && sortSt.pool.has(meta.poolKey)) {
@@ -1178,8 +1181,9 @@ function openImportResult(ok, problems, notes, autoNote, movedNote) {
 }
 
 function sortCellSelect(value, opts, attr, row) {
+  // I65：值与文案转义——移动方式的值可能是用户输入的自定义名称（含引号会把 <option> 拆坏）
   return `<select data-row="${row.uid}" data-k="${attr}">${opts.map(([v, cn]) =>
-    `<option value="${v}" ${value === v ? "selected" : ""}>${cn}</option>`).join("")}</select>`;
+    `<option value="${escapeHtml(v)}" ${value === v ? "selected" : ""}>${escapeHtml(cn)}</option>`).join("")}</select>`;
 }
 
 function openSortStation() {
@@ -1722,8 +1726,8 @@ async function drawSortStation() {
       <td>${sortCellSelect(row.side, [["T", "T"], ["CT", "CT"], ["both", "双方"]], "side", row)}<span class="cell-auto-mark" ${row.sideAuto ? "" : "hidden"} title="从文件名自动识别，请核对">✨</span></td>
       <td>${sortCellSelect(row.type, [["smoke", "烟"], ["flash", "闪"], ["molotov", "火"], ["he", "雷"]], "type", row)}</td>
       <td>${sortCellSelect(row.click, [["lmb", "左键"], ["rmb", "右键"], ["both", "双键"]], "click", row)}</td>
-      <td>${sortCellSelect(row.move, moveChoices([["stand", "原地"], ["crouch", "蹲下"], ["w", "W"], ["walk-step", "W一步"], ["shift", "Shift"], ["shift-w", "Shift+W"], ["run", "跑"]]), "move", row)}</td>
-      <td>${sortCellSelect(row.action, [["direct", "直投"], ["jump", "跳投"], ["crouch-jump", "蹲跳投"]], "action", row)}</td>
+      <td>${sortCellSelect(row.move, withCurrentOption(moveChoices(), row.move), "move", row)}</td>
+      <td>${sortCellSelect(row.action, withCurrentOption([["direct", "直投"], ["jump", "跳投"]], row.action, c => c + "（旧值）"), "action", row)}</td>
       <td>${sortCellSelect(row.phase, PHASE_OPTS, "phase", row)}</td>
       <td class="cell-v"><input type="checkbox" data-row="${row.uid}" data-k="verified" ${row.verified ? "checked" : ""}${sortSt.srcMode === "video" ? " disabled" : ""} title="${sortSt.srcMode === "video" ? "视频抽帧一律待验证——实测过才能转绿" : "勾选=导入即「已实测」（记今天日期）"}"></td>
       ${cells}

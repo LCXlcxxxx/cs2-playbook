@@ -33,14 +33,15 @@ COOKIES_FILE = ROOT / "cookies.txt"
 SLOT_LABELS = {"1-stand": "站位", "2-aim": "瞄点", "3-landing": "落点", "4-result": "效果"}
 IMG_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 
-# 视频标题/简介关键词 → 投法字段建议
+# 视频标题/简介关键词 → 投法字段建议（I65：「蹲跳投」= 蹲下 + 跳投；单独的 Shift 已删，静步/Shift+W = shift-w）
 KEYWORD_RULES = [
-    (r"蹲跳投|蹲跳", {"action": "crouch-jump"}),
+    (r"蹲跳投|蹲跳", {"action": "jump", "move": "crouch"}),
+    (r"蹲下|蹲投|蹲着", {"move": "crouch"}),
     (r"跳投", {"action": "jump"}),
     (r"双键|左右键|两键", {"click": "both"}),
     (r"右键", {"click": "rmb"}),
     (r"左键", {"click": "lmb"}),
-    (r"静步|shift", {"move": "shift"}),
+    (r"静步|shift", {"move": "shift-w"}),
     (r"跑投|跑动|助跑", {"move": "run"}),
 ]
 

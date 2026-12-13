@@ -129,6 +129,7 @@ function init() {
     lightboxStep(1);
   });
 
+  refreshThrowBadges();   // I65：移动方式在 ⚙ 里被改名时，投法徽章按用户起的名字重算（data.js 里的是默认名）
   diskEntries = JSON.parse(JSON.stringify(data.entries));   // 磁盘基线：必须在覆盖层合并前抓取（I19）
   retireStaleOverrides();   // 「文件是唯一真相」对账：文件已收录的暂存退役（I63：内容一致的直接清掉，对不上的才进搁置区）
   applyEntryOverrides();   // 本地编辑覆盖层（含增删）先生效

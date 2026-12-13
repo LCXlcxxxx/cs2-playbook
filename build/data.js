@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-13T12:12:24",
- "builtAt": "2026-12-13T04:12:24Z",
+ "generated_at": "2026-12-13T12:30:50",
+ "builtAt": "2026-12-13T04:30:50Z",
  "SCHEMA": {
   "entry": [
    {
@@ -114,19 +114,15 @@ window.PLAYBOOK = {
      ],
      [
       "w",
-      "W 前进"
+      "W"
      ],
      [
       "walk-step",
-      "W 一步"
-     ],
-     [
-      "shift",
-      "Shift"
+      "W一步"
      ],
      [
       "shift-w",
-      "Shift+W"
+      "静步W"
      ],
      [
       "run",
@@ -152,10 +148,6 @@ window.PLAYBOOK = {
      [
       "jump",
       "跳投"
-     ],
-     [
-      "crouch-jump",
-      "蹲跳投"
      ]
     ],
     "lint": "enum",
@@ -4282,8 +4274,8 @@ window.PLAYBOOK = {
    "side": "T",
    "type": "smoke",
    "click": "lmb",
-   "move": "stand",
-   "action": "crouch-jump",
+   "move": "crouch",
+   "action": "jump",
    "origin": "匪家",
    "target": "中门",
    "title": "Teses-中门挂门烟",
@@ -4314,7 +4306,7 @@ window.PLAYBOOK = {
     "kind": "self"
    },
    "checked": "2026-10-01",
-   "throw_badge": "左键蹲跳投",
+   "throw_badge": "蹲下·左键·跳投",
    "images": [
     {
      "slot": "1-stand",
@@ -4333,7 +4325,7 @@ window.PLAYBOOK = {
     }
    ],
    "missing": [],
-   "notes": "- 面板：烟雾弹｜起点 匪家｜落点 中门｜蹲下左键跳投（Teses，PS: 以演示为准！）。\n- 蹲下跳投=蹲跳投字段。- 素材为用户自截（Tatukunn 道具预览视频，画面含完美平台道具面板：起点/落点/投法已按面板录入）。",
+   "notes": "- 面板：烟雾弹｜起点 匪家｜落点 中门｜蹲下左键跳投（Teses，PS: 以演示为准！）。\n- 蹲下跳投＝移动选「蹲下」＋投掷选「跳投」。- 素材为用户自截（Tatukunn 道具预览视频，画面含完美平台道具面板：起点/落点/投法已按面板录入）。",
    "pyf": [
     "teseszhongmenguamenyan",
     "feijia",
@@ -5050,7 +5042,7 @@ window.PLAYBOOK = {
     "creator": "自己"
    },
    "checked": "2026-10-11",
-   "throw_badge": "Shift+W·左键·跳投",
+   "throw_badge": "静步W·左键·跳投",
    "images": [
     {
      "slot": "1-stand",

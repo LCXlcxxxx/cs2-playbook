@@ -42,7 +42,7 @@ function entryEditor(idOrNew) {
   });
 
   const opt = (arr, cur) => arr.map(([v, cn]) =>
-    `<option value="${v}" ${cur === v ? "selected" : ""}>${cn}</option>`).join("");
+    `<option value="${escapeHtml(v)}" ${cur === v ? "selected" : ""}>${escapeHtml(cn)}</option>`).join("");
   const slotRow = ([slot, label]) => {
     const img = (e.images || []).find(i => i.slot === slot);
     return `
@@ -82,9 +82,9 @@ function entryEditor(idOrNew) {
         </span>
       </label>
       <label>键位<select id="ef-click">${opt(schemaEnumPairs("entry", "click") || [["lmb", "左键"], ["rmb", "右键"], ["both", "双键"]], e.click)}</select></label>
-      <label>移动<select id="ef-move">${opt(moveChoices(schemaEnumPairs("entry", "move") || [["stand", "原地"], ["crouch", "蹲下"], ["w", "W 前进"], ["walk-step", "W 一步"], ["shift", "Shift"], ["shift-w", "Shift+W"], ["run", "跑"]]), e.move)}</select></label>
-      <label>　<span class="set-tip">更多移动方式在顶部 ⚙ 设置里添加</span></label>
-      <label>投掷<select id="ef-action">${opt(schemaEnumPairs("entry", "action") || [["direct", "直接投"], ["jump", "跳投"], ["crouch-jump", "蹲跳投"]], e.action)}</select></label>
+      <label>移动<select id="ef-move">${opt(withCurrentOption(moveChoices(schemaEnumPairs("entry", "move")), e.move), e.move)}</select></label>
+      <label>　<span class="set-tip">移动方式可在 ⚙ 设置里改名 / 隐藏 / 添加</span></label>
+      <label>投掷<select id="ef-action">${opt(withCurrentOption(schemaEnumPairs("entry", "action") || ACTION_DEFAULTS, e.action), e.action, c => c + "（旧值，请重新选择）")}</select></label>
       <label>难度<span class="diff-radio" id="ef-difficulty" role="radiogroup" aria-label="难度（三档单选）">
         ${DIFF_ORDER.map(d => `<button type="button" class="diff-opt diff-${d}" data-diff="${d}"><i class="diff-dot"></i>${DIFF_CN[d]}</button>`).join("")}
         <span class="set-tip">快捷键 1/2/3</span>
@@ -280,7 +280,7 @@ function entryEditor(idOrNew) {
   renderTagChips();
 
   // 难度三档单选（I51）：按钮 Radio + 智能默认——仅新建且未手动选过时按投法推导：
-  // 跳投系或原地/蹲下直投=简单；移动投（w/walk-step/shift/shift-w/run）=中等，tags 勾「低容错」升困难。
+  // 跳投系或原地/蹲下直投=简单；移动投（w/walk-step/shift-w/run）=中等，tags 勾「低容错」升困难。
   // 手动点选即锁定本次编辑（再改投法/tags 不覆盖）；编辑已有条目绝不自动改（保留已录值）。
   const renderDiffRadio = () => {
     $$("#ef-difficulty .diff-opt", el).forEach(b => {
@@ -290,7 +290,7 @@ function entryEditor(idOrNew) {
   };
   const suggestDifficulty = () => {
     const act = $("#ef-action", el).value, mv = $("#ef-move", el).value;
-    if (act === "jump" || act === "crouch-jump") return "easy";
+    if (act === "jump") return "easy";
     if (mv === "stand" || mv === "crouch") return "easy";
     return tagsSel.includes("低容错") ? "hard" : "normal";
   };
@@ -904,10 +904,12 @@ function openSettings() {
         <div id="set-map-order" class="map-order"></div>
       </div>
       <div class="set-row pb-mng">
-        <div class="set-label">自定义移动方式<span class="set-tip">出现在编辑器「移动」下拉与投法徽章里</span></div>
+        <div class="set-label">移动方式<span class="set-tip">编辑器和分拣台的「移动」下拉、投法徽章都用这里的名字：✎ 改名，× 从下拉里去掉（还有道具在用的照常显示）。改名和隐藏只影响这个浏览器</span></div>
         <span class="chips-row" id="set-moves"></span>
+        <span class="chips-row" id="set-moves-hidden"></span>
         <span class="pick-row">
-          <input class="manual-in" id="set-move-in" placeholder="输入名称回车添加，如：蹲下" style="max-width:320px">
+          <input class="manual-in" id="set-move-in" placeholder="输入名称回车添加自定义项，如：半蹲" style="width:320px;max-width:100%">
+          <button type="button" class="editor-btn" id="set-move-reset" hidden title="内置移动方式的名字和显示恢复成默认（自定义项不动)">↺ 恢复默认</button>
         </span>
       </div>
       <div class="set-row pb-mng">
@@ -961,10 +963,81 @@ function openSettings() {
     </div>`;
   document.body.appendChild(ov);
 
+  // I65：「移动方式」一个列表管全部——内置项（可改名/隐藏/恢复默认）+ 自定义项（可改名/删除）。
+  // 每项带在用条数；被隐藏的内置项单列一行，点一下就恢复。
   function drawMoves() {
-    $("#set-moves", ov).innerHTML = moveExtra().map((m, i) =>
-      `<span class="chip on">${escapeHtml(m)}<button type="button" class="chip-x" data-mx="${i}" title="删除">×</button></span>`).join("")
-      || `<span class="chip-empty">暂无自定义项</span>`;
+    const used = new Map();
+    for (const e of data.entries) used.set(e.move, (used.get(e.move) || 0) + 1);
+    const builtin = new Set(MOVE_DEFAULTS.map(([v]) => v));
+    const { hidden } = movePrefs();
+    const chip = (value, name) => `<span class="chip on" data-mv-chip="${escapeHtml(value)}" title="有 ${used.get(value) || 0} 条道具在用">${escapeHtml(name)}${used.get(value) ? `<i class="pb-mv-n">${used.get(value)}</i>` : ""}` +
+      `<button type="button" class="chip-x" data-mv-rename="${escapeHtml(value)}" title="改名">✎</button>` +
+      `<button type="button" class="chip-x" data-mv-hide="${escapeHtml(value)}" title="${builtin.has(value) ? "从下拉里去掉（在用的道具照常显示，可恢复）" : "删除这个自定义项（在用的道具照常显示）"}">×</button></span>`;
+    const rows = moveChoices().filter(([v]) => !hidden.includes(v)).map(([v, n]) => chip(v, n));
+    $("#set-moves", ov).innerHTML = rows.join("") || `<span class="chip-empty">移动方式都被隐藏了——点「恢复默认」找回来</span>`;
+    $("#set-moves-hidden", ov).innerHTML = hidden.length
+      ? `<span class="chip-empty">已隐藏：</span>` + hidden.map(v =>
+          `<button type="button" class="chip" data-mv-show="${escapeHtml(v)}" title="恢复到下拉里">${escapeHtml(moveName(v))} ↺</button>`).join("")
+      : "";
+    const reset = $("#set-move-reset", ov);
+    const prefs = movePrefs();
+    reset.hidden = !hidden.length && !Object.keys(prefs.names).length;
+  }
+  // 改名/隐藏之后：徽章按新名字重算，页面重渲（设置弹层不关）
+  function afterMovePrefChange() {
+    refreshThrowBadges();
+    applyEntryOverrides();
+    render();
+  }
+  // 自定义项改名 = 换值：在用的条目跟着改成新值并写盘（与 I60 套装改名同一条写盘链）
+  async function renameCustomMove(oldName, newName) {
+    const hits = data.entries.filter(e => e.move === oldName);
+    let wrote = 0;
+    for (const entry of hits) {
+      const next = { ...entry, move: newName };
+      persistEntryEdits(next, entry);
+      if (await writeEntryFile(next)) { markEntryWritten(next.id); wrote++; }
+    }
+    const arr = moveExtra();
+    const i = arr.indexOf(oldName);
+    if (i >= 0) { arr.splice(i, 1, newName); saveMoveExtra(arr); }
+    applyEntryOverrides();
+    toast(hits.length
+      ? `已改成「${newName}」：${hits.length} 条在用的道具跟着改了${wrote === hits.length ? "，已写入文件 ✓" : `（写入 ${wrote}/${hits.length}，其余开机自动补写）`}`
+      : `已改成「${newName}」`);
+  }
+  // 提交改名：内置项只改显示名；自定义项换值。撞名/空名拦下。
+  function commitRename(value, input) {
+    const raw = (input.value || "").trim();
+    if (!raw || raw === moveName(value)) { drawMoves(); return; }
+    const taken = moveChoices().filter(([v]) => v !== value).some(([, n]) => n === raw) || moveExtra().includes(raw)
+      || (isReservedMoveValue(raw) && !MOVE_DEFAULTS.some(([v]) => v === value));
+    if (taken) { toast(`已经有叫「${raw}」的移动方式了`); drawMoves(); return; }
+    if (MOVE_DEFAULTS.some(([v]) => v === value)) {
+      const p = movePrefs();
+      if (raw === defaultMoveName(value)) delete p.names[value]; else p.names[value] = raw;
+      saveMovePrefs(p);
+      afterMovePrefChange();
+      drawMoves();
+      toast(`已改名为「${raw}」（投法徽章同步更新）`);
+    } else {
+      renameCustomMove(value, raw).then(() => { afterMovePrefChange(); drawMoves(); });
+    }
+  }
+  function startRename(value, chip) {
+    const old = moveName(value);
+    chip.dataset.editing = "1";
+    chip.innerHTML = `<input class="manual-in pb-mv-edit" value="${escapeHtml(old)}" aria-label="新的名称">`;
+    const input = chip.querySelector("input");
+    input.focus();
+    input.select();
+    input.addEventListener("keydown", ev => {
+      ev.stopPropagation();   // 别冒泡到全局快捷键与设置弹层的 Esc
+      if (ev.key === "Enter") { ev.preventDefault(); delete chip.dataset.editing; commitRename(value, input); }
+      else if (ev.key === "Escape") { ev.preventDefault(); delete chip.dataset.editing; drawMoves(); }
+    });
+    input.addEventListener("blur", () => { if (chip.dataset.editing === "1") drawMoves(); });   // 失焦=放弃
+    input.addEventListener("click", ev => ev.stopPropagation());
   }
   // 册子待办（I40）：内存即时算，不读 report.md；口径=当前失效开关下的可见条目
   function drawTodo() {
@@ -1038,7 +1111,10 @@ function openSettings() {
     render();   // 「显示失效条目」等变更立即生效
   }
   function onKey2(ev) {
-    if (ev.key === "Escape") { ev.preventDefault(); ev.stopPropagation(); close(); }
+    // I65：正在给移动方式改名时，Esc 只取消改名（输入框自己处理），不关设置弹层
+    if (ev.key === "Escape" && !(ev.target && ev.target.closest && ev.target.closest(".pb-mv-edit"))) {
+      ev.preventDefault(); ev.stopPropagation(); close();
+    }
   }
   document.addEventListener("keydown", onKey2, true);
 
@@ -1065,12 +1141,45 @@ function openSettings() {
   })();
   ov.addEventListener("click", async ev => {
     if (ev.target === ov) { close(); return; }
-    const x = ev.target.closest("[data-mx]");
-    if (x) {
-      const arr = moveExtra();
-      arr.splice(Number(x.dataset.mx), 1);
-      saveMoveExtra(arr);
+    // I65：移动方式——改名 / 隐藏（内置）或删除（自定义）/ 恢复 / 恢复默认
+    const ren = ev.target.closest("[data-mv-rename]");
+    if (ren) { startRename(ren.dataset.mvRename, ren.closest("[data-mv-chip]")); return; }
+    const hide = ev.target.closest("[data-mv-hide]");
+    if (hide) {
+      const v = hide.dataset.mvHide;
+      const n = data.entries.filter(e => e.move === v).length;
+      if (MOVE_DEFAULTS.some(([bv]) => bv === v)) {
+        const p = movePrefs();
+        if (!p.hidden.includes(v)) p.hidden.push(v);
+        saveMovePrefs(p);
+        afterMovePrefChange();
+        toast(n ? `已从下拉里去掉「${moveName(v)}」——还有 ${n} 条道具在用，它们照常显示（「恢复默认」可找回）`
+                : `已从下拉里去掉「${moveName(v)}」（「恢复默认」可找回）`);
+      } else {
+        const arr = moveExtra();
+        arr.splice(arr.indexOf(v), 1);
+        saveMoveExtra(arr);
+        afterMovePrefChange();
+        toast(n ? `已删除自定义项「${v}」——还有 ${n} 条道具在用，它们照常显示这个名称`
+                : `已删除自定义项「${v}」`);
+      }
       drawMoves();
+      return;
+    }
+    const show = ev.target.closest("[data-mv-show]");
+    if (show) {
+      const p = movePrefs();
+      p.hidden = p.hidden.filter(x => x !== show.dataset.mvShow);
+      saveMovePrefs(p);
+      afterMovePrefChange();
+      drawMoves();
+      return;
+    }
+    if (ev.target.closest("#set-move-reset")) {
+      localStorage.removeItem(MOVE_PREFS_KEY);
+      afterMovePrefChange();
+      drawMoves();
+      toast("移动方式已恢复默认（自定义项没动）");
       return;
     }
     const moUp = ev.target.closest("[data-mo-up]");
@@ -1150,8 +1259,14 @@ function openSettings() {
     ev.preventDefault();
     const v = ev.target.value.trim();
     if (!v) return;
+    if (moveChoices().some(([, n]) => n === v) || moveExtra().includes(v) || isReservedMoveValue(v)) {
+      toast(`已经有叫「${v}」的移动方式了`);
+      ev.target.value = "";
+      return;
+    }
     const arr = moveExtra();
-    if (!arr.includes(v)) { arr.push(v); saveMoveExtra(arr); }
+    arr.push(v);
+    saveMoveExtra(arr);
     ev.target.value = "";
     drawMoves();
   });
@@ -1528,7 +1643,7 @@ function tacticEditor(idOrNew) {
   }
   const sameMapEntries = () => data.entries.filter(e => e.map === t.map && e.status !== "retired");
   const opt = (arr, cur) => arr.map(([v, cn]) =>
-    `<option value="${v}" ${cur === v ? "selected" : ""}>${cn}</option>`).join("");
+    `<option value="${escapeHtml(v)}" ${cur === v ? "selected" : ""}>${escapeHtml(cn)}</option>`).join("");
   const secOpts = (max, cur) => Array.from({ length: max + 1 }, (_, s) =>
     `<option value="${String(s).padStart(2, "0")}" ${String(cur).padStart(2, "0") === String(s).padStart(2, "0") ? "selected" : ""}>${String(s).padStart(2, "0")}</option>`).join("");
 
