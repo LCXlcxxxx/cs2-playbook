@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-13T11:32:19",
- "builtAt": "2026-12-13T03:32:19Z",
+ "generated_at": "2026-12-13T12:12:24",
+ "builtAt": "2026-12-13T04:12:24Z",
  "SCHEMA": {
   "entry": [
    {
@@ -8147,6 +8147,69 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "mirage-t-flash-08",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 二楼",
+   "target": "B 二楼",
+   "title": "T B2楼近点丢B2窗下藏烟闪 竖缝哪个点都可以，原地左键直投",
+   "oneline": "B 二楼→B 二楼，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 二楼"
+   ],
+   "tags": [],
+   "related": [],
+   "pin_targets": {
+    "B 二楼": [
+     0.3033,
+     0.2198
+    ]
+   },
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-flash-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-flash-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-flash-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tb2loujindiandiub2xiayanshanfenggediandoukeyiyuandizuojianzhitou",
+    "berlou",
+    "berlou"
+   ],
+   "pyi": [
+    "tb2ljddb2xysfgddkyydzjzt",
+    "bel",
+    "bel"
+   ]
+  },
+  {
    "id": "mirage-t-molotov-01",
    "map": "de_mirage",
    "side": "T",
@@ -8400,6 +8463,64 @@ window.PLAYBOOK = {
     "rzzsgm",
     "zyfk",
     "zl"
+   ]
+  },
+  {
+   "id": "mirage-t-molotov-06",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A1/A 门",
+   "target": "跳台",
+   "title": "T A1丢跳台火烟，原地左键直投",
+   "oneline": "A1/A 门→跳台，左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A1/A 门",
+    "跳台"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-molotov-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ta1diutiaotaihuoyanyuandizuojianzhitou",
+    "a1amen",
+    "tiaotai"
+   ],
+   "pyi": [
+    "ta1dtthyydzjzt",
+    "a1am",
+    "tt"
    ]
   },
   {
@@ -9733,6 +9854,294 @@ window.PLAYBOOK = {
     "tfjdbxyydzjtt",
     "fj",
     "bx"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-22",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中远匪口",
+   "target": "跳台下",
+   "title": "T 匪口丢跳台下烟，原地左键跳投",
+   "oneline": "中远匪口→跳台下，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中远匪口",
+    "跳台下"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-22/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tfeikoudiutiaotaixiayanyuandizuojiantiaotou",
+    "zhongyuanfeikou",
+    "tiaotaixia"
+   ],
+   "pyi": [
+    "tfkdttxyydzjtt",
+    "zyfk",
+    "ttx"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-23",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "沙袋",
+   "target": "B 连接",
+   "title": "T 沙袋丢B连接瀑布烟 1y对准绳子X上的白点，原地左键跳投",
+   "oneline": "沙袋→B 连接，左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "B 连接"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-23/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tshadaidiublianjieyan1yduizhunzixshangdebaidianyuandizuojiantiaotou",
+    "shadai",
+    "blianjie"
+   ],
+   "pyi": [
+    "tsddbljy1ydzzxsdbdydzjtt",
+    "sd",
+    "blj"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-24",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "rmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 二楼",
+   "target": "B 二楼",
+   "title": "T B2楼近点丢B2窗烟配合藏烟闪，原地右键直投",
+   "oneline": "B 二楼→B 二楼，右键轻抛",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 二楼"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "右键轻抛",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-24/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tb2loujindiandiub2yanpeiheyanshanyuandiyoujianzhitou",
+    "berlou",
+    "berlou"
+   ],
+   "pyi": [
+    "tb2ljddb2yphysydyjzt",
+    "bel",
+    "bel"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-25",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 二楼",
+   "target": "B 二楼",
+   "title": "T B2楼远点丢B2窗烟 配合窗外闪，原地双键直投",
+   "oneline": "B 二楼→B 二楼，双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 二楼"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-25/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tb2louyuandiandiub2yanpeihewaishanyuandishuangjianzhitou",
+    "berlou",
+    "berlou"
+   ],
+   "pyi": [
+    "tb2lyddb2yphwsydsjzt",
+    "bel",
+    "bel"
+   ]
+  },
+  {
+   "id": "mirage-t-smoke-26",
+   "map": "de_mirage",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "B 二楼",
+   "target": "B 连接",
+   "title": "T B二楼外丢B连接瀑布烟 -1y瞄白斑顶部中偏右，蹲下左键跳投",
+   "oneline": "B 二楼→B 连接，蹲下·左键·跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 二楼",
+    "B 连接"
+   ],
+   "tags": [],
+   "related": [],
+   "source": {
+    "kind": "self",
+    "creator": "自己"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_mirage/mirage-t-smoke-26/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_mirage/mirage-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_mirage/mirage-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tberlouwaidiublianjieyan1ymiaobaidingbuzhongyoudunxiazuojiantiaotou",
+    "berlou",
+    "blianjie"
+   ],
+   "pyi": [
+    "tbelwdbljy1ymbdbzydxzjtt",
+    "bel",
+    "blj"
    ]
   }
  ],
