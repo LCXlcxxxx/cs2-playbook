@@ -67,6 +67,18 @@
       "license": "Valve 版权素材，仅限个人与朋友小范围本地查阅，不上公开平台"
     }
   },
+  "de_cache": {
+    "name": "Cache",
+    "cn": "隐居之所",
+    "duty": true,
+    "radar": "assets/radar/de_cache.png",
+    "radar_source": {
+      "origin": "CS2 雷达图（MurkyYT/cs2-map-icons 仓库自动提取自游戏文件；de_cache 2026-04-29 起出现在该仓库，2048×2048）",
+      "url": "https://github.com/MurkyYT/cs2-map-icons",
+      "license": "地图作者 FMPONE / Volcano，经 Valve 游戏文件分发；仅限个人与朋友小范围本地查阅，不上公开平台",
+      "note": "报点坐标按 Dignitas《CS2: All Cache Callouts》标注图（图源 ACW）对到雷达图上估的，并用跑图截图里的官方地名（四合院/卡车/Highway/天堂/两厅连接/车站等）校过叫法；坐标待进游戏校准"
+    }
+  },
   "de_train": {
     "name": "Train",
     "cn": "列车停放站",

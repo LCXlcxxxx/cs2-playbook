@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-13T12:30:50",
- "builtAt": "2026-12-13T04:30:50Z",
+ "generated_at": "2026-12-16T22:27:22",
+ "builtAt": "2026-12-16T14:27:22Z",
  "SCHEMA": {
   "entry": [
    {
@@ -549,6 +549,19 @@ window.PLAYBOOK = {
     "origin": "CS2 官方雷达图（2mlml/cs2-radar-images 仓库转存）",
     "url": "https://github.com/2mlml/cs2-radar-images",
     "license": "Valve 版权素材，仅限个人与朋友小范围本地查阅，不上公开平台"
+   },
+   "radar_exists": true
+  },
+  "de_cache": {
+   "name": "Cache",
+   "cn": "隐居之所",
+   "duty": true,
+   "radar": "assets/radar/de_cache.png",
+   "radar_source": {
+    "origin": "CS2 雷达图（MurkyYT/cs2-map-icons 仓库自动提取自游戏文件；de_cache 2026-04-29 起出现在该仓库，2048×2048）",
+    "url": "https://github.com/MurkyYT/cs2-map-icons",
+    "license": "地图作者 FMPONE / Volcano，经 Valve 游戏文件分发；仅限个人与朋友小范围本地查阅，不上公开平台",
+    "note": "报点坐标按 Dignitas《CS2: All Cache Callouts》标注图（图源 ACW）对到雷达图上估的，并用跑图截图里的官方地名（四合院/卡车/Highway/天堂/两厅连接/车站等）校过叫法；坐标待进游戏校准"
    },
    "radar_exists": true
   },
@@ -17011,6 +17024,792 @@ window.PLAYBOOK = {
      "fj",
      "tcsd",
      "tspawn"
+    ]
+   }
+  ],
+  "de_cache": [
+   {
+    "name": "警家",
+    "search": [
+     "警家",
+     "车站",
+     "CT出生点",
+     "ct-spawn"
+    ],
+    "u": 0.0825,
+    "v": 0.445,
+    "pyf": [
+     "jingjia",
+     "jingjia",
+     "chezhan",
+     "ctchushengdian",
+     "ctspawn"
+    ],
+    "pyi": [
+     "jj",
+     "jj",
+     "cz",
+     "ctcsd",
+     "ctspawn"
+    ]
+   },
+   {
+    "name": "匪家",
+    "search": [
+     "匪家",
+     "T家近路",
+     "T出生点",
+     "t-spawn"
+    ],
+    "u": 0.9175,
+    "v": 0.5725,
+    "pyf": [
+     "feijia",
+     "feijia",
+     "tjiajinlu",
+     "tchushengdian",
+     "tspawn"
+    ],
+    "pyi": [
+     "fj",
+     "fj",
+     "tjjl",
+     "tcsd",
+     "tspawn"
+    ]
+   },
+   {
+    "name": "A 包点",
+    "search": [
+     "A包点",
+     "A点",
+     "A包",
+     "A区"
+    ],
+    "u": 0.3175,
+    "v": 0.25,
+    "pyf": [
+     "abaodian",
+     "abaodian",
+     "adian",
+     "abao",
+     "aqu"
+    ],
+    "pyi": [
+     "abd",
+     "abd",
+     "ad",
+     "ab",
+     "aq"
+    ]
+   },
+   {
+    "name": "B 包点",
+    "search": [
+     "B包点",
+     "B点",
+     "B包",
+     "B区",
+     "B一层"
+    ],
+    "u": 0.35,
+    "v": 0.84,
+    "pyf": [
+     "bbaodian",
+     "bbaodian",
+     "bdian",
+     "bbao",
+     "bqu",
+     "byiceng"
+    ],
+    "pyi": [
+     "bbd",
+     "bbd",
+     "bd",
+     "bb",
+     "bq",
+     "byc"
+    ]
+   },
+   {
+    "name": "A厅",
+    "search": [
+     "A厅",
+     "A大",
+     "A主道",
+     "A点大道",
+     "a main"
+    ],
+    "u": 0.46,
+    "v": 0.245,
+    "pyf": [
+     "a",
+     "a",
+     "ada",
+     "azhudao",
+     "adiandadao",
+     "amain"
+    ],
+    "pyi": [
+     "a",
+     "a",
+     "ad",
+     "azd",
+     "addd",
+     "amain"
+    ]
+   },
+   {
+    "name": "匪厅口",
+    "search": [
+     "匪厅口",
+     "A厅口",
+     "A厅外",
+     "Outside A",
+     "长A",
+     "A门外"
+    ],
+    "u": 0.75,
+    "v": 0.47,
+    "pyf": [
+     "feikou",
+     "feikou",
+     "akou",
+     "awai",
+     "outsidea",
+     "a",
+     "amenwai"
+    ],
+    "pyi": [
+     "fk",
+     "fk",
+     "ak",
+     "aw",
+     "outsidea",
+     "a",
+     "amw"
+    ]
+   },
+   {
+    "name": "吱呀门",
+    "search": [
+     "吱呀门",
+     "蓝门",
+     "squeaky"
+    ],
+    "u": 0.376,
+    "v": 0.164,
+    "pyf": [
+     "men",
+     "men",
+     "lanmen",
+     "squeaky"
+    ],
+    "pyi": [
+     "m",
+     "m",
+     "lm",
+     "squeaky"
+    ]
+   },
+   {
+    "name": "叉车",
+    "search": [
+     "叉车",
+     "forklift"
+    ],
+    "u": 0.404,
+    "v": 0.295,
+    "pyf": [
+     "chache",
+     "chache",
+     "forklift"
+    ],
+    "pyi": [
+     "cc",
+     "cc",
+     "forklift"
+    ]
+   },
+   {
+    "name": "叉车二楼",
+    "search": [
+     "叉车二楼",
+     "二楼叉车",
+     "二楼",
+     "阳台",
+     "balcony"
+    ],
+    "u": 0.4,
+    "v": 0.325,
+    "pyf": [
+     "chacheerlou",
+     "chacheerlou",
+     "erlouchache",
+     "erlou",
+     "tai",
+     "balcony"
+    ],
+    "pyi": [
+     "ccel",
+     "ccel",
+     "elcc",
+     "el",
+     "t",
+     "balcony"
+    ]
+   },
+   {
+    "name": "四箱",
+    "search": [
+     "四箱",
+     "四合院",
+     "quad"
+    ],
+    "u": 0.289,
+    "v": 0.156,
+    "pyf": [
+     "xiang",
+     "xiang",
+     "he",
+     "quad"
+    ],
+    "pyi": [
+     "x",
+     "x",
+     "h",
+     "quad"
+    ]
+   },
+   {
+    "name": "储物柜",
+    "search": [
+     "储物柜",
+     "柜子",
+     "locker"
+    ],
+    "u": 0.508,
+    "v": 0.295,
+    "pyf": [
+     "",
+     "",
+     "zi",
+     "locker"
+    ],
+    "pyi": [
+     "",
+     "",
+     "z",
+     "locker"
+    ]
+   },
+   {
+    "name": "仓库",
+    "search": [
+     "仓库",
+     "warehouse"
+    ],
+    "u": 0.475,
+    "v": 0.37,
+    "pyf": [
+     "ku",
+     "ku",
+     "warehouse"
+    ],
+    "pyi": [
+     "k",
+     "k",
+     "warehouse"
+    ]
+   },
+   {
+    "name": "高速路",
+    "search": [
+     "高速路",
+     "A小",
+     "highway"
+    ],
+    "u": 0.33,
+    "v": 0.42,
+    "pyf": [
+     "gaolu",
+     "gaolu",
+     "axiao",
+     "highway"
+    ],
+    "pyi": [
+     "gl",
+     "gl",
+     "ax",
+     "highway"
+    ]
+   },
+   {
+    "name": "卡车",
+    "search": [
+     "卡车",
+     "白车",
+     "truck"
+    ],
+    "u": 0.217,
+    "v": 0.341,
+    "pyf": [
+     "kache",
+     "kache",
+     "baiche",
+     "truck"
+    ],
+    "pyi": [
+     "kc",
+     "kc",
+     "bc",
+     "truck"
+    ]
+   },
+   {
+    "name": "中路",
+    "search": [
+     "中路",
+     "mid"
+    ],
+    "u": 0.42,
+    "v": 0.52,
+    "pyf": [
+     "zhonglu",
+     "zhonglu",
+     "mid"
+    ],
+    "pyi": [
+     "zl",
+     "zl",
+     "mid"
+    ]
+   },
+   {
+    "name": "匪中",
+    "search": [
+     "匪中",
+     "匪中路",
+     "山下",
+     "中路山下",
+     "t mid"
+    ],
+    "u": 0.55,
+    "v": 0.53,
+    "pyf": [
+     "feizhong",
+     "feizhong",
+     "feizhonglu",
+     "xia",
+     "zhongluxia",
+     "tmid"
+    ],
+    "pyi": [
+     "fz",
+     "fz",
+     "fzl",
+     "x",
+     "zlx",
+     "tmid"
+    ]
+   },
+   {
+    "name": "白箱",
+    "search": [
+     "白箱",
+     "白盒",
+     "white box"
+    ],
+    "u": 0.59,
+    "v": 0.525,
+    "pyf": [
+     "baixiang",
+     "baixiang",
+     "bai",
+     "whitebox"
+    ],
+    "pyi": [
+     "bx",
+     "bx",
+     "b",
+     "whitebox"
+    ]
+   },
+   {
+    "name": "凹槽",
+    "search": [
+     "凹槽",
+     "中路凹槽",
+     "cubby"
+    ],
+    "u": 0.72,
+    "v": 0.52,
+    "pyf": [
+     "",
+     "",
+     "zhonglu",
+     "cubby"
+    ],
+    "pyi": [
+     "",
+     "",
+     "zl",
+     "cubby"
+    ]
+   },
+   {
+    "name": "山上",
+    "search": [
+     "山上",
+     "山顶"
+    ],
+    "u": 0.645,
+    "v": 0.43,
+    "pyf": [
+     "shang",
+     "shang",
+     "ding"
+    ],
+    "pyi": [
+     "s",
+     "s",
+     "d"
+    ]
+   },
+   {
+    "name": "叠人位",
+    "search": [
+     "叠人位",
+     "boost点",
+     "boost"
+    ],
+    "u": 0.52,
+    "v": 0.451,
+    "pyf": [
+     "renwei",
+     "renwei",
+     "boostdian",
+     "boost"
+    ],
+    "pyi": [
+     "rw",
+     "rw",
+     "boostd",
+     "boost"
+    ]
+   },
+   {
+    "name": "沙袋",
+    "search": [
+     "沙袋",
+     "sandbags"
+    ],
+    "u": 0.348,
+    "v": 0.585,
+    "pyf": [
+     "shadai",
+     "shadai",
+     "sandbags"
+    ],
+    "pyi": [
+     "sd",
+     "sd",
+     "sandbags"
+    ]
+   },
+   {
+    "name": "顶棚",
+    "search": [
+     "顶棚",
+     "mid roof"
+    ],
+    "u": 0.419,
+    "v": 0.585,
+    "pyf": [
+     "dingpeng",
+     "dingpeng",
+     "midroof"
+    ],
+    "pyi": [
+     "dp",
+     "dp",
+     "midroof"
+    ]
+   },
+   {
+    "name": "通风口",
+    "search": [
+     "通风口",
+     "风口",
+     "vent"
+    ],
+    "u": 0.441,
+    "v": 0.599,
+    "pyf": [
+     "tongkou",
+     "tongkou",
+     "kou",
+     "vent"
+    ],
+    "pyi": [
+     "tk",
+     "tk",
+     "k",
+     "vent"
+    ]
+   },
+   {
+    "name": "警中",
+    "search": [
+     "警中",
+     "中门",
+     "连接",
+     "connector"
+    ],
+    "u": 0.22,
+    "v": 0.57,
+    "pyf": [
+     "jingzhong",
+     "jingzhong",
+     "zhongmen",
+     "lianjie",
+     "connector"
+    ],
+    "pyi": [
+     "jz",
+     "jz",
+     "zm",
+     "lj",
+     "connector"
+    ]
+   },
+   {
+    "name": "车库",
+    "search": [
+     "车库",
+     "garage"
+    ],
+    "u": 0.63,
+    "v": 0.59,
+    "pyf": [
+     "cheku",
+     "cheku",
+     "garage"
+    ],
+    "pyi": [
+     "ck",
+     "ck",
+     "garage"
+    ]
+   },
+   {
+    "name": "B厅",
+    "search": [
+     "B厅",
+     "B大",
+     "B主道",
+     "B大道",
+     "b main"
+    ],
+    "u": 0.49,
+    "v": 0.8,
+    "pyf": [
+     "b",
+     "b",
+     "bda",
+     "bzhudao",
+     "bdadao",
+     "bmain"
+    ],
+    "pyi": [
+     "b",
+     "b",
+     "bd",
+     "bzd",
+     "bdd",
+     "bmain"
+    ]
+   },
+   {
+    "name": "B连接",
+    "search": [
+     "B连接",
+     "B连",
+     "B长廊",
+     "两厅连接",
+     "Useless",
+     "b halls"
+    ],
+    "u": 0.63,
+    "v": 0.715,
+    "pyf": [
+     "blianjie",
+     "blianjie",
+     "blian",
+     "b",
+     "lianglianjie",
+     "useless",
+     "bhalls"
+    ],
+    "pyi": [
+     "blj",
+     "blj",
+     "bl",
+     "b",
+     "llj",
+     "useless",
+     "bhalls"
+    ]
+   },
+   {
+    "name": "阳光房",
+    "search": [
+     "阳光房",
+     "Sun Room",
+     "sunroom"
+    ],
+    "u": 0.6,
+    "v": 0.835,
+    "pyf": [
+     "guangfang",
+     "guangfang",
+     "sunroom",
+     "sunroom"
+    ],
+    "pyi": [
+     "gf",
+     "gf",
+     "sunroom",
+     "sunroom"
+    ]
+   },
+   {
+    "name": "棋盘",
+    "search": [
+     "棋盘",
+     "checkers"
+    ],
+    "u": 0.38,
+    "v": 0.64,
+    "pyf": [
+     "",
+     "",
+     "checkers"
+    ],
+    "pyi": [
+     "",
+     "",
+     "checkers"
+    ]
+   },
+   {
+    "name": "B二层",
+    "search": [
+     "B二层",
+     "B二楼",
+     "天堂",
+     "heaven",
+     "rafters"
+    ],
+    "u": 0.26,
+    "v": 0.69,
+    "pyf": [
+     "berceng",
+     "berceng",
+     "berlou",
+     "",
+     "heaven",
+     "rafters"
+    ],
+    "pyi": [
+     "bec",
+     "bec",
+     "bel",
+     "",
+     "heaven",
+     "rafters"
+    ]
+   },
+   {
+    "name": "树房",
+    "search": [
+     "树房",
+     "tree room"
+    ],
+    "u": 0.189,
+    "v": 0.57,
+    "pyf": [
+     "fang",
+     "fang",
+     "treeroom"
+    ],
+    "pyi": [
+     "f",
+     "f",
+     "treeroom"
+    ]
+   },
+   {
+    "name": "发电机",
+    "search": [
+     "发电机",
+     "generator"
+    ],
+    "u": 0.275,
+    "v": 0.79,
+    "pyf": [
+     "dianji",
+     "dianji",
+     "generator"
+    ],
+    "pyi": [
+     "dj",
+     "dj",
+     "generator"
+    ]
+   },
+   {
+    "name": "管房",
+    "search": [
+     "管房",
+     "管道房",
+     "管下",
+     "vent room"
+    ],
+    "u": 0.43,
+    "v": 0.66,
+    "pyf": [
+     "fang",
+     "fang",
+     "daofang",
+     "xia",
+     "ventroom"
+    ],
+    "pyi": [
+     "f",
+     "f",
+     "df",
+     "x",
+     "ventroom"
+    ]
+   },
+   {
+    "name": "闪光房",
+    "search": [
+     "闪光房",
+     "flash room"
+    ],
+    "u": 0.57,
+    "v": 0.755,
+    "pyf": [
+     "shanguangfang",
+     "shanguangfang",
+     "flashroom"
+    ],
+    "pyi": [
+     "sgf",
+     "sgf",
+     "flashroom"
     ]
    }
   ],
