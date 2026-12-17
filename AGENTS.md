@@ -30,7 +30,7 @@ docs/  PROGRESS（台账）DEV UI RECORD BUILD_PLAN PROMPTS CONTENT_IDEAS CHECK-
 data/  maps.json（注册表）+ callouts.json（报点 u/v 0~1）+ glossary.md（术语）+ entries/（条目一 .md 一条）
 tactics/  战术板一 .md 一板 | assets/  radar/ + js/css/ + icons/ + help/（使用手册配图，随 pack 进发布包）
 media/<map>/<id>/  道具截图（固定槽位，见四）——media/ 入 git；文件夹批量录入/（素材池）原图不入 git（2026-10-28 定稿：录完即弃防膨胀，仅 README/占位说明入库）
-tools/  pb.py（单文件 CLI）+ pb.cmd + **pb_tray.py（托盘 exe 入口）+ build_exe.py（打包脚本）** + pb_app.py（本地桥接服务）+ pin.ahk/pin.bat + pydict.json + harvest.py
+tools/  pb.py（单文件 CLI）+ pb.cmd + **pb_tray.py（托盘 exe 入口）+ build_exe.py（打包脚本）** + pb_app.py（本地桥接服务）+ pin.ahk/pin.bat + pydict.json + harvest.py + friend_import/（朋友跑图收藏 → 核对页的整理工具与清单，开发会话专用）
 build/ dist/（生成产物，不入 git）| _archive/  归档留底 | simhei.ttf  标注字体
 ```
 
@@ -89,7 +89,7 @@ timeline:                # 可选（≤20 步；t=倒计时 "M:SS"（1:55=开局
 - **定位语义**：报点=区域级，道具图层落点=精准位置（未调点停在报点中心；`pin_origin`/`pin_target(s)` 仅覆写图层画图坐标，报点层与一切匹配/过滤语义不受影响）。
 
 ## 七、工具（开发会话专用，使用者不可见）
-「同步并打包.bat」（根目录）= `pb build` + `pb pack` + 完成提示，是使用者的唯一"命令"。pb.py 为单文件 CLI 纯标准库：`lint / build / pack / new / shots / verify / migrate-difficulty`，命令明细、shots 规则与 report 内容见 docs/DEV.md。双端对称纪律：徽章/枚举中文表在 pb.py 与 app.js 各一份，改一处必须 grep 另一处。
+「同步并打包.bat」（根目录）= `pb build` + `pb pack` + 完成提示，是使用者的唯一"命令"。pb.py 为单文件 CLI 纯标准库：`lint / build / pack / new / shots / verify / migrate-difficulty`，命令明细、shots 规则与 report 内容见 docs/DEV.md。双端对称纪律：徽章/枚举中文表在 pb.py 与 app.js 各一份，改一处必须 grep 另一处。`tools/friend_import/`（2026-12-16）：把朋友的跑图截图收藏整理成「核对页」的开发工具——清单 `manifest_<map>.py` 一颗道具一条判断，`build_review.py` 出核对页，`pack_review.py` 出发给朋友的便携核对包（解压双击 index.html，朋友核对后每图导出一个 JSON 发回）；图像处理与浏览器自测用 Pillow / Playwright（开发会话的可选依赖，不在使用者的任何路径上），规程见同目录 HOWTO.md。
 
 ## 八、副屏置顶（AutoHotkey v2）
 `tools/pin.ahk`：F4 切换鼠标下窗口置顶、F3 切换 ~40% 半透明；`tools/pin.bat` 一键启动。进游戏前点一下查看器窗口再按 F4。置顶是**自己的增强**，不属于发布包。

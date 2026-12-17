@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跑图收藏 · 核对清单</title>
+<style>
+  :root {
+    --bg: #15171c; --card: #1f232a; --line: #2e343d; --text: #e6e9ef; --dim: #9aa3b2;
+    --accent: #6ea8fe; --warn: #f0b24a; --warn-bg: #3a2e18; --ok: #58c98b; --off: #8a93a3; --edit: #7cc4ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; }
+  .bar { position: sticky; top: 0; z-index: 5; background: rgba(21,23,28,.96); border-bottom: 1px solid var(--line); padding: 10px 18px 12px; }
+  .bar h1 { font-size: 21px; margin: 0 0 4px; }
+  .steps { margin: 0 0 8px; color: var(--dim); font-size: 15px; }
+  .steps b { color: var(--text); }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  .tools .grow { flex: 1 1 260px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  button { font: inherit; font-size: 15px; color: var(--text); background: #2a3039; border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: #2456a6; border-color: #3b78e0; }
+  button.on { background: #23405f; border-color: var(--accent); color: #cfe2ff; }
+  button:disabled { opacity: .5; cursor: default; }
+  input, select, textarea { font: inherit; font-size: 16px; color: var(--text); background: #14161a; border: 1px solid var(--line); border-radius: 7px; padding: 5px 8px; max-width: 100%; }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); }
+  input[type="checkbox"] { width: 18px; height: 18px; accent-color: #3b78e0; vertical-align: -3px; margin: 0 5px 0 0; }
+  .stats { color: var(--dim); font-size: 15px; margin-left: auto; }
+  .stats b { color: var(--text); }
+  .stats .w { color: var(--warn); }
+  main { max-width: 1680px; margin: 0 auto; padding: 14px 18px 90px; }
+  .folder { margin: 22px 0 8px; font-size: 17px; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .folder .n { color: var(--dim); font-variant-numeric: tabular-nums; }
+  .folder .cnt { color: var(--dim); font-size: 15px; }
+  .card { display: flex; gap: 16px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--line); border-radius: 10px; padding: 12px; margin: 10px 0; }
+  .card.flag { border-left-color: var(--warn); }
+  .card.ok { border-left-color: var(--ok); }
+  .card.off { opacity: .62; }
+  .card.edit { box-shadow: 0 0 0 1px var(--edit) inset; }
+  .pics { flex: 0 0 44%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; align-content: start; }
+  .pics figure { margin: 0; }
+  .pics img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; display: block; background: #0d0e11; }
+  .pics figcaption { font-size: 13px; color: var(--dim); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pics .miss { border: 1px dashed #4a5260; border-radius: 6px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--dim); font-size: 14px; }
+  .body { flex: 1 1 auto; min-width: 0; }
+  .head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
+  .rid { font-variant-numeric: tabular-nums; color: var(--dim); }
+  .pill { border-radius: 999px; padding: 1px 10px; font-size: 14px; border: 1px solid var(--line); }
+  .pill.t { color: #ffbf8a; border-color: #7a5533; }
+  .pill.ct { color: #9cc8ff; border-color: #3d5f8f; }
+  .pill.both { color: #d6d9e0; }
+  .inc { margin-left: auto; color: var(--dim); font-size: 15px; cursor: pointer; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px 12px; }
+  .grid label { display: flex; flex-direction: column; gap: 3px; font-size: 14px; color: var(--dim); min-width: 0; }
+  .grid label.wide { grid-column: 1 / -1; }
+  .grid .hint { font-size: 13px; color: var(--warn); min-height: 0; }
+  .grid .hint:empty { display: none; }
+  .trow { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+  .trow input { flex: 1 1 auto; font-weight: 600; }
+  .trow a, .raw a, .tools a.link { color: var(--accent); cursor: pointer; font-size: 14px; white-space: nowrap; }
+  .raw { color: var(--dim); font-size: 14px; margin-top: 8px; }
+  .pics figure.bad img { display: none; }
+  .pics figure.bad a { display: flex; aspect-ratio: 4 / 3; align-items: center; justify-content: center; border: 1px dashed #4a5260; border-radius: 6px; color: var(--warn); font-size: 14px; }
+  .pics figure.bad a::before { content: '图片没加载出来'; }
+  #lb { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.9); display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: zoom-out; }
+  #lb[hidden] { display: none; }
+  #lb img { max-width: 94vw; max-height: 88vh; border-radius: 6px; background: #0d0e11; }
+  #lb-cap { color: var(--dim); font-size: 15px; margin-top: 10px; }
+  .flags { margin-top: 8px; background: var(--warn-bg); border-radius: 8px; padding: 8px 10px; font-size: 15px; }
+  .flags li { margin: 2px 0; }
+  .flags ul { margin: 0; padding-left: 20px; }
+  .flags .conf { margin-top: 6px; color: #ffe0ad; cursor: pointer; display: inline-block; }
+  .empty { color: var(--dim); text-align: center; padding: 60px 0; }
+  #toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: #2456a6; color: #fff; padding: 10px 18px; border-radius: 8px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  #toast.show { opacity: 1; }
+  .overall { margin: 10px 0 0; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .overall textarea { flex: 1 1 380px; min-height: 44px; }
+  @media (max-width: 860px) {
+    .card { flex-direction: column; }
+    .pics { flex-basis: auto; }
+    .stats { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="bar">
+  <h1>跑图收藏 · <span id="map-name"></span> 核对清单</h1>
+  <p class="steps" id="steps">① 点 <b>只看有疑问</b>，逐条改，改完勾「已确认」　② 没疑问的随手抽查几条　③ 点 <b>导出核对结果</b>　④ 回去告诉我就行。
+    改动会自动记在这个浏览器里，中途关掉不丢。勾了「已确认」的卡片会变绿，下次打开才从不看的列表里收走。点图片可以看原图。</p>
+  <div class="tools">
+    <div class="grow">
+      <button id="f-all">全部</button>
+      <button id="f-flag">只看有疑问</button>
+      <button id="f-off">只看默认不导</button>
+      <label><input type="checkbox" id="show-done"> 连已确认的也显示</label>
+    </div>
+    <a id="home" class="link" hidden>← 返回目录</a>
+    <a id="radar-link" class="link" target="_blank" rel="noopener" hidden>报点位置图</a>
+    <button id="pick" title="选你收藏跑图截图的那个总文件夹（里面是各张地图的文件夹），选了以后点图片就是看原图">选择我的原图文件夹</button>
+    <label title="入库时记在每条道具的署名里">作者署名 <input id="creator" size="10"></label><a id="creator-link" style="color:var(--dim)" target="_blank" rel="noopener" hidden>出处主页</a>
+    <button id="export" class="primary">导出核对结果</button>
+    <button id="copy">复制到剪贴板</button>
+    <button id="reset">恢复初始</button>
+    <span class="stats" id="stats"></span>
+  </div>
+  <div class="overall"><span style="color:var(--dim)">整体意见（可选）</span>
+    <textarea id="overall" placeholder="比如：跑一步都记成走一步就行 / 某个战术包不要 / 署名改成某某"></textarea></div>
+</header>
+<main id="list"></main>
+<div id="lb" hidden><img alt=""><div id="lb-cap"></div></div>
+<div id="toast"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById('data').textContent);
+  const KEY = 'pb-friend-review-' + DATA.map;
+  const CN = DATA.cn;
+  const CAL = new Set(DATA.calAll);
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const ROWS = DATA.rows;
+  const INIT = JSON.parse(JSON.stringify(ROWS));
+  const byId = Object.fromEntries(ROWS.map(r => [r.id, r]));
+  const initById = Object.fromEntries(INIT.map(r => [r.id, r]));
+  let filter = 'flag', showDone = false;
+
+  // 便携包模式（发给朋友双击打开的）：没有本机原图路径，缩略图在 thumbs/<地图>/ 里；
+  // 朋友可以选一次自己的收藏总文件夹，之后点图片就看原图；没选就放大看小图
+  const P = !!DATA.portable;
+  let rootDir = null, dropMap = false, warnedBroken = false;
+  if (P) {
+    $('#steps').innerHTML = '① 点 <b>只看有疑问</b>，逐条改，改完勾「已确认」　② 没疑问的随手抽查几条　③ 点 <b>导出核对结果</b>　④ 回去告诉我就行。' +
+      '改动会自动记在这个浏览器里，中途关掉不丢。勾了「已确认」的卡片会变绿，下次打开才从不看的列表里收起。' +
+      '点图片可以放大看；想看原图就先点 <b>选择我的原图文件夹</b>（选你收藏跑图截图的那个总文件夹）。';
+    $('#home').hidden = false; $('#home').href = 'index.html';
+    if (DATA.radar) { const a = $('#radar-link'); a.href = DATA.radar; a.hidden = false; }
+    if (window.showDirectoryPicker) {
+      const b = $('#pick'); b.hidden = false;
+      b.addEventListener('click', async () => {
+        try { rootDir = await window.showDirectoryPicker({ id: 'cs2-review-src' }); dropMap = false; toast('已连上原图：点图片就能看原图'); }
+        catch { /* 用户取消了 */ }
+      });
+    }
+  }
+  const lb = $('#lb');
+  function lightbox(src, cap) { lb.querySelector('img').src = src; $('#lb-cap').textContent = cap; lb.hidden = false; }
+  function closeLb() { lb.hidden = true; lb.querySelector('img').removeAttribute('src'); }
+  lb.addEventListener('click', closeLb);
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !lb.hidden) closeLb(); });
+  async function openPic(im) {
+    if (!P) { window.open(im.orig, '_blank'); return; }
+    if (rootDir) {
+      const parts = im.rel.split('/');
+      for (const tryParts of dropMap ? [parts.slice(1)] : [parts, parts.slice(1)]) {
+        try {
+          let h = rootDir;
+          for (let i = 0; i < tryParts.length - 1; i++) h = await h.getDirectoryHandle(tryParts[i]);
+          const url = URL.createObjectURL(await (await h.getFileHandle(tryParts[tryParts.length - 1])).getFile());
+          window.open(url, '_blank'); setTimeout(() => URL.revokeObjectURL(url), 60000);
+          dropMap = tryParts.length !== parts.length;
+          return;
+        } catch { /* 这个层级找不到：换去掉地图名那一层再试 */ }
+      }
+      toast('原图文件夹里没找到这张图：' + im.rel);
+    }
+    lightbox(im.thumb, `${im.label}（小图；点一下关闭）`);
+  }
+
+  // 署名：默认用清单里记的作者；只有用户亲手改过才沿用改动（早期存档里存过的默认值不算）
+  let creatorSet = false;
+  $('#creator').value = DATA.creator || '朋友';
+  if (DATA.creatorUrl) { const a = $('#creator-link'); a.href = DATA.creatorUrl; a.hidden = false; }
+
+  // 恢复上次改动
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (saved && saved.v === 1) {
+      for (const [id, patch] of Object.entries(saved.rows || {})) if (byId[id]) Object.assign(byId[id], patch);
+      if (saved.creatorSet && saved.creator != null) { $('#creator').value = saved.creator; creatorSet = true; }
+      if (saved.overall != null) $('#overall').value = saved.overall;
+    }
+  } catch { /* 忽略坏数据 */ }
+
+  const throwCn = r => CN.move[r.move] + CN.click[r.click] + CN.action[r.action];
+  const autoTitle = r => `${CN.side[r.side]} ${r.name.startsWith(r.o) && r.o.length >= 2 ? r.name : r.o + r.name}，${throwCn(r)}`;
+  const changed = r => Object.keys(r).some(k => k !== 'confirmed' && JSON.stringify(r[k]) !== JSON.stringify(initById[r.id][k]));
+  const openFlags = r => r.flags.length && !r.confirmed;
+
+  function save() {
+    const rows = {};
+    for (const r of ROWS) {
+      const a = initById[r.id], b = {};
+      for (const k of Object.keys(r)) if (JSON.stringify(r[k]) !== JSON.stringify(a[k])) b[k] = r[k];
+      if (Object.keys(b).length) rows[r.id] = b;
+    }
+    try { localStorage.setItem(KEY, JSON.stringify({ v: 1, rows, creator: $('#creator').value, creatorSet, overall: $('#overall').value })); } catch { /* 存不下就算了 */ }
+  }
+
+  function opts(map, cur, order) {
+    return order.map(k => `<option value="${k}"${k === cur ? ' selected' : ''}>${esc(map[k])}</option>`).join('');
+  }
+  const ORDER = { side: ['T', 'CT', 'both'], type: ['smoke', 'flash', 'molotov', 'he'], click: ['lmb', 'rmb', 'both'],
+                  move: ['stand', 'crouch', 'w', 'walk-step', 'shift-w', 'run'], action: ['direct', 'jump'] };
+
+  function calHint(names) {
+    const bad = names.filter(n => n && !CAL.has(n));
+    return bad.length ? `报点表里没有「${bad.join('、')}」，导入后战术板上不会有点` : '';
+  }
+
+  function picHtml(im, i, cap) {
+    const open = P ? `data-pic="${i}"` : `href="${esc(im.orig)}" target="_blank" rel="noopener"`;
+    return `<figure><a ${open}><img src="${esc(im.thumb)}" loading="lazy" alt="${esc(im.label)}"></a><figcaption>${esc(cap)}</figcaption></figure>`;
+  }
+
+  function card(r) {
+    const pics = ['1-stand', '2-aim', '4-result'].map(slot => {
+      const i = r.images.findIndex(im => im.slot === slot);
+      if (i < 0) return `<figure><div class="miss">缺${slot === '1-stand' ? '站位图' : '效果图'}</div><figcaption>${slot === '1-stand' ? '站位' : '效果'}</figcaption></figure>`;
+      return picHtml(r.images[i], i, r.images[i].label);
+    }).join('') + r.images.map((im, i) => [im, i]).filter(([im]) => im.slot.startsWith('5-')).map(([im, i]) => picHtml(im, i, '附：' + im.label)).join('');
+    const tg = r.target.join('、');
+    return `<article class="card" data-id="${r.id}">
+      <div class="pics">${pics}</div>
+      <div class="body">
+        <div class="head">
+          <span class="rid">${r.id}</span>
+          <span class="pill ${r.side.toLowerCase()}">${esc(CN.side[r.side])}</span>
+          <span class="pill">${esc(CN.type[r.type])}</span>
+          ${r.flags.length ? '<span class="pill" style="color:var(--warn);border-color:#7a5533">有疑问</span>' : ''}
+          <label class="inc"><input type="checkbox" data-k="include"${r.include ? ' checked' : ''}>导入这一颗</label>
+        </div>
+        <div class="trow"><span style="color:var(--dim);font-size:14px">标题</span>
+          <input data-k="title" value="${esc(r.title)}"><a data-act="auto">按字段重排</a></div>
+        <div class="grid">
+          <label>阵营<select data-k="side">${opts(CN.side, r.side, ORDER.side)}</select></label>
+          <label>起点<input data-k="origin" list="cal" value="${esc(r.origin)}"><span class="hint" data-hint="origin">${esc(calHint([r.origin]))}</span></label>
+          <label>落点（多个用、隔开）<input data-k="target" list="cal" value="${esc(tg)}"><span class="hint" data-hint="target">${esc(calHint(r.target))}</span></label>
+          <label>类型<select data-k="type">${opts(CN.type, r.type, ORDER.type)}</select></label>
+          <label>键位<select data-k="click">${opts(CN.click, r.click, ORDER.click)}</select></label>
+          <label>移动<select data-k="move">${opts(CN.move, r.move, ORDER.move)}</select></label>
+          <label>投掷<select data-k="action">${opts(CN.action, r.action, ORDER.action)}</select></label>
+          <label>战术包（空＝不进包）<input data-k="set" list="sets" value="${esc(r.set || '')}"></label>
+          <label>标签（空格隔开）<input data-k="tags" value="${esc(r.tags.join(' '))}"></label>
+          <label class="wide">一句话（怎么扔）<input data-k="oneline" value="${esc(r.oneline)}"></label>
+          <label class="wide">备注（可空）<input data-k="note" value="${esc(r.note || '')}"></label>
+        </div>
+        <div class="raw">原文：<b>${esc(r.raw)}</b>${r.throwRaw && r.throwRaw !== r.raw ? `（投法：${esc(r.throwRaw)}）` : ''}${r.folderUri ? '　<a data-act="folder">打开这个文件夹的原图</a>' : ''}</div>
+        ${r.flags.length ? `<div class="flags"><ul>${r.flags.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+          <label class="conf"><input type="checkbox" data-k="confirmed"${r.confirmed ? ' checked' : ''}>${r.confirmed ? '已确认' : '看过了，已确认'}</label></div>` : ''}
+      </div></article>`;
+  }
+
+  function decorate(r, el) {
+    el.classList.toggle('flag', r.flags.length > 0);
+    el.classList.toggle('ok', r.flags.length > 0 && r.confirmed);
+    el.classList.toggle('off', !r.include);
+    el.classList.toggle('edit', changed(r));
+    const conf = el.querySelector('[data-k="confirmed"]');
+    if (conf) conf.parentElement.lastChild.textContent = r.confirmed ? '已确认' : '看过了，已确认';
+  }
+
+  function visible(r) {
+    if (filter === 'flag' && !openFlags(r) && !(showDone && r.flags.length)) return false;
+    if (filter === 'off') return !r.include;
+    return true;
+  }
+
+  function render() {
+    const list = $('#list');
+    const parts = [];
+    let shown = 0;
+    for (const f of DATA.folders) {
+      const rows = ROWS.filter(r => r.n === f.n && visible(r));
+      if (!rows.length) continue;
+      shown += rows.length;
+      const set = rows.map(r => r.set).find(Boolean);
+      parts.push(`<div class="folder"><span class="n">[${String(f.n).padStart(2, '0')}]</span><span>${esc(f.name)}</span>
+        <span class="cnt">${f.count} 颗${set ? ` · 战术包「${esc(set)}」` : ''}</span></div>`);
+      for (const r of rows) parts.push(card(r));
+    }
+    list.innerHTML = shown ? parts.join('') : '<div class="empty">这里没有要看的了 🎉</div>';
+    for (const el of list.querySelectorAll('.card')) decorate(byId[el.dataset.id], el);   // 刷新后把已确认 / 已改 / 不导的状态刷回界面
+    $('#f-all').classList.toggle('on', filter === 'all');
+    $('#f-flag').classList.toggle('on', filter === 'flag');
+    $('#f-off').classList.toggle('on', filter === 'off');
+    $('#stats').innerHTML = statsHtml();
+  }
+
+  $('#list').addEventListener('input', ev => {
+    const el = ev.target.closest('[data-k]');
+    if (!el) return;
+    const cardEl = ev.target.closest('.card'), r = byId[cardEl.dataset.id], k = el.dataset.k;
+    if (k === 'include' || k === 'confirmed') r[k] = el.checked;
+    else if (k === 'target') r.target = el.value.split(/[、,，]+/).map(s => s.trim()).filter(Boolean);
+    else if (k === 'tags') r.tags = el.value.split(/[\s、,，]+/).filter(Boolean);
+    else if (k === 'set' || k === 'note') r[k] = el.value.trim() || null;
+    else r[k] = el.value;
+    if (['side', 'type', 'click', 'move', 'action'].includes(k)) {   // 改了字段 → 标题跟着重排（手动改过标题的除外）
+      const t = cardEl.querySelector('[data-k="title"]');
+      if (t.dataset.manual !== '1') { r.title = autoTitle(r); t.value = r.title; }
+    }
+    if (k === 'title') el.dataset.manual = '1';
+    if (k === 'origin' || k === 'target') cardEl.querySelector(`[data-hint="${k}"]`).textContent = calHint(k === 'origin' ? [r.origin] : r.target);
+    decorate(r, cardEl); save(); $('#stats').innerHTML = statsHtml();
+  });
+  $('#list').addEventListener('change', ev => {   // 勾选框：只更新统计，不重排列表（勾完立刻消失会让人点乱；下次打开才收走）
+    const el = ev.target.closest('[data-k]');
+    if (el && (el.dataset.k === 'include' || el.dataset.k === 'confirmed')) $('#stats').innerHTML = statsHtml();
+  });
+  function statsHtml() {
+    const open = ROWS.filter(openFlags).length, flagged = ROWS.filter(r => r.flags.length).length;
+    return `共 <b>${ROWS.length}</b> 颗 · 有疑问 <b class="w">${open}</b> 颗待看（共 ${flagged} 颗）· 不导 <b>${ROWS.filter(r => !r.include).length}</b> 颗`;
+  }
+  $('#list').addEventListener('error', ev => {   // 缩略图没加载出来（多半是只把网页单独拖出了文件夹）
+    const fig = ev.target instanceof HTMLImageElement ? ev.target.closest('figure') : null;
+    if (!fig) return;
+    fig.classList.add('bad');
+    if (!warnedBroken) { warnedBroken = true; toast('有图片没加载出来：请把整个文件夹解压后打开，不要把网页单独拖出来'); }
+  }, true);
+  $('#list').addEventListener('click', ev => {
+    const pic = ev.target.closest('[data-pic]');
+    if (pic) { ev.preventDefault(); openPic(byId[pic.closest('.card').dataset.id].images[+pic.dataset.pic]); return; }
+    const a = ev.target.closest('[data-act]');
+    if (!a) return;
+    const cardEl = ev.target.closest('.card'), r = byId[cardEl.dataset.id];
+    if (a.dataset.act === 'auto') { r.title = autoTitle(r); const t = cardEl.querySelector('[data-k="title"]'); t.value = r.title; delete t.dataset.manual; decorate(r, cardEl); save(); }
+    else window.open(r.folderUri, '_blank');
+  });
+
+  for (const [id, f] of [['#f-all', 'all'], ['#f-flag', 'flag'], ['#f-off', 'off']])
+    $(id).addEventListener('click', () => { filter = f; render(); });
+  $('#show-done').addEventListener('change', ev => { showDone = ev.target.checked; render(); });
+  $('#creator').addEventListener('input', () => { creatorSet = true; save(); });
+  $('#overall').addEventListener('input', save);
+
+  function payload() {
+    return JSON.stringify({ format: 'cs2-playbook-friend-review/1', map: DATA.map, creator: $('#creator').value.trim() || DATA.creator || '朋友',
+      creatorUrl: DATA.creatorUrl || '', sourceKind: DATA.sourceKind || 'friend',
+      overall: $('#overall').value.trim(), exportedAt: new Date().toISOString(), builtAt: DATA.builtAt || '',
+      entries: ROWS.map(({ images, n, folderUri, ...r }) => r) }, null, 1);
+  }
+  function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2200); }
+  $('#export').addEventListener('click', () => {
+    const blob = new Blob([payload()], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `跑图收藏核对-${DATA.map}.json`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    save(); toast('已导出，回到对话里告诉我就行');
+  });
+  $('#copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(payload()); toast('已复制'); }
+    catch { toast('浏览器不让复制，请用「导出核对结果」'); }
+  });
+  $('#reset').addEventListener('click', () => {
+    if (!confirm('把所有改动清掉、回到我最初整理的样子？')) return;
+    localStorage.removeItem(KEY); location.reload();
+  });
+
+  $('#map-name').textContent = DATA.mapCn;
+  const dl = document.createElement('datalist'); dl.id = 'cal';
+  dl.innerHTML = DATA.callouts.map(n => `<option value="${esc(n)}">`).join('');
+  document.body.appendChild(dl);
+  const ds = document.createElement('datalist'); ds.id = 'sets';
+  ds.innerHTML = [...new Set(ROWS.map(r => r.set).filter(Boolean))].map(n => `<option value="${esc(n)}">`).join('');
+  document.body.appendChild(ds);
+  render();
+})();
+</script>
+</body>
+</html>
