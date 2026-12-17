@@ -12,7 +12,7 @@ MAP_KEY = "de_train"
 
 # 署名：这批跑图收藏来自 B站 UP 主「Ste7en卡卡」（用户 2026-12-16 告知），经朋友转发；入库时 source 记这位 UP 主
 CREATOR = "Ste7en卡卡"
-CREATOR_URL = ""   # 出处主页链接待补
+CREATOR_URL = "https://space.bilibili.com/2802167"   # B 站主页（用户 2026-12-17 给出，去掉了跟踪参数）
 SOURCE_KIND = "video"
 
 THROW = {

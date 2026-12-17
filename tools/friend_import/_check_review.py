@@ -29,6 +29,8 @@ with sync_playwright() as pw:
     meta = json.loads(page.evaluate("() => document.getElementById('data').textContent"))
     key = "pb-friend-review-" + meta["map"]
     assert page.input_value("#creator") == meta["creator"], "署名应默认用清单里的作者"
+    if meta.get("creatorUrl"):   # 清单里有出处主页时，署名旁边要能点过去
+        assert page.is_visible("#creator-link") and page.get_attribute("#creator-link", "href") == meta["creatorUrl"], "应显示出处主页链接"
     page.evaluate("([k, v]) => localStorage.setItem(k, v)", [key, json.dumps({"v": 1, "rows": {}, "creator": "朋友", "overall": ""})])
     page.reload()
     page.wait_for_load_state("load")
@@ -122,6 +124,7 @@ with sync_playwright() as pw:
     print("导出的第一条：", {k: e0[k] for k in ("id", "side", "type", "title", "origin", "confirmed", "include")})
     assert e0["side"] == new_side and e0["type"] == "he" and e0["title"] == "手改的标题" and e0["confirmed"] is True
     assert all("images" not in e and "folderUri" not in e for e in data["entries"])
+    assert data["creatorUrl"] == (meta.get("creatorUrl") or ""), "导出结果应带上出处主页"
     # 恢复初始
     page.on("dialog", lambda m: m.accept())
     page.click("#reset")
