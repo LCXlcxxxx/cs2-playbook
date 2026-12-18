@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪家, 连接口]
-tags: [快速, Ste7en卡卡]
+tags: [快速, Ste7en卡卡, A区]
 sets: [匪家封快速跳台、连接烟]
 related: []
 source:

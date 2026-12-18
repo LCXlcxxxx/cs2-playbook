@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [山上/水箱, 黄房]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火]
 related: []
 source:

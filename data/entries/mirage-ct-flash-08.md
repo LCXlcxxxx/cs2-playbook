@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [外围, B 小]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

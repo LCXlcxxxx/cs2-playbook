@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A斜坡, A 包点]
-tags: [瞬爆, Ste7en卡卡]
+tags: [瞬爆, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

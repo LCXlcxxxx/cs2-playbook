@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [石板, 棺材]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: []
 related: []
 source:

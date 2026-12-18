@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [喷泉, 石板]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, B区]
 sets: [B喷泉封石板瀑布烟、烧草车火]
 related: []
 source:

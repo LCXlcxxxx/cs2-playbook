@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B2高台, B 包点（内场）]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: []
 related: []
 source:

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 二楼, 二楼包位]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

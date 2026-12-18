@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B楼梯, B 包点]
-tags: [满烧, Ste7en卡卡]
+tags: [满烧, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

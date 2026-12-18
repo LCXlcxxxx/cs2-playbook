@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [后巷/警家, B门]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [警家回防B区道具]
 related: []
 source:

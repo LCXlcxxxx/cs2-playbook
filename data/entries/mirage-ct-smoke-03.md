@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [Jungle]
-tags: [单向, 瀑布, 过点, Ste7en卡卡]
+tags: [单向, 瀑布, 过点, Ste7en卡卡, 中路]
 sets: []
 related: []
 source:

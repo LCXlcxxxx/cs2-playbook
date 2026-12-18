@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [死管, 三楼]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [死管封三楼烟、烧三楼火（跳投）]
 related: []
 source:

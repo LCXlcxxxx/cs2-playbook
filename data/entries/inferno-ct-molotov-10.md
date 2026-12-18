@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家长廊, 一箱, 二箱]
-tags: [回防火, Ste7en卡卡]
+tags: [回防火, Ste7en卡卡, B区]
 sets: [警家烧一二三箱火]
 related: []
 source:

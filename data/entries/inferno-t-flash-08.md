@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪口, 香蕉道]
-tags: [瞬爆, Ste7en卡卡]
+tags: [瞬爆, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

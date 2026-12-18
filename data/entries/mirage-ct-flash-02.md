@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [拱门, 下水道]
-tags: []
+tags: [中路]
 related: []
 source:
   kind: self

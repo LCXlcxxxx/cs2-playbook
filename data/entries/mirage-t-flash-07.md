@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪家, A1/A 门]
-tags: []
+tags: [A区]
 sets: [A包爆弹三件套]
 related: []
 source:

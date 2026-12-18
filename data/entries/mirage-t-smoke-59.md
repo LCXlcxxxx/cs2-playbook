@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A1/A 门, 跳台]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, A区]
 sets: [匪家A1封不外溢跳台、连接瀑布烟（跳投）]
 related: []
 source:

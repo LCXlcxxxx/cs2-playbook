@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [沙袋, 香蕉道]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪口白箱, 警中]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, 中路]
 sets: [匪中封警中烟（左右键跳投）、烧包点三楼下火（跳投）]
 related: []
 source:

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [大坑, 连接]
-tags: [补烟, Ste7en卡卡]
+tags: [补烟, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

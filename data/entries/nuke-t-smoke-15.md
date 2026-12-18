@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [外场, 正门]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, A区]
 sets: [外场封正门瀑布烟（站立扔）]
 related: []
 source:

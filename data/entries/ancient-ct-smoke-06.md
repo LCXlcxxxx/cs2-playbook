@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [二道, 小黑屋]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [二道封B长、黑屋满封烟]
 related: []
 source:

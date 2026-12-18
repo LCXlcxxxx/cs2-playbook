@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [小黑屋, B 包点]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [黑屋烧B包死点、封B长烟（站立扔）]
 related: []
 source:

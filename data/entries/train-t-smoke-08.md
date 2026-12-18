@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [奥拉夫位, 警中]
-tags: [补烟, Ste7en卡卡]
+tags: [补烟, Ste7en卡卡, 中路]
 sets: []
 related: []
 source:

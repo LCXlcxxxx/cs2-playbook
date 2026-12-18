@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A 水下, 旋转楼梯]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [新版炸楼梯雷（跑两步丢）]
 related: []
 source:

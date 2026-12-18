@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [下层大坡, A 包点]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [A包点一线烟（跳投）]
 related: []
 source:

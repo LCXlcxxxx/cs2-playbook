@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家, 中远匪口]
-tags: []
+tags: [中路]
 related: []
 source:
   kind: self

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪楼梯, 下水道口]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, 中路]
 sets: []
 related: []
 source:

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家, 长箱]
-tags: [拆包, Ste7en卡卡]
+tags: [拆包, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

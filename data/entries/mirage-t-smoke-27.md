@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A1/A 门, 警亭]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

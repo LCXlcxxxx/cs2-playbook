@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A1/A 门, 跳台]
-tags: [防混, Ste7en卡卡]
+tags: [防混, Ste7en卡卡, A区]
 sets: [A1里封连接防混烟、跳台烟]
 related: []
 source:

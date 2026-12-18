@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家长廊, 黄墙]
-tags: [补烟, Ste7en卡卡]
+tags: [补烟, Ste7en卡卡, B区]
 sets: [回防B区道具]
 related: []
 source:

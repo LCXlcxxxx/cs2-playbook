@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [老三楼下, 包车尾]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [老三楼下守包火（前跳投）]
 related: []
 source:

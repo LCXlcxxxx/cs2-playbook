@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [高速路, 叉车]
-tags: [过点, Ste7en卡卡]
+tags: [过点, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

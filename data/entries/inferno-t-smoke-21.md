@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [下水道, A1]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [下水道上一点六封烟]
 related: []
 source:

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [中路, 马棚]
-tags: [满烧, Ste7en卡卡]
+tags: [满烧, Ste7en卡卡, A区]
 sets: [中路烧马棚上、马棚火]
 related: []
 source:

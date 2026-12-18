@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [隧道, 喷泉/圆柱]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: []
 related: []
 source:

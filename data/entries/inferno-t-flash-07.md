@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [侧道, A二楼]
-tags: []
+tags: [A区]
 related: []
 source:
   kind: self

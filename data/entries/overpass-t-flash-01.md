@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B外/长廊, B 包点]
-tags: [瞬爆, Ste7en卡卡]
+tags: [瞬爆, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

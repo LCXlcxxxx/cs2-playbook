@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [连接凹槽, 拱门]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [连接封拱门烟、连接隔断烟（跳投）]
 related: []
 source:

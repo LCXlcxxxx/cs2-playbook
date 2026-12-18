@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 连接, 一柱]
-tags: [反弹, Ste7en卡卡]
+tags: [反弹, Ste7en卡卡, B区]
 sets: [B门反弹一柱火、三角位火（跑两步扔）]
 related: []
 source:

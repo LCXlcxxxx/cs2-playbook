@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [沙袋, B 连接]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

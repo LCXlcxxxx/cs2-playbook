@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪中, B 包点]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [匪家出口B连、B包隔断烟、B包台子烟（跳投）]
 related: []
 source:

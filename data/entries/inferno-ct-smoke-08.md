@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [教堂, 匪口]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

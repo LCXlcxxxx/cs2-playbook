@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪家, 甜甜圈]
-tags: [快速, Ste7en卡卡]
+tags: [快速, Ste7en卡卡, A区]
 sets: [匪家快速封甜甜圈、警家烟（跑跳投）]
 related: []
 source:

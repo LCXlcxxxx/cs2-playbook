@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A大, 卡车头]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [A大近点封垃圾桶烟、烧车头火（站立扔）]
 related: []
 source:

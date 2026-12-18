@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪家, 五道, 六道]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [匪家出生位快烟/四号出生位]
 related: []
 source:

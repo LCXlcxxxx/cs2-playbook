@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A坡下/叉车, A 包点]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [A坡沙袋一点多封]
 related: []
 source:

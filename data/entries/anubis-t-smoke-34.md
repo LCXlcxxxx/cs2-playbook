@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪家, 警家]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [匪家一点四封（蹲下跳投）]
 related: []
 source:

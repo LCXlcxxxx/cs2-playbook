@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [拱门, 警亭, 死点]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [拱门、跳台烧警亭死点火（跳投）]
 related: []
 source:

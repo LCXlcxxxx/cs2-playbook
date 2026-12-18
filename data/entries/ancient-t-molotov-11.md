@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B门, 二道]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [B门烧二道两点火（跳投）]
 related: []
 source:

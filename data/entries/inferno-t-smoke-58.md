@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 树位, 连接]
-tags: [假烟, Ste7en卡卡]
+tags: [假烟, Ste7en卡卡, A区]
 sets: [香蕉道树位fake封连接烟]
 related: []
 source:

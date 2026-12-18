@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [VIP, 连接]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: []
 related: []
 source:

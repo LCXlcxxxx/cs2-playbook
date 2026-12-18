@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪二楼口, VIP]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: []
 related: []
 source:

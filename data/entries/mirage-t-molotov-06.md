@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A1/A 门, 跳台]
-tags: []
+tags: [A区]
 related: []
 source:
   kind: self

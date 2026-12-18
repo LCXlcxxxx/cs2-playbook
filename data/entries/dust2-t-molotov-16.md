@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [暗道, A小楼梯下]
-tags: [可混, Ste7en卡卡]
+tags: [可混, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

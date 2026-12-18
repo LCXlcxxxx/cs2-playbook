@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A大油桶, 叉箱]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, 中路]
 sets: [A门油桶道具]
 related: []
 source:

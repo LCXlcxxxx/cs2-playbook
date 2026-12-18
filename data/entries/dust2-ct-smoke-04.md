@@ -14,7 +14,7 @@ difficulty: normal
 phase: [retake]
 status: verified
 spots: [沙地, B门]
-tags: []
+tags: [B区]
 related: []
 pin_targets: {B门: [0.2201, 0.224]}
 source:

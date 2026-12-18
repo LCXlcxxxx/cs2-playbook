@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [中远匪口, 跳台]
-tags: [假烟, Ste7en卡卡]
+tags: [假烟, Ste7en卡卡, A区]
 sets: [中路fake跳台、连接烟（跳投）]
 related: []
 source:

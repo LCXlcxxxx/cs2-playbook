@@ -14,7 +14,7 @@ difficulty: normal
 phase: [retake]
 status: verified
 spots: [沙地, B 死点]
-tags: []
+tags: [B区]
 related: []
 pin_targets: {"B 死点": [0.2395, 0.1069]}
 source:

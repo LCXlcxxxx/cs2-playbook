@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [隧道, A通]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [密室封A厅烟、烧柱子火（蹲下扔）]
 related: []
 source:

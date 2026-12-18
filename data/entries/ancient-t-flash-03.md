@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [小黑屋]
-tags: [瞬爆, 反弹, Ste7en卡卡]
+tags: [瞬爆, 反弹, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

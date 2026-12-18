@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [气球, A大]
-tags: [防侦查, Ste7en卡卡]
+tags: [防侦查, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

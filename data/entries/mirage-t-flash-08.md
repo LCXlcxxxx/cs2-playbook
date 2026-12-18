@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 二楼]
-tags: []
+tags: [B区]
 related: []
 pin_targets: {"B 二楼": [0.3033, 0.2198]}
 source:

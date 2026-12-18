@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 包点, 警家]
-tags: [假烟, 无声, Ste7en卡卡]
+tags: [假烟, 无声, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

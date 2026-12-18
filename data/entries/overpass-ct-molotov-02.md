@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A大, 石头]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [A大树位、石头火]
 related: []
 source:

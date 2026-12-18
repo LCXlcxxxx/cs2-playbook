@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B洞, B门]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [B洞一点双封（跳投）]
 related: []
 source:

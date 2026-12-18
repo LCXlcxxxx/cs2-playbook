@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [死角, A 包点]
-tags: [不白自己, Ste7en卡卡]
+tags: [不白自己, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

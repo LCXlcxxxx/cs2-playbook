@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [石板, 警家]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [石板上扔警家、棺材、死点烟火雷]
 related: []
 source:

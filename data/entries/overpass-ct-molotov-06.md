@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 包点, A 包点]
-tags: [阻碍下包火, Ste7en卡卡]
+tags: [阻碍下包火, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

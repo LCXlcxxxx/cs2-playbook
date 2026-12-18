@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪家, B 小]
-tags: []
+tags: [B区]
 sets: [匪家一点多用]
 related: []
 source:

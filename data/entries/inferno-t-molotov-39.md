@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家长廊, B 包点, 台下]
-tags: [守包, Ste7en卡卡]
+tags: [守包, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

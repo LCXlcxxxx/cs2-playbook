@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [白车, 超市窗口]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [白车封烧超市窗口烟火（站立扔）]
 related: []
 source:

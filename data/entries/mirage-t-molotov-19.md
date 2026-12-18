@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 二楼, 阳台, 白车]
-tags: [盲丢, 双烧, Ste7en卡卡]
+tags: [盲丢, 双烧, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

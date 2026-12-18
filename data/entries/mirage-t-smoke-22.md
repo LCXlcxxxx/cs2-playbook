@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [中远匪口, 跳台下]
-tags: []
+tags: [A区]
 related: []
 source:
   kind: self

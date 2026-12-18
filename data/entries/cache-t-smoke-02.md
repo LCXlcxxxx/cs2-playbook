@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [匪厅口, 警中]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, 中路]
 sets: [A厅口封警中烟、烧沙袋火]
 related: []
 source:

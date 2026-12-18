@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [黑屋, B 连接]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [黑屋外封B连、警家通道烟（跳投）]
 related: []
 source:

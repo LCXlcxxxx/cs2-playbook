@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家, 旋转楼梯]
-tags: [快速, Ste7en卡卡]
+tags: [快速, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

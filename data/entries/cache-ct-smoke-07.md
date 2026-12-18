@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [卡车, 叉车二楼]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

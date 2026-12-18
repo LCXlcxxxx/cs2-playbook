@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [旋转楼梯, B 连接]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: []
 related: []
 source:

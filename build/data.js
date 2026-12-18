@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-18T22:33:53",
- "builtAt": "2026-12-18T14:33:53Z",
+ "generated_at": "2026-12-18T22:47:17",
+ "builtAt": "2026-12-18T14:47:17Z",
  "SCHEMA": {
   "entry": [
    {
@@ -643,7 +643,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -704,7 +705,8 @@ window.PLAYBOOK = {
     "B 凹槽"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -765,7 +767,8 @@ window.PLAYBOOK = {
     "B 双架位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -826,7 +829,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -887,7 +891,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -948,7 +953,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1009,7 +1015,8 @@ window.PLAYBOOK = {
     "二箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -1070,7 +1077,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -1131,7 +1139,8 @@ window.PLAYBOOK = {
     "A厅"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -1193,7 +1202,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1255,7 +1265,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1317,7 +1328,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "回防",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋烧B包死点、封B长烟（站立扔）"
@@ -1380,7 +1392,8 @@ window.PLAYBOOK = {
     "B斜坡"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "二道封B长、黑屋满封烟"
@@ -1443,7 +1456,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "二道封B长、黑屋满封烟"
@@ -1506,7 +1520,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1567,7 +1582,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1628,7 +1644,8 @@ window.PLAYBOOK = {
     "B斜坡"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "底线回防烟"
@@ -1691,7 +1708,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "底线回防烟"
@@ -1754,7 +1772,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1815,7 +1834,8 @@ window.PLAYBOOK = {
     "B斜坡"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1896,7 +1916,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -1967,7 +1988,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "警家回防封甜甜圈（站立扔、跳投）、A厅口烟（跳投）"
@@ -2033,7 +2055,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -2097,7 +2120,8 @@ window.PLAYBOOK = {
     "A厅"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "警家回防封甜甜圈（站立扔、跳投）、A厅口烟（跳投）"
@@ -2160,7 +2184,8 @@ window.PLAYBOOK = {
     "A大"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "警家回防烟"
@@ -2226,7 +2251,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "警家回防烟"
@@ -2289,7 +2315,8 @@ window.PLAYBOOK = {
     "匪口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -2350,7 +2377,8 @@ window.PLAYBOOK = {
     "匪口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -2412,7 +2440,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "灭火",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -2474,7 +2503,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "灭火",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -2536,7 +2566,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -2598,7 +2629,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "反弹",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -2663,7 +2695,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "反弹",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -2725,7 +2758,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "反弹",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -2791,7 +2825,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "不白自己",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋瞬爆不白自己闪"
@@ -2856,7 +2891,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "不白自己",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋瞬爆不白自己闪"
@@ -2921,7 +2957,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "不白自己",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋瞬爆不白自己闪"
@@ -2986,7 +3023,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "不白自己",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3049,7 +3087,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "不白自己",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3115,7 +3154,8 @@ window.PLAYBOOK = {
     "遗迹"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -3176,7 +3216,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -3247,7 +3288,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -3314,7 +3356,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "双烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B小丢二道双烧火"
@@ -3381,7 +3424,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "双烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3442,7 +3486,8 @@ window.PLAYBOOK = {
     "跳台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -3503,7 +3548,8 @@ window.PLAYBOOK = {
     "柱子"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3564,7 +3610,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3625,7 +3672,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3698,7 +3746,8 @@ window.PLAYBOOK = {
     "柱子"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3764,7 +3813,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B门烧二道两点火（跳投）"
@@ -3827,7 +3877,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3888,7 +3939,8 @@ window.PLAYBOOK = {
     "柱子"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -3949,7 +4001,8 @@ window.PLAYBOOK = {
     "凹槽"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -4010,7 +4063,8 @@ window.PLAYBOOK = {
     "跳台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -4075,7 +4129,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "满烧黑屋左右阴人火"
@@ -4139,7 +4194,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -4201,7 +4257,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -4262,7 +4319,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋烧B包死点、封B长烟（站立扔）"
@@ -4325,7 +4383,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -4386,7 +4445,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -4447,7 +4507,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A厅外封烟"
@@ -4510,7 +4571,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A厅外封烟"
@@ -4575,7 +4637,8 @@ window.PLAYBOOK = {
    "tags": [
     "假烟",
     "无声",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -4637,7 +4700,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -4698,7 +4762,8 @@ window.PLAYBOOK = {
     "一道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B小凹槽封一、二道烟"
@@ -4761,7 +4826,8 @@ window.PLAYBOOK = {
     "一道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -4822,7 +4888,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B小凹槽封一、二道烟"
@@ -4885,7 +4952,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -4948,7 +5016,8 @@ window.PLAYBOOK = {
    "tags": [
     "假烟",
     "无声",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5012,7 +5081,8 @@ window.PLAYBOOK = {
     "一道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B小封一、二道烟"
@@ -5075,7 +5145,8 @@ window.PLAYBOOK = {
     "一道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5136,7 +5207,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B小封一、二道烟"
@@ -5201,7 +5273,8 @@ window.PLAYBOOK = {
     "底线"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5262,7 +5335,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5323,7 +5397,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5387,7 +5462,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5448,7 +5524,8 @@ window.PLAYBOOK = {
     "一道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B门烧二道两点火（跳投）"
@@ -5514,7 +5591,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5575,7 +5653,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5636,7 +5715,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5697,7 +5777,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5758,7 +5839,8 @@ window.PLAYBOOK = {
     "底线"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -5819,7 +5901,8 @@ window.PLAYBOOK = {
     "中路"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -5880,7 +5963,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -5941,7 +6025,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -6003,7 +6088,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -6064,7 +6150,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -6126,7 +6213,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "可混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -6187,7 +6275,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -6251,7 +6340,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -6316,7 +6406,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "灭火",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -6377,7 +6468,8 @@ window.PLAYBOOK = {
     "甜甜圈"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -6438,7 +6530,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -6500,7 +6593,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "可混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -6562,7 +6656,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "可混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -6623,7 +6718,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -6685,7 +6781,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家快速封甜甜圈、警家烟（跑跳投）"
@@ -6762,7 +6859,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -6824,7 +6922,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -6891,7 +6990,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家快速封甜甜圈、警家烟（跑跳投）"
@@ -6955,7 +7055,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -7019,7 +7120,8 @@ window.PLAYBOOK = {
     "VIP"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -7081,7 +7183,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -7142,7 +7245,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -7206,7 +7310,8 @@ window.PLAYBOOK = {
     "旋转楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "新版炸楼梯雷（跑两步丢）"
@@ -7269,7 +7374,8 @@ window.PLAYBOOK = {
     "A外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -7330,7 +7436,8 @@ window.PLAYBOOK = {
     "A外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -7393,7 +7500,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -7457,7 +7565,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -7519,7 +7628,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "反弹",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B门反弹一柱火、三角位火（跑两步扔）"
@@ -7582,7 +7692,8 @@ window.PLAYBOOK = {
     "凹槽"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B门反弹一柱火、三角位火（跑两步扔）"
@@ -7645,7 +7756,8 @@ window.PLAYBOOK = {
     "B门外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -7706,7 +7818,8 @@ window.PLAYBOOK = {
     "A外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -7767,7 +7880,8 @@ window.PLAYBOOK = {
     "A外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "反清A厅外火（站立扔）"
@@ -7833,7 +7947,8 @@ window.PLAYBOOK = {
     "A外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -7894,7 +8009,8 @@ window.PLAYBOOK = {
     "喷泉/圆柱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -7955,7 +8071,8 @@ window.PLAYBOOK = {
     "喷泉/圆柱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "密室封A厅烟、烧柱子火（蹲下扔）"
@@ -8018,7 +8135,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "新黑屋道具"
@@ -8081,7 +8199,8 @@ window.PLAYBOOK = {
     "死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "新黑屋道具"
@@ -8144,7 +8263,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -8205,7 +8325,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "警家回防B区道具"
@@ -8268,7 +8389,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -8329,7 +8451,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A连封A厅烟（跳投）"
@@ -8392,7 +8515,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -8453,7 +8577,8 @@ window.PLAYBOOK = {
     "B 水下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -8515,7 +8640,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -8576,7 +8702,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -8640,7 +8767,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "密室封A厅烟、烧柱子火（蹲下扔）"
@@ -8706,7 +8834,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "新黑屋道具"
@@ -8769,7 +8898,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -8830,7 +8960,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "警家回防B区道具"
@@ -8893,7 +9024,8 @@ window.PLAYBOOK = {
     "A外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -8954,7 +9086,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "警家封A厅烟（前跳投）"
@@ -9020,7 +9153,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -9084,7 +9218,8 @@ window.PLAYBOOK = {
     "跳台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "警家封A小跳台"
@@ -9147,7 +9282,8 @@ window.PLAYBOOK = {
     "跳台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -9209,7 +9345,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -9285,7 +9422,8 @@ window.PLAYBOOK = {
     "CT 水下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "警家封水下烟"
@@ -9351,7 +9489,8 @@ window.PLAYBOOK = {
     "CT 水下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -9416,7 +9555,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -9477,7 +9617,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -9539,7 +9680,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "小黑屋自助瞬爆闪"
@@ -9602,7 +9744,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "小黑屋自助瞬爆闪"
@@ -9668,7 +9811,8 @@ window.PLAYBOOK = {
     "旋转楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -9729,7 +9873,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A厅口满封A连烟、烧石墙火（跳投）"
@@ -9792,7 +9937,8 @@ window.PLAYBOOK = {
     "铁门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -9853,7 +9999,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A厅口烧石墙火"
@@ -9916,7 +10063,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -9977,7 +10125,8 @@ window.PLAYBOOK = {
     "A外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -10040,7 +10189,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -10101,7 +10251,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -10162,7 +10313,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A小跳台封A连烟、烧石墙箱子火（站立扔）"
@@ -10221,7 +10373,8 @@ window.PLAYBOOK = {
     "一柱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -10282,7 +10435,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B外烧包点火"
@@ -10345,7 +10499,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -10409,7 +10564,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -10473,7 +10629,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -10537,7 +10694,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -10597,7 +10755,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -10658,7 +10817,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "匪中封警中烟、被封烟情况下烧凹槽火"
@@ -10725,7 +10885,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -10791,7 +10952,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -10852,7 +11014,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "新版A厅口水下封天堂烟、烧包点火"
@@ -10915,7 +11078,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "新版A厅口水下封天堂烟、烧石墙箱子火"
@@ -10978,7 +11142,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -11044,7 +11209,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -11110,7 +11276,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -11171,7 +11338,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -11235,7 +11403,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -11296,7 +11465,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "楼梯烧中门凹槽火"
@@ -11359,7 +11529,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -11420,7 +11591,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -11481,7 +11653,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "楼梯烧中门火、封A连烟"
@@ -11544,7 +11717,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -11605,7 +11779,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A厅口满封A连烟、烧石墙火（跳投）"
@@ -11668,7 +11843,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -11731,7 +11907,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -11792,7 +11969,8 @@ window.PLAYBOOK = {
     "A2/天堂"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -11853,7 +12031,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A小跳台封A连烟、烧石墙箱子火（站立扔）"
@@ -11917,7 +12096,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "假烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -11978,7 +12158,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "A小道封B连烟（跳投）"
@@ -12041,7 +12222,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12102,7 +12284,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12164,7 +12347,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12225,7 +12409,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B外封B包点台上烟"
@@ -12288,7 +12473,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12349,7 +12535,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B外封B连烟"
@@ -12412,7 +12599,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12474,7 +12662,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "可混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12535,7 +12724,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12597,7 +12787,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "中路封警家B连烟"
@@ -12661,7 +12852,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "中路封警家B连烟"
@@ -12725,7 +12917,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12786,7 +12979,8 @@ window.PLAYBOOK = {
     "A2/天堂"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -12847,7 +13041,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -12911,7 +13106,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "匪中封警中烟、被封烟情况下烧凹槽火"
@@ -12974,7 +13170,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -13038,7 +13235,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪口封B连烟（前跳投）"
@@ -13101,7 +13299,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -13162,7 +13361,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -13219,7 +13419,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪口广告牌封A连、B连深烟"
@@ -13282,7 +13483,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪口广告牌封A连、B连深烟"
@@ -13341,7 +13543,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -13402,7 +13605,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪家一点四封（蹲下跳投）"
@@ -13465,7 +13669,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪家一点四封（蹲下跳投）"
@@ -13528,7 +13733,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -13589,7 +13795,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪家一点四封（蹲下跳投）"
@@ -13652,7 +13859,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪家一点四封（蹲下跳投）"
@@ -13715,7 +13923,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪家出口B连、B包隔断烟、B包台子烟（跳投）"
@@ -13778,7 +13987,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪家出口B连、B包隔断烟、B包台子烟（跳投）"
@@ -13841,7 +14051,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "匪家出口B连、B包隔断烟、B包台子烟（跳投）"
@@ -13904,7 +14115,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出口封A连烟（跳投）"
@@ -13967,7 +14179,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -14031,7 +14244,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -14093,7 +14307,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -14154,7 +14369,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -14215,7 +14431,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -14279,7 +14496,8 @@ window.PLAYBOOK = {
     "B平台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -14340,7 +14558,8 @@ window.PLAYBOOK = {
     "匪中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "匪家封中路下水烟（跳投）"
@@ -14403,7 +14622,8 @@ window.PLAYBOOK = {
     "匪中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -14464,7 +14684,8 @@ window.PLAYBOOK = {
     "黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -14525,7 +14746,8 @@ window.PLAYBOOK = {
     "A2/天堂"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "新版A厅口水下封天堂烟、烧包点火"
@@ -14588,7 +14810,8 @@ window.PLAYBOOK = {
     "A2/天堂"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "新版A厅口水下封天堂烟、烧石墙箱子火"
@@ -14652,7 +14875,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -14713,7 +14937,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "新黑屋道具"
@@ -14776,7 +15001,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋外封B连、警家通道烟（跳投）"
@@ -14842,7 +15068,8 @@ window.PLAYBOOK = {
     "后巷/警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋外封B连、警家通道烟（跳投）"
@@ -14905,7 +15132,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "黑屋外封B连、警家通道烟（跳投）"
@@ -14968,7 +15196,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -15029,7 +15258,8 @@ window.PLAYBOOK = {
     "A通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -15090,7 +15320,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -15151,7 +15382,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "楼梯水下封警家、B连烟（跳投）"
@@ -15214,7 +15446,8 @@ window.PLAYBOOK = {
     "B 连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "楼梯水下封警家、B连烟（跳投）"
@@ -15277,7 +15510,8 @@ window.PLAYBOOK = {
     "警A小/连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "楼梯烧中门火、封A连烟"
@@ -15340,7 +15574,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A区回防道具"
@@ -15406,7 +15641,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -15467,7 +15703,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -15528,7 +15765,8 @@ window.PLAYBOOK = {
     "山下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -15590,7 +15828,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "过点",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A区回防道具"
@@ -15667,7 +15906,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "过点",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -15737,7 +15977,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "过点",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -15798,7 +16039,8 @@ window.PLAYBOOK = {
     "A厅"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -15860,7 +16102,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -15922,7 +16165,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -15984,7 +16228,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -16048,7 +16293,8 @@ window.PLAYBOOK = {
     "A厅"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -16110,7 +16356,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "不白自己",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -16171,7 +16418,8 @@ window.PLAYBOOK = {
     "沙袋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "A厅口封警中烟、烧沙袋火"
@@ -16237,7 +16485,8 @@ window.PLAYBOOK = {
     "沙袋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -16301,7 +16550,8 @@ window.PLAYBOOK = {
     "管房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -16365,7 +16615,8 @@ window.PLAYBOOK = {
     "管房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -16429,7 +16680,8 @@ window.PLAYBOOK = {
     "管房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -16490,7 +16742,8 @@ window.PLAYBOOK = {
     "山下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -16551,7 +16804,8 @@ window.PLAYBOOK = {
     "沙袋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -16612,7 +16866,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "阳光房道具"
@@ -16678,7 +16933,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "阳光房道具"
@@ -16749,7 +17005,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "阳光房道具"
@@ -16812,7 +17069,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "阳光房道具"
@@ -16875,7 +17133,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -16936,7 +17195,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -17000,7 +17260,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "A厅口封警中烟、烧沙袋火"
@@ -17066,7 +17327,8 @@ window.PLAYBOOK = {
     "B二层"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -17127,7 +17389,8 @@ window.PLAYBOOK = {
     "叉车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "B连封叉车、A包隔断烟"
@@ -17190,7 +17453,8 @@ window.PLAYBOOK = {
     "叉车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -17251,7 +17515,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "B连封叉车、A包隔断烟"
@@ -17314,7 +17579,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "中路山下封B一层二层烟"
@@ -17377,7 +17643,8 @@ window.PLAYBOOK = {
     "B二层"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "中路山下封B一层二层烟"
@@ -17440,7 +17707,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -17501,7 +17769,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -17562,7 +17831,8 @@ window.PLAYBOOK = {
     "卡车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -17623,7 +17893,8 @@ window.PLAYBOOK = {
     "卡车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -17684,7 +17955,8 @@ window.PLAYBOOK = {
     "高速路"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -17755,7 +18027,8 @@ window.PLAYBOOK = {
     "叉车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -17826,7 +18099,8 @@ window.PLAYBOOK = {
     "山上"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -17888,7 +18162,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -17959,7 +18234,8 @@ window.PLAYBOOK = {
     "B二层"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -18033,7 +18309,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "阳光房道具"
@@ -18096,7 +18373,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -18587,7 +18865,9 @@ window.PLAYBOOK = {
     "沙地",
     "B 死点"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "pin_targets": {
     "B 死点": [
@@ -19015,7 +19295,9 @@ window.PLAYBOOK = {
     "警家",
     "沙地"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "pin_targets": {
     "沙地": [
@@ -19475,7 +19757,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -19596,7 +19879,8 @@ window.PLAYBOOK = {
     "鹅位/狙位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -19718,7 +20002,8 @@ window.PLAYBOOK = {
     "狗洞"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -19837,7 +20122,9 @@ window.PLAYBOOK = {
     "沙地",
     "B门"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "pin_targets": {
     "B门": [
@@ -19906,7 +20193,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "单向",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -19982,7 +20270,8 @@ window.PLAYBOOK = {
     "A小楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -20044,7 +20333,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -20106,7 +20396,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -20167,7 +20458,8 @@ window.PLAYBOOK = {
     "A大"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -20228,7 +20520,8 @@ window.PLAYBOOK = {
     "A大"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -20829,7 +21122,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -20887,7 +21181,9 @@ window.PLAYBOOK = {
     "中门",
     "警家"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "pin_targets": {
     "警家": [
@@ -20956,7 +21252,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -21504,7 +21801,8 @@ window.PLAYBOOK = {
     "A小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -21631,7 +21929,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "可混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -21695,7 +21994,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -21762,7 +22062,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -21823,7 +22124,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞烧死点、假门火"
@@ -21886,7 +22188,8 @@ window.PLAYBOOK = {
     "假门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞烧死点、假门火"
@@ -21949,7 +22252,8 @@ window.PLAYBOOK = {
     "白车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -22013,7 +22317,8 @@ window.PLAYBOOK = {
     "白车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -22077,7 +22382,8 @@ window.PLAYBOOK = {
     "白车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -22142,7 +22448,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "单向",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -22204,7 +22511,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "单向",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -22266,7 +22574,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "单向",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -22331,7 +22640,9 @@ window.PLAYBOOK = {
     "L位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -22395,7 +22706,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -22460,7 +22772,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "可混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -22930,7 +23243,9 @@ window.PLAYBOOK = {
     "叉箱",
     "中门"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "pin_targets": {
     "中门": [
@@ -22995,7 +23310,9 @@ window.PLAYBOOK = {
     "中门",
     "警家"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "pin_targets": {
     "警家": [
@@ -23063,7 +23380,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -23127,7 +23445,8 @@ window.PLAYBOOK = {
     "警A门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -23188,7 +23507,8 @@ window.PLAYBOOK = {
     "A小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -23249,7 +23569,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "A小封B门、狗洞烟"
@@ -23312,7 +23633,8 @@ window.PLAYBOOK = {
     "警A门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A小封B门、狗洞烟"
@@ -23375,7 +23697,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -23436,7 +23759,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -23500,7 +23824,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -23564,7 +23889,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -23626,7 +23952,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "假烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "A门油桶道具"
@@ -23689,7 +24016,8 @@ window.PLAYBOOK = {
     "叉箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "A门油桶道具"
@@ -23752,7 +24080,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "A门油桶道具"
@@ -23815,7 +24144,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A门油桶道具"
@@ -23878,7 +24208,8 @@ window.PLAYBOOK = {
     "A小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A门油桶道具"
@@ -23941,7 +24272,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A门油桶道具"
@@ -24005,7 +24337,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -24074,7 +24407,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -24137,7 +24471,8 @@ window.PLAYBOOK = {
    "tags": [
     "补烟",
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -24198,7 +24533,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞一点双封（跳投）"
@@ -24261,7 +24597,8 @@ window.PLAYBOOK = {
     "狗洞"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞一点双封（跳投）"
@@ -24325,7 +24662,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞外封B门瀑布烟、狗洞瀑布烟（蹲下跳投）"
@@ -24389,7 +24727,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞外封B门瀑布烟、狗洞瀑布烟（蹲下跳投）"
@@ -24452,7 +24791,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -24513,7 +24853,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -24574,7 +24915,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -24635,7 +24977,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞左侧封B门、狗洞烟（跳投）"
@@ -24698,7 +25041,8 @@ window.PLAYBOOK = {
     "狗洞"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B洞左侧封B门、狗洞烟（跳投）"
@@ -24761,7 +25105,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -24823,7 +25168,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -24885,7 +25231,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -24946,7 +25293,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25008,7 +25356,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -25069,7 +25418,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -25130,7 +25480,8 @@ window.PLAYBOOK = {
     "警家过点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -25191,7 +25542,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25267,7 +25619,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25338,7 +25691,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25404,7 +25758,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25475,7 +25830,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25546,7 +25902,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25617,7 +25974,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25683,7 +26041,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -25755,7 +26114,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -25817,7 +26177,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -25881,7 +26242,8 @@ window.PLAYBOOK = {
     "B门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -25943,7 +26305,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -26005,7 +26368,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -26067,7 +26431,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "挂门烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26133,7 +26498,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26199,7 +26565,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26261,7 +26628,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -26323,7 +26691,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "挂门烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26384,7 +26753,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26445,7 +26815,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26506,7 +26877,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26572,7 +26944,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26633,7 +27006,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26694,7 +27068,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -26755,7 +27130,8 @@ window.PLAYBOOK = {
     "A大"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -26819,7 +27195,8 @@ window.PLAYBOOK = {
     "A大"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -26880,7 +27257,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -26945,7 +27323,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -27006,7 +27385,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -27070,7 +27450,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -27131,7 +27512,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -27193,7 +27575,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -27254,7 +27637,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -27315,7 +27699,8 @@ window.PLAYBOOK = {
     "中门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -28004,7 +28389,8 @@ window.PLAYBOOK = {
     "阳台小坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -28068,7 +28454,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -28132,7 +28519,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -28193,7 +28581,9 @@ window.PLAYBOOK = {
     "二箱",
     "喷泉"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -28314,7 +28704,9 @@ window.PLAYBOOK = {
     "棺材",
     "黄墙"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -28371,7 +28763,9 @@ window.PLAYBOOK = {
    "spots": [
     "三箱"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -28429,7 +28823,9 @@ window.PLAYBOOK = {
     "沙袋",
     "香蕉道"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -28487,7 +28883,9 @@ window.PLAYBOOK = {
     "一箱",
     "黄墙"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -28544,7 +28942,9 @@ window.PLAYBOOK = {
    "spots": [
     "B 死点"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -28607,7 +29007,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "不白自己",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -28665,7 +29066,9 @@ window.PLAYBOOK = {
     "木板/车位",
     "匪口"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -28788,7 +29191,8 @@ window.PLAYBOOK = {
     "石板"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -28862,7 +29266,8 @@ window.PLAYBOOK = {
     "石板"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -28931,7 +29336,8 @@ window.PLAYBOOK = {
     "石板"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -28995,7 +29401,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -29117,7 +29524,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -29178,7 +29586,8 @@ window.PLAYBOOK = {
     "木板/车位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B喷泉封石板瀑布烟、烧草车火"
@@ -29243,7 +29652,8 @@ window.PLAYBOOK = {
     "二箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "回防B区道具"
@@ -29306,7 +29716,8 @@ window.PLAYBOOK = {
     "三箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "回防B区道具"
@@ -29369,7 +29780,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -29430,7 +29842,8 @@ window.PLAYBOOK = {
     "石板"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -29491,7 +29904,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -29555,7 +29969,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "回防火",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "警家烧一二三箱火"
@@ -29618,7 +30033,8 @@ window.PLAYBOOK = {
     "A1"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -29684,7 +30100,8 @@ window.PLAYBOOK = {
     "阳台小坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -29745,7 +30162,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -29809,7 +30227,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -29873,7 +30292,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -29938,7 +30358,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "回防火",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -30002,7 +30423,8 @@ window.PLAYBOOK = {
     "A 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -30063,7 +30485,8 @@ window.PLAYBOOK = {
     "A 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -30124,7 +30547,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -30430,7 +30854,9 @@ window.PLAYBOOK = {
     "草车",
     "匪口"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30488,7 +30914,9 @@ window.PLAYBOOK = {
     "拱门",
     "连接"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30546,7 +30974,9 @@ window.PLAYBOOK = {
     "棺材",
     "黄墙"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30604,7 +31034,9 @@ window.PLAYBOOK = {
     "教堂",
     "匪口"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30662,7 +31094,9 @@ window.PLAYBOOK = {
     "警家",
     "匪口"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30720,7 +31154,9 @@ window.PLAYBOOK = {
     "石板",
     "香蕉道"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30778,7 +31214,9 @@ window.PLAYBOOK = {
     "书房",
     "连接"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30836,7 +31274,9 @@ window.PLAYBOOK = {
     "小凹槽",
     "T字连接"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -30898,7 +31338,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "A区补黄墙烟"
@@ -30962,7 +31403,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31024,7 +31466,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31086,7 +31529,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31148,7 +31592,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31211,7 +31656,8 @@ window.PLAYBOOK = {
     "匪口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31273,7 +31719,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B喷泉封石板瀑布烟、烧草车火"
@@ -31340,7 +31787,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31401,7 +31849,8 @@ window.PLAYBOOK = {
     "黄墙"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31463,7 +31912,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "回防B区道具"
@@ -31527,7 +31977,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -31589,7 +32040,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -31650,7 +32102,8 @@ window.PLAYBOOK = {
     "黄墙"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31712,7 +32165,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -31796,7 +32250,8 @@ window.PLAYBOOK = {
     "香蕉道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -31858,7 +32313,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "回防烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "连接信箱大坑隔断烟"
@@ -31924,7 +32380,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -31988,7 +32445,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -32052,7 +32510,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -32116,7 +32575,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -32362,7 +32822,8 @@ window.PLAYBOOK = {
     "A二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -32544,7 +33005,9 @@ window.PLAYBOOK = {
     "侧道",
     "A二楼"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -32606,7 +33069,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -32667,7 +33131,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -32728,7 +33193,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -32789,7 +33255,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -32853,7 +33320,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板上扔警家、棺材、死点烟火雷"
@@ -32912,7 +33380,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -33095,7 +33564,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -33277,7 +33747,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -33341,7 +33812,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -33405,7 +33877,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -33468,7 +33941,8 @@ window.PLAYBOOK = {
     "阳台小坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -33533,7 +34007,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "中路烧马棚上、马棚火"
@@ -33605,7 +34080,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "中路烧马棚上、马棚火"
@@ -33668,7 +34144,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "二楼烧大坑火"
@@ -33734,7 +34211,8 @@ window.PLAYBOOK = {
     "大坑"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -33800,7 +34278,8 @@ window.PLAYBOOK = {
     "凹槽"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -33861,7 +34340,8 @@ window.PLAYBOOK = {
     "一箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "教堂守包火（跳投）"
@@ -33928,7 +34408,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "守包",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -33992,7 +34473,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "教堂守包火（跳投）"
@@ -34058,7 +34540,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "教堂新道具"
@@ -34121,7 +34604,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "教堂新道具"
@@ -34186,7 +34670,8 @@ window.PLAYBOOK = {
     "台下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -34250,7 +34735,8 @@ window.PLAYBOOK = {
     "一箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "木板烧一箱后、二箱上、二箱后火"
@@ -34315,7 +34801,8 @@ window.PLAYBOOK = {
     "二箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "木板烧一箱后、二箱上、二箱后火"
@@ -34380,7 +34867,8 @@ window.PLAYBOOK = {
     "二箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -34443,7 +34931,8 @@ window.PLAYBOOK = {
     "二箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -34504,7 +34993,8 @@ window.PLAYBOOK = {
     "三箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -34565,7 +35055,8 @@ window.PLAYBOOK = {
     "三箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -34626,7 +35117,8 @@ window.PLAYBOOK = {
     "三箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -34690,7 +35182,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板上扔警家、棺材、死点烟火雷"
@@ -34753,7 +35246,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板上扔警家、棺材、死点烟火雷"
@@ -34816,7 +35310,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板上扔警家、棺材、死点烟火雷"
@@ -34879,7 +35374,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -34940,7 +35436,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -35001,7 +35498,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -35062,7 +35560,8 @@ window.PLAYBOOK = {
     "B 死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -35123,7 +35622,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -35184,7 +35684,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板后烧棺材、警家火（跳投）"
@@ -35247,7 +35748,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板后烧棺材、警家火（跳投）"
@@ -35313,7 +35815,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -35382,7 +35885,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "守包",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -35443,7 +35947,8 @@ window.PLAYBOOK = {
     "三箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "警家烧一二三箱火"
@@ -35506,7 +36011,8 @@ window.PLAYBOOK = {
     "A二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -36180,7 +36686,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -36302,7 +36809,8 @@ window.PLAYBOOK = {
     "书房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "VIP下一点五封烟"
@@ -36368,7 +36876,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "VIP下一点五封烟"
@@ -36431,7 +36940,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "VIP下一点五封烟"
@@ -36494,7 +37004,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "VIP下一点五封烟"
@@ -36557,7 +37068,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "VIP下一点五封烟"
@@ -36620,7 +37132,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -36682,7 +37195,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -36744,7 +37258,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -36808,7 +37323,8 @@ window.PLAYBOOK = {
     "A1"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "下水道上一点六封烟"
@@ -36874,7 +37390,8 @@ window.PLAYBOOK = {
     "书房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "下水道上一点六封烟"
@@ -36937,7 +37454,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "下水道上一点六封烟"
@@ -37000,7 +37518,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "下水道上一点六封烟"
@@ -37063,7 +37582,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "下水道上一点六封烟"
@@ -37126,7 +37646,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "下水道上一点六封烟"
@@ -37189,7 +37710,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -37250,7 +37772,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -37314,7 +37837,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -37375,7 +37899,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -37439,7 +37964,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -37500,7 +38026,8 @@ window.PLAYBOOK = {
     "草车"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -37561,7 +38088,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -37623,7 +38151,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -37685,7 +38214,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -37746,7 +38276,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "木板封棺材烟"
@@ -37809,7 +38340,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -37871,7 +38403,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -37933,7 +38466,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "修脚",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -37994,7 +38528,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板上扔警家、棺材、死点烟火雷"
@@ -38058,7 +38593,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板上扔警家、棺材、死点烟火雷"
@@ -38122,7 +38658,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38183,7 +38720,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38244,7 +38782,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38305,7 +38844,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板后封警家烟、棺材烟"
@@ -38368,7 +38908,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38429,7 +38970,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38490,7 +39032,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "石板后封警家烟、棺材烟"
@@ -38553,7 +39096,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38614,7 +39158,8 @@ window.PLAYBOOK = {
     "香蕉道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38675,7 +39220,8 @@ window.PLAYBOOK = {
     "香蕉道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38736,7 +39282,8 @@ window.PLAYBOOK = {
     "香蕉道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -38800,7 +39347,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "连接封拱门烟、连接隔断烟（跳投）"
@@ -38863,7 +39411,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "连接封拱门烟、连接隔断烟（跳投）"
@@ -38926,7 +39475,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -38990,7 +39540,8 @@ window.PLAYBOOK = {
     "连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -39054,7 +39605,8 @@ window.PLAYBOOK = {
     "棺材"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -39119,7 +39671,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "假烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "香蕉道树位fake封连接烟"
@@ -39183,7 +39736,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "假烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "香蕉道树位fake封连接烟"
@@ -39247,7 +39801,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -39310,7 +39865,8 @@ window.PLAYBOOK = {
     "死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "拱门、跳台烧警亭死点火（跳投）"
@@ -39375,7 +39931,8 @@ window.PLAYBOOK = {
     "死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "拱门、跳台烧警亭死点火（跳投）"
@@ -39498,7 +40055,9 @@ window.PLAYBOOK = {
     "拱门",
     "下水道"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -39620,7 +40179,9 @@ window.PLAYBOOK = {
     "垃圾桶",
     "长箱"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -39678,7 +40239,9 @@ window.PLAYBOOK = {
     "跳台楼梯",
     "拱门"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -39736,7 +40299,9 @@ window.PLAYBOOK = {
     "VIP",
     "下水道"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -39794,7 +40359,9 @@ window.PLAYBOOK = {
     "B 包点",
     "B 小"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -39852,7 +40419,9 @@ window.PLAYBOOK = {
     "外围",
     "B 小"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -39912,7 +40481,8 @@ window.PLAYBOOK = {
     "VIP"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -39970,7 +40540,9 @@ window.PLAYBOOK = {
     "跳台楼梯",
     "拱门"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -40033,7 +40605,8 @@ window.PLAYBOOK = {
     "死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -40094,7 +40667,8 @@ window.PLAYBOOK = {
     "L 位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -40155,7 +40729,9 @@ window.PLAYBOOK = {
     "警家",
     "中远匪口"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -40213,7 +40789,9 @@ window.PLAYBOOK = {
     "警亭",
     "A 二楼 (宫殿)"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -40276,7 +40854,8 @@ window.PLAYBOOK = {
     "单向",
     "瀑布",
     "过点",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -40337,7 +40916,8 @@ window.PLAYBOOK = {
     "A 二楼 (宫殿)"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -40398,7 +40978,8 @@ window.PLAYBOOK = {
     "A 二楼 (宫殿)"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -40460,7 +41041,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -40522,7 +41104,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "拆包",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -40584,7 +41167,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -40645,7 +41229,8 @@ window.PLAYBOOK = {
     "A 二楼 (宫殿)"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -40829,7 +41414,9 @@ window.PLAYBOOK = {
     "沙袋",
     "中路"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -41012,7 +41599,9 @@ window.PLAYBOOK = {
     "B 二楼",
     "二楼包位"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -41073,7 +41662,8 @@ window.PLAYBOOK = {
     "B 小包位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -41131,7 +41721,9 @@ window.PLAYBOOK = {
     "匪家",
     "A1/A 门"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "sets": [
     "A包爆弹三件套"
    ],
@@ -41191,7 +41783,9 @@ window.PLAYBOOK = {
    "spots": [
     "B 二楼"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "pin_targets": {
     "B 二楼": [
@@ -41388,7 +41982,8 @@ window.PLAYBOOK = {
     "三明治"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A1封连接烟、烧跳台三明治火"
@@ -41579,7 +42174,9 @@ window.PLAYBOOK = {
     "A1/A 门",
     "跳台"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -41640,7 +42237,8 @@ window.PLAYBOOK = {
     "A 楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -41704,7 +42302,8 @@ window.PLAYBOOK = {
     "A 楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -41770,7 +42369,8 @@ window.PLAYBOOK = {
     "三明治"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -41831,7 +42431,8 @@ window.PLAYBOOK = {
     "二楼包位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -41892,7 +42493,8 @@ window.PLAYBOOK = {
     "A 楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -41956,7 +42558,8 @@ window.PLAYBOOK = {
     "短箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -42022,7 +42625,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42083,7 +42687,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42144,7 +42749,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42205,7 +42811,8 @@ window.PLAYBOOK = {
     "B 小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42266,7 +42873,8 @@ window.PLAYBOOK = {
     "B 小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42330,7 +42938,8 @@ window.PLAYBOOK = {
     "B 小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42398,7 +43007,8 @@ window.PLAYBOOK = {
    "tags": [
     "盲丢",
     "双烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42464,7 +43074,8 @@ window.PLAYBOOK = {
     "B 二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -42525,7 +43136,8 @@ window.PLAYBOOK = {
     "小黑屋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -42591,7 +43203,8 @@ window.PLAYBOOK = {
     "A 楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -42652,7 +43265,8 @@ window.PLAYBOOK = {
     "长箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -42713,7 +43327,8 @@ window.PLAYBOOK = {
     "长箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -42774,7 +43389,8 @@ window.PLAYBOOK = {
     "超市窗口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "白车封烧超市窗口烟火（站立扔）"
@@ -42838,7 +43454,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "防混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "防混连接、跳台烟、三明治火"
@@ -43598,7 +44215,9 @@ window.PLAYBOOK = {
     "匪家",
     "中远匪口"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "sets": [
     "匪家一点多用"
    ],
@@ -44048,7 +44667,9 @@ window.PLAYBOOK = {
     "匪家",
     "拱门"
    ],
-   "tags": [],
+   "tags": [
+    "中路"
+   ],
    "sets": [
     "匪家一点多用"
    ],
@@ -44109,7 +44730,9 @@ window.PLAYBOOK = {
     "匪家",
     "跳台下"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "sets": [
     "匪家一点多用"
    ],
@@ -44170,7 +44793,9 @@ window.PLAYBOOK = {
     "匪家",
     "B 小"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "sets": [
     "匪家一点多用"
    ],
@@ -44231,7 +44856,9 @@ window.PLAYBOOK = {
     "中远匪口",
     "跳台下"
    ],
-   "tags": [],
+   "tags": [
+    "A区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -44289,7 +44916,9 @@ window.PLAYBOOK = {
     "沙袋",
     "B 连接"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -44346,7 +44975,9 @@ window.PLAYBOOK = {
    "spots": [
     "B 二楼"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -44403,7 +45034,9 @@ window.PLAYBOOK = {
    "spots": [
     "B 二楼"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -44461,7 +45094,9 @@ window.PLAYBOOK = {
     "B 二楼",
     "B 连接"
    ],
-   "tags": [],
+   "tags": [
+    "B区"
+   ],
    "related": [],
    "source": {
     "kind": "self",
@@ -44523,7 +45158,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -44588,7 +45224,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A1口封跳台、连接瀑布烟"
@@ -44655,7 +45292,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A1口封跳台、连接瀑布烟"
@@ -44721,7 +45359,8 @@ window.PLAYBOOK = {
     "连接口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -44783,7 +45422,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -44848,7 +45488,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -44912,7 +45553,8 @@ window.PLAYBOOK = {
     "连接口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A1封连接烟、烧跳台三明治火"
@@ -44979,7 +45621,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "防混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A1里封连接防混烟、跳台烟"
@@ -45043,7 +45686,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "防混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A1里封连接防混烟、跳台烟"
@@ -45106,7 +45750,8 @@ window.PLAYBOOK = {
     "B 小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45167,7 +45812,8 @@ window.PLAYBOOK = {
     "B 小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45228,7 +45874,8 @@ window.PLAYBOOK = {
     "超市窗口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45292,7 +45939,8 @@ window.PLAYBOOK = {
     "超市门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45358,7 +46006,8 @@ window.PLAYBOOK = {
     "超市门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45427,7 +46076,8 @@ window.PLAYBOOK = {
     "超市窗口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45488,7 +46138,8 @@ window.PLAYBOOK = {
     "超市窗口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45549,7 +46200,8 @@ window.PLAYBOOK = {
     "VIP"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45611,7 +46263,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45676,7 +46329,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45741,7 +46395,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45806,7 +46461,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45868,7 +46524,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -45929,7 +46586,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -45991,7 +46649,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "假烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "中路fake跳台、连接烟（跳投）"
@@ -46058,7 +46717,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "假烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "中路fake跳台、连接烟（跳投）"
@@ -46125,7 +46785,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -46188,7 +46849,8 @@ window.PLAYBOOK = {
     "警亭"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -46250,7 +46912,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -46314,7 +46977,8 @@ window.PLAYBOOK = {
     "B 小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -46376,7 +47040,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "防双驾",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -46437,7 +47102,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -46498,7 +47164,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -46560,7 +47227,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家A1封不外溢跳台、连接瀑布烟（跳投）"
@@ -46629,7 +47297,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家A1封不外溢跳台、连接瀑布烟（跳投）"
@@ -46698,7 +47367,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家一点双用快速跳台烟、连接烟"
@@ -46762,7 +47432,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家一点双用快速跳台烟、连接烟"
@@ -46825,7 +47496,8 @@ window.PLAYBOOK = {
     "跳台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家二楼口封跳台、连接烟（跳投）"
@@ -46891,7 +47563,8 @@ window.PLAYBOOK = {
     "连接口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家二楼口封跳台、连接烟（跳投）"
@@ -46957,7 +47630,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -47019,7 +47693,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -47092,7 +47767,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家封快速跳台、连接烟"
@@ -47156,7 +47832,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家封快速跳台、连接烟"
@@ -47219,7 +47896,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -47281,7 +47959,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家扔跳台、连接快烟"
@@ -47344,7 +48023,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -47405,7 +48085,8 @@ window.PLAYBOOK = {
     "警家"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -47466,7 +48147,8 @@ window.PLAYBOOK = {
     "VIP"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -47527,7 +48209,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -47589,7 +48272,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -47650,7 +48334,8 @@ window.PLAYBOOK = {
     "超市窗口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -47711,7 +48396,8 @@ window.PLAYBOOK = {
     "拱门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -47773,7 +48459,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -47835,7 +48522,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -47896,7 +48584,8 @@ window.PLAYBOOK = {
     "超市窗口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "白车封烧超市窗口烟火（站立扔）"
@@ -47960,7 +48649,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "防混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "防混连接、跳台烟、三明治火"
@@ -48024,7 +48714,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "防混",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "防混连接、跳台烟、三明治火"
@@ -48087,7 +48778,8 @@ window.PLAYBOOK = {
     "死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -48149,7 +48841,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -48214,7 +48907,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48278,7 +48972,8 @@ window.PLAYBOOK = {
     "三箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48339,7 +49034,8 @@ window.PLAYBOOK = {
     "铁门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48400,7 +49096,8 @@ window.PLAYBOOK = {
     "死点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -48461,7 +49158,8 @@ window.PLAYBOOK = {
     "铁门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48522,7 +49220,8 @@ window.PLAYBOOK = {
     "铁门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48583,7 +49282,8 @@ window.PLAYBOOK = {
     "铁门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48644,7 +49344,8 @@ window.PLAYBOOK = {
     "铁门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48706,7 +49407,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48769,7 +49471,8 @@ window.PLAYBOOK = {
    "tags": [
     "瀑布",
     "回防烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48834,7 +49537,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "回防烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48899,7 +49603,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -48961,7 +49666,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49023,7 +49729,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49084,7 +49791,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49145,7 +49853,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49208,7 +49917,8 @@ window.PLAYBOOK = {
    "tags": [
     "满烧",
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49269,7 +49979,8 @@ window.PLAYBOOK = {
     "黄房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49333,7 +50044,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49394,7 +50106,8 @@ window.PLAYBOOK = {
     "黄房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49460,7 +50173,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "死管封三楼烟、烧三楼火（跳投）"
@@ -49523,7 +50237,8 @@ window.PLAYBOOK = {
     "黄房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49587,7 +50302,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
@@ -49650,7 +50366,8 @@ window.PLAYBOOK = {
     "黄房"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
@@ -49714,7 +50431,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -49775,7 +50493,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -49836,7 +50555,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -49897,7 +50617,8 @@ window.PLAYBOOK = {
     "红箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -49958,7 +50679,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50019,7 +50741,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50084,7 +50807,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50145,7 +50869,8 @@ window.PLAYBOOK = {
     "管道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50207,7 +50932,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50269,7 +50995,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出口封三楼外瀑布烟（跳投）"
@@ -50333,7 +51060,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50395,7 +51123,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50457,7 +51186,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家快速封三楼烟（跑跳投）"
@@ -50527,7 +51257,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50594,7 +51325,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50660,7 +51392,8 @@ window.PLAYBOOK = {
     "更衣室"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50722,7 +51455,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50783,7 +51517,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50850,7 +51585,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50911,7 +51647,8 @@ window.PLAYBOOK = {
     "三箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -50973,7 +51710,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "外场封正门瀑布烟（站立扔）"
@@ -51037,7 +51775,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51099,7 +51838,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51160,7 +51900,8 @@ window.PLAYBOOK = {
     "红房/大仓"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51222,7 +51963,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "死管封三楼烟、烧三楼火（跳投）"
@@ -51286,7 +52028,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51350,7 +52093,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51414,7 +52158,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
@@ -51480,7 +52225,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51541,7 +52287,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
@@ -51609,7 +52356,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51670,7 +52418,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51731,7 +52480,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51792,7 +52542,8 @@ window.PLAYBOOK = {
     "红房/大仓"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51853,7 +52604,8 @@ window.PLAYBOOK = {
     "红房/大仓"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51914,7 +52666,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -51975,7 +52728,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -52036,7 +52790,8 @@ window.PLAYBOOK = {
     "三楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪二楼封正门烟、三楼烟"
@@ -52102,7 +52857,8 @@ window.PLAYBOOK = {
     "正门"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪二楼封正门烟、三楼烟"
@@ -52168,7 +52924,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -52228,7 +52985,8 @@ window.PLAYBOOK = {
     "下水道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -52290,7 +53048,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -52354,7 +53113,8 @@ window.PLAYBOOK = {
     "工地"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -52415,7 +53175,8 @@ window.PLAYBOOK = {
     "石头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A大树位、石头火"
@@ -52478,7 +53239,8 @@ window.PLAYBOOK = {
     "树位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -52542,7 +53304,8 @@ window.PLAYBOOK = {
     "石头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -52606,7 +53369,8 @@ window.PLAYBOOK = {
     "卡车头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -52671,7 +53435,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "阻碍下包火",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -52732,7 +53497,8 @@ window.PLAYBOOK = {
     "长管"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -52796,7 +53562,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "一层回防烟火"
@@ -52859,7 +53626,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -52922,7 +53690,8 @@ window.PLAYBOOK = {
     "B外/长廊"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -52984,7 +53753,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "A包点补长管和工地沙包烟"
@@ -53048,7 +53818,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "A包点补长管和工地沙包烟"
@@ -53111,7 +53882,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "一层回防烟火"
@@ -53174,7 +53946,8 @@ window.PLAYBOOK = {
     "长管"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "一层回防烟火"
@@ -53237,7 +54010,8 @@ window.PLAYBOOK = {
     "长管"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53301,7 +54075,8 @@ window.PLAYBOOK = {
     "A大"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "垃圾桶下封A大（站立扔）、A大厕所门（跳投）"
@@ -53364,7 +54139,8 @@ window.PLAYBOOK = {
     "A大厕所"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "垃圾桶下封A大（站立扔）、A大厕所门（跳投）"
@@ -53427,7 +54203,8 @@ window.PLAYBOOK = {
     "长管"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53488,7 +54265,8 @@ window.PLAYBOOK = {
     "匪口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -53549,7 +54327,8 @@ window.PLAYBOOK = {
     "游乐园"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -53610,7 +54389,8 @@ window.PLAYBOOK = {
     "长管"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53672,7 +54452,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53734,7 +54515,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53796,7 +54578,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53858,7 +54641,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53920,7 +54704,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -53981,7 +54766,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -54046,7 +54832,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -54107,7 +54894,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -54168,7 +54956,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -54230,7 +55019,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -54288,7 +55078,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -54349,7 +55140,8 @@ window.PLAYBOOK = {
     "包点阳面"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -54410,7 +55202,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -54471,7 +55264,8 @@ window.PLAYBOOK = {
     "卡车头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -54535,7 +55329,8 @@ window.PLAYBOOK = {
     "树位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A大树位、石头火"
@@ -54598,7 +55393,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -54659,7 +55455,8 @@ window.PLAYBOOK = {
     "卡车头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A大近点封垃圾桶烟、烧车头火（站立扔）"
@@ -54722,7 +55519,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -54783,7 +55581,8 @@ window.PLAYBOOK = {
     "工地"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B区守包火"
@@ -54846,7 +55645,8 @@ window.PLAYBOOK = {
     "长管外"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B区守包火"
@@ -54909,7 +55709,8 @@ window.PLAYBOOK = {
     "卡车头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所长椅扔垃圾桶烟、烧车头火（蹲下跳投）"
@@ -54972,7 +55773,8 @@ window.PLAYBOOK = {
     "卡车头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -55033,7 +55835,8 @@ window.PLAYBOOK = {
     "卡车尾"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所门扔垃圾桶烟、烧车头后火（跳投）"
@@ -55096,7 +55899,8 @@ window.PLAYBOOK = {
     "ABC墓地"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -55160,7 +55964,8 @@ window.PLAYBOOK = {
     "石柱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -55221,7 +56026,8 @@ window.PLAYBOOK = {
     "油桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -55282,7 +56088,8 @@ window.PLAYBOOK = {
     "沙袋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "长管封沙袋烟、烧沙袋火（跳投）"
@@ -55348,7 +56155,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -55409,7 +56217,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -55470,7 +56279,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -55531,7 +56341,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -55592,7 +56403,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -55653,7 +56465,8 @@ window.PLAYBOOK = {
     "银行"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -55714,7 +56527,8 @@ window.PLAYBOOK = {
     "银行"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A大拐角封银行、垃圾桶烟（站立扔）"
@@ -55777,7 +56591,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A大拐角封银行、垃圾桶烟（站立扔）"
@@ -55840,7 +56655,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A大近点封垃圾桶烟、烧车头火（站立扔）"
@@ -55906,7 +56722,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -55967,7 +56784,8 @@ window.PLAYBOOK = {
     "下水道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -56031,7 +56849,8 @@ window.PLAYBOOK = {
     "ABC墓地"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -56092,7 +56911,8 @@ window.PLAYBOOK = {
     "下水道口"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -56157,7 +56977,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -56218,7 +57039,8 @@ window.PLAYBOOK = {
     "厕所"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -56280,7 +57102,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -56342,7 +57165,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -56403,7 +57227,8 @@ window.PLAYBOOK = {
     "长管"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -56464,7 +57289,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所外封A包一线烟"
@@ -56530,7 +57356,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所外封A包一线烟"
@@ -56593,7 +57420,8 @@ window.PLAYBOOK = {
     "卡车头"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所外封A包一线烟"
@@ -56656,7 +57484,8 @@ window.PLAYBOOK = {
     "银行"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所外封A包一线烟"
@@ -56719,7 +57548,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所长椅扔垃圾桶烟、烧车头火（蹲下跳投）"
@@ -56787,7 +57617,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -56848,7 +57679,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所长椅扔垃圾桶烟、烧车头火（蹲下跳投）"
@@ -56911,7 +57743,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "厕所门扔垃圾桶烟、烧车头后火（跳投）"
@@ -56974,7 +57807,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "工地封垃圾桶、银行烟（无声跳投）"
@@ -57037,7 +57871,8 @@ window.PLAYBOOK = {
     "银行"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "工地封垃圾桶、银行烟（无声跳投）"
@@ -57100,7 +57935,8 @@ window.PLAYBOOK = {
     "ABC墓地"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -57161,7 +57997,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -57222,7 +58059,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -57283,7 +58121,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -57344,7 +58183,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "树位、气球封垃圾桶、银行烟"
@@ -57407,7 +58247,8 @@ window.PLAYBOOK = {
     "垃圾桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -57471,7 +58312,8 @@ window.PLAYBOOK = {
     "银行"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "树位、气球封垃圾桶、银行烟"
@@ -57534,7 +58376,8 @@ window.PLAYBOOK = {
     "银行"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -57599,7 +58442,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "防侦查",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -57663,7 +58507,8 @@ window.PLAYBOOK = {
     "厕所"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -57727,7 +58572,8 @@ window.PLAYBOOK = {
     "厕所"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -57788,7 +58634,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -57849,7 +58696,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -57910,7 +58758,8 @@ window.PLAYBOOK = {
     "ABC墓地"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -57971,7 +58820,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58032,7 +58882,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58096,7 +58947,8 @@ window.PLAYBOOK = {
     "油桶"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58160,7 +59012,8 @@ window.PLAYBOOK = {
     "B二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58221,7 +59074,8 @@ window.PLAYBOOK = {
     "沙袋"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "长管封沙袋烟、烧沙袋火（跳投）"
@@ -58284,7 +59138,8 @@ window.PLAYBOOK = {
     "长管"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58345,7 +59200,8 @@ window.PLAYBOOK = {
     "匪二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -58406,7 +59262,8 @@ window.PLAYBOOK = {
     "匪二楼"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -58467,7 +59324,8 @@ window.PLAYBOOK = {
     "B 包点（内场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58528,7 +59386,8 @@ window.PLAYBOOK = {
     "三道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58589,7 +59448,8 @@ window.PLAYBOOK = {
     "匪口白箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -58650,7 +59510,8 @@ window.PLAYBOOK = {
     "红楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -58711,7 +59572,8 @@ window.PLAYBOOK = {
     "匪口白箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -58772,7 +59634,8 @@ window.PLAYBOOK = {
     "匪口白箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -58837,7 +59700,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）"
@@ -58897,7 +59761,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -58955,7 +59820,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59017,7 +59883,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59076,7 +59943,8 @@ window.PLAYBOOK = {
    "tags": [
     "瞬爆",
     "反清",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59137,7 +60005,8 @@ window.PLAYBOOK = {
     "B 包点（内场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -59201,7 +60070,8 @@ window.PLAYBOOK = {
     "后三道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）/主播版"
@@ -59267,7 +60137,8 @@ window.PLAYBOOK = {
     "B 包点（内场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -59330,7 +60201,8 @@ window.PLAYBOOK = {
     "后三道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B二楼烧二道、三道后火和二道中火"
@@ -59393,7 +60265,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B二楼烧二道、三道后火和二道中火"
@@ -59452,7 +60325,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -59513,7 +60387,8 @@ window.PLAYBOOK = {
     "A 包点（外场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59574,7 +60449,8 @@ window.PLAYBOOK = {
     "包车尾"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59638,7 +60514,8 @@ window.PLAYBOOK = {
     "老三楼下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪中封警中烟（左右键跳投）、烧包点三楼下火（跳投）"
@@ -59701,7 +60578,8 @@ window.PLAYBOOK = {
     "奥拉夫位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -59762,7 +60640,8 @@ window.PLAYBOOK = {
     "电箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59823,7 +60702,8 @@ window.PLAYBOOK = {
     "电箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59884,7 +60764,8 @@ window.PLAYBOOK = {
     "红楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -59950,7 +60831,8 @@ window.PLAYBOOK = {
     "电箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -60014,7 +60896,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -60075,7 +60958,8 @@ window.PLAYBOOK = {
     "A 包点（外场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -60136,7 +61020,8 @@ window.PLAYBOOK = {
     "包车尾"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -60197,7 +61082,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "红楼梯封五道门烟、烧新箱火"
@@ -60263,7 +61149,8 @@ window.PLAYBOOK = {
     "A 包点（外场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "老三楼下守包火（前跳投）"
@@ -60326,7 +61213,8 @@ window.PLAYBOOK = {
     "A 包点（外场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "老三楼下守包火（前跳投）"
@@ -60389,7 +61277,8 @@ window.PLAYBOOK = {
     "包车尾"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "老三楼下守包火（前跳投）"
@@ -60452,7 +61341,8 @@ window.PLAYBOOK = {
     "B 包点（内场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -60513,7 +61403,8 @@ window.PLAYBOOK = {
     "B 包点（内场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -60576,7 +61467,8 @@ window.PLAYBOOK = {
     "B2高台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -60639,7 +61531,8 @@ window.PLAYBOOK = {
     "老三楼下"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -60700,7 +61593,8 @@ window.PLAYBOOK = {
     "三道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）/主播版"
@@ -60766,7 +61660,8 @@ window.PLAYBOOK = {
     "二道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）/主播版"
@@ -60832,7 +61727,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -60896,7 +61792,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -60957,7 +61854,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -61021,7 +61919,8 @@ window.PLAYBOOK = {
     "B2高台"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -61083,7 +61982,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -61141,7 +62041,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -61198,7 +62099,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -61259,7 +62161,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -61320,7 +62223,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -61381,7 +62285,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -61442,7 +62347,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "匪中封警中烟（左右键跳投）、烧包点三楼下火（跳投）"
@@ -61505,7 +62411,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -61571,7 +62478,9 @@ window.PLAYBOOK = {
     "B 包点（内场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -61635,7 +62544,8 @@ window.PLAYBOOK = {
     "A 包点（外场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -61697,7 +62607,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -61761,7 +62672,8 @@ window.PLAYBOOK = {
     "红楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -61822,7 +62734,8 @@ window.PLAYBOOK = {
     "绿通"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -61883,7 +62796,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -61946,7 +62860,8 @@ window.PLAYBOOK = {
     "六道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -62009,7 +62924,8 @@ window.PLAYBOOK = {
     "六道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出生位快烟/三号出生位"
@@ -62072,7 +62988,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出生位快烟/三号出生位"
@@ -62135,7 +63052,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -62196,7 +63114,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "匪家出生位快烟/三号出生位"
@@ -62261,7 +63180,8 @@ window.PLAYBOOK = {
     "六道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出生位快烟/二号出生位"
@@ -62324,7 +63244,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出生位快烟/二号出生位"
@@ -62387,7 +63308,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -62448,7 +63370,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "匪家出生位快烟/二号出生位"
@@ -62513,7 +63436,8 @@ window.PLAYBOOK = {
     "六道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出生位快烟/四号出生位"
@@ -62576,7 +63500,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "匪家出生位快烟/四号出生位"
@@ -62639,7 +63564,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [
     "匪家出生位快烟/四号出生位"
@@ -62704,7 +63630,8 @@ window.PLAYBOOK = {
     "六道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -62769,7 +63696,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -62830,7 +63758,8 @@ window.PLAYBOOK = {
     "六道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -62896,7 +63825,9 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -62957,7 +63888,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -63018,7 +63950,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -63079,7 +64012,8 @@ window.PLAYBOOK = {
     "五道"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "红楼梯封五道门烟、烧新箱火"
@@ -63145,7 +64079,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -63207,7 +64142,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "拆包",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -63269,7 +64205,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "拆包",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -63330,7 +64267,8 @@ window.PLAYBOOK = {
     "A 包点（外场）"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -63391,7 +64329,8 @@ window.PLAYBOOK = {
     "警中"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -63453,7 +64392,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "快速",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -63514,7 +64454,8 @@ window.PLAYBOOK = {
     "电箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -63579,7 +64520,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瞬爆",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -63640,7 +64582,8 @@ window.PLAYBOOK = {
     "中厅"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -63701,7 +64644,8 @@ window.PLAYBOOK = {
     "红箱"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "狙击位回防烟火"
@@ -63764,7 +64708,8 @@ window.PLAYBOOK = {
     "中厅"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "中路"
    ],
    "sets": [],
    "related": [],
@@ -63825,7 +64770,8 @@ window.PLAYBOOK = {
     "B 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -63885,7 +64831,8 @@ window.PLAYBOOK = {
     "A小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -63946,7 +64893,8 @@ window.PLAYBOOK = {
     "大坡"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "狙击位回防烟火"
@@ -64009,7 +64957,8 @@ window.PLAYBOOK = {
     "大坡"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -64070,7 +65019,8 @@ window.PLAYBOOK = {
     "下层B楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -64132,7 +65082,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "满烧",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -64193,7 +65144,8 @@ window.PLAYBOOK = {
     "下层B楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -64257,7 +65209,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A包点一线烟（跳投）"
@@ -64322,7 +65275,8 @@ window.PLAYBOOK = {
     "大坡"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -64387,7 +65341,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A坡沙袋一点多封"
@@ -64454,7 +65409,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "瀑布",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A坡沙袋一点多封"
@@ -64520,7 +65476,8 @@ window.PLAYBOOK = {
     "A 包点"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A坡沙袋一点多封"
@@ -64586,7 +65543,8 @@ window.PLAYBOOK = {
     "狙位"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [
     "A坡沙袋一点多封"
@@ -64652,7 +65610,8 @@ window.PLAYBOOK = {
     "下层B楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [
     "B下封一线烟"
@@ -64715,7 +65674,8 @@ window.PLAYBOOK = {
     "下层B楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -64776,7 +65736,8 @@ window.PLAYBOOK = {
     "下层B楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -64837,7 +65798,8 @@ window.PLAYBOOK = {
     "下层B楼梯"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],
@@ -64898,7 +65860,8 @@ window.PLAYBOOK = {
     "A连接"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -64959,7 +65922,8 @@ window.PLAYBOOK = {
     "A小"
    ],
    "tags": [
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "A区"
    ],
    "sets": [],
    "related": [],
@@ -65021,7 +65985,8 @@ window.PLAYBOOK = {
    ],
    "tags": [
     "补烟",
-    "Ste7en卡卡"
+    "Ste7en卡卡",
+    "B区"
    ],
    "sets": [],
    "related": [],

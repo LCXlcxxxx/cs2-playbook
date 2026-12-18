@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B1, 长管]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [一层回防烟火]
 related: []
 source:

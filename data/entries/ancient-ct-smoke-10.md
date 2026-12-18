@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [底线, 小黑屋]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [底线回防烟]
 related: []
 source:

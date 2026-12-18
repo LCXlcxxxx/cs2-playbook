@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [中远匪口, VIP]
-tags: [补烟, Ste7en卡卡]
+tags: [补烟, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

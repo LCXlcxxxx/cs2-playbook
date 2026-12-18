@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B连接, A 包点]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [B连封叉车、A包隔断烟]
 related: []
 source:

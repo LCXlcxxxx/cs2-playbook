@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家长廊, 棺材]
-tags: [瞬爆, 不白自己, Ste7en卡卡]
+tags: [瞬爆, 不白自己, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

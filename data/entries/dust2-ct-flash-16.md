@@ -14,7 +14,7 @@ difficulty: normal
 phase: [retake]
 status: verified
 spots: [警家, 沙地]
-tags: []
+tags: [B区]
 related: []
 pin_targets: {沙地: [0.495, 0.2156]}
 source:

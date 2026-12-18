@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A 水下, B 连接]
-tags: [假烟, Ste7en卡卡]
+tags: [假烟, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

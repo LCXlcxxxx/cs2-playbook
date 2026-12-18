@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [CT 水下, 警家]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, 中路]
 sets: [楼梯水下封警家、B连烟（跳投）]
 related: []
 source:

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A大油桶, B门]
-tags: [假烟, Ste7en卡卡]
+tags: [假烟, Ste7en卡卡, B区]
 sets: [A门油桶道具]
 related: []
 source:

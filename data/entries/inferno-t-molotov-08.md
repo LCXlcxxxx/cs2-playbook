@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [下水道, B 树位, 凹槽]
-tags: [满烧, Ste7en卡卡]
+tags: [满烧, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

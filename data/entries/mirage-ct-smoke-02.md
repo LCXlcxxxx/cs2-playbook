@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警亭, A 二楼 (宫殿)]
-tags: []
+tags: [A区]
 related: []
 source:
   kind: self

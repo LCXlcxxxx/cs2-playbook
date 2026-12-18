@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [棺材, 黄墙]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

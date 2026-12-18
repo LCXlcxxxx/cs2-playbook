@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [叉箱, 警家]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, 中路]
 sets: []
 related: []
 source:

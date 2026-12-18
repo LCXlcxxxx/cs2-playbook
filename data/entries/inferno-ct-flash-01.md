@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [二箱, 喷泉]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [anti-eco]
 status: verified
 spots: [叉箱, 中门]
-tags: []
+tags: [中路]
 related: []
 pin_targets: {中门: [0.47, 0.353]}
 source:

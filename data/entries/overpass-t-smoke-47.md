@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [长管, 沙袋]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [长管封沙袋烟、烧沙袋火（跳投）]
 related: []
 source:

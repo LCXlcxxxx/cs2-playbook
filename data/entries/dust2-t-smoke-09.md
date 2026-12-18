@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A小, B门]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [A小封B门、狗洞烟]
 related: []
 source:

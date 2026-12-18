@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B二层, B 包点]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

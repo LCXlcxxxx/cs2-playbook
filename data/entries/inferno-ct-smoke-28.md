@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [连接, 大坑]
-tags: [回防烟, Ste7en卡卡]
+tags: [回防烟, Ste7en卡卡, A区]
 sets: [连接信箱大坑隔断烟]
 related: []
 source:

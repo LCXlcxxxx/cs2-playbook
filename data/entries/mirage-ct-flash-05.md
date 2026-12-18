@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [跳台楼梯, 拱门]
-tags: []
+tags: [中路]
 related: []
 source:
   kind: self

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B洞, 假门]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [B洞烧死点、假门火]
 related: []
 source:

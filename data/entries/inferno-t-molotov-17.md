@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [教堂, 棺材]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [教堂守包火（跳投）]
 related: []
 source:

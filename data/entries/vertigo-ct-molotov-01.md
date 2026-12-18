@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [狙位, 红箱]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [狙击位回防烟火]
 related: []
 source:

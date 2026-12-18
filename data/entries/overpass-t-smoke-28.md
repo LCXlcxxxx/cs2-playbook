@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [工地, 银行]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [工地封垃圾桶、银行烟（无声跳投）]
 related: []
 source:

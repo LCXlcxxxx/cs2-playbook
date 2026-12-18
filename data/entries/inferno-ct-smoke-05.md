@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [草车, 匪口]
-tags: []
+tags: [B区]
 related: []
 source:
   kind: self

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B二楼, 后三道]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [B二楼封三道警中、二道包点烟、烧三道后火（站立扔）/主播版]
 related: []
 source:

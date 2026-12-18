@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [木板/车位, 香蕉道]
-tags: [修脚, Ste7en卡卡]
+tags: [修脚, Ste7en卡卡, B区]
 sets: []
 related: []
 source:

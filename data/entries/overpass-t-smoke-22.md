@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [厕所, 银行]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [厕所外封A包一线烟]
 related: []
 source:

@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [VIP, 马棚]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

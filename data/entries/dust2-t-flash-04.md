@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: verified
 spots: [中门, 警家]
-tags: []
+tags: [中路]
 related: []
 pin_targets: {警家: [0.5119, 0.2503]}
 source:

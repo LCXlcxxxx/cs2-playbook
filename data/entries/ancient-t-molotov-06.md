@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B 凹槽, 跳台]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, 中路]
 sets: []
 related: []
 source:

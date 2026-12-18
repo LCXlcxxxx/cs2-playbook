@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [五道, 包车尾]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: []
 related: []
 source:

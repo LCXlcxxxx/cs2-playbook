@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家, 跳台]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [警家封A小跳台]
 related: []
 source:

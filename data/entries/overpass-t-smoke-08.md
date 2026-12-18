@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A大, 垃圾桶]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [A大拐角封银行、垃圾桶烟（站立扔）]
 related: []
 source:

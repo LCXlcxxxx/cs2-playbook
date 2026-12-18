@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [警家, A大]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [警家回防烟]
 related: []
 source:

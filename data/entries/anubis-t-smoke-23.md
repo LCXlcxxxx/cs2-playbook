@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [桥上, 警中]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, 中路]
 sets: [匪中封警中烟、被封烟情况下烧凹槽火]
 related: []
 source:

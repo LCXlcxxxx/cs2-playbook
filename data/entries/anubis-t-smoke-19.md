@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [中门, B 连接]
-tags: [瀑布, Ste7en卡卡]
+tags: [瀑布, Ste7en卡卡, B区]
 sets: [中路封警家B连烟]
 related: []
 source:

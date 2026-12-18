@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [沙袋, 中路]
-tags: []
+tags: [中路]
 related: []
 source:
   kind: self

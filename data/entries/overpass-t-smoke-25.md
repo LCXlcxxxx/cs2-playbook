@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [厕所, 垃圾桶]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [厕所长椅扔垃圾桶烟、烧车头火（蹲下跳投）]
 related: []
 source:

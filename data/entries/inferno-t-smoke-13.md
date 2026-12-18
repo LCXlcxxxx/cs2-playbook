@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [VIP, 书房]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [VIP下一点五封烟]
 related: []
 source:

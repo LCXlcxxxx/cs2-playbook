@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A 包点, 黄墙]
-tags: [补烟, Ste7en卡卡]
+tags: [补烟, Ste7en卡卡, B区]
 sets: [A区补黄墙烟]
 related: []
 source:

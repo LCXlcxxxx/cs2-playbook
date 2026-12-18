@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [木板/车位, 一箱, 二箱]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [木板烧一箱后、二箱上、二箱后火]
 related: []
 source:

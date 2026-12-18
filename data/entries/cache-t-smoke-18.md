@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [阳光房, B 包点]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, B区]
 sets: [阳光房道具]
 related: []
 source:

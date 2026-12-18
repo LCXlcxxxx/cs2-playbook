@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A通, 警A小/连接]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [A厅口满封A连烟、烧石墙火（跳投）]
 related: []
 source:

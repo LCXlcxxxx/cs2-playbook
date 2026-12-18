@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [沙袋, 下水道]
-tags: [瞬爆, Ste7en卡卡]
+tags: [瞬爆, Ste7en卡卡, 中路]
 sets: []
 related: []
 source:

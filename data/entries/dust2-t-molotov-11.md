@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [B1, 中路凹槽]
-tags: [单向, Ste7en卡卡]
+tags: [单向, Ste7en卡卡, 中路]
 sets: []
 related: []
 source:

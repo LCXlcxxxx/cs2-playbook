@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [A门内, 匪A门]
-tags: [可混, Ste7en卡卡]
+tags: [可混, Ste7en卡卡, A区]
 sets: []
 related: []
 source:

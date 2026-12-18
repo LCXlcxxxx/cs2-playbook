@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [垃圾桶, 长箱]
-tags: []
+tags: [A区]
 related: []
 source:
   kind: self

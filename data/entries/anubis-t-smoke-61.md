@@ -14,7 +14,7 @@ difficulty: normal
 phase: [default]
 status: draft
 spots: [旋转楼梯, 警A小/连接]
-tags: [Ste7en卡卡]
+tags: [Ste7en卡卡, A区]
 sets: [楼梯烧中门火、封A连烟]
 related: []
 source:
