@@ -7,13 +7,13 @@ click: lmb
 move: stand
 action: jump
 origin: 匪口白箱
-target: [中红楼梯]
+target: [红楼梯]
 title: 匪口封红楼梯烟
 oneline: 原地左键跳投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [匪口白箱, 中红楼梯]
+spots: [匪口白箱, 红楼梯]
 tags: [Ste7en卡卡]
 sets: []
 related: []

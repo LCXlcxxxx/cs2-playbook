@@ -6,14 +6,14 @@ type: smoke
 click: both
 move: w
 action: jump
-origin: 吱呀门
+origin: 蓝门
 target: [叉车]
 title: 蓝门外封叉车瀑布烟（精细版）
 oneline: W双键跳投（注意 -3y）
 difficulty: normal
 phase: [default]
 status: draft
-spots: [吱呀门, 叉车]
+spots: [蓝门, 叉车]
 tags: [瀑布, Ste7en卡卡]
 sets: []
 related: []

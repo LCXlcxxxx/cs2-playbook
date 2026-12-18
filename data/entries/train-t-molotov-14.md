@@ -7,13 +7,13 @@ click: lmb
 move: stand
 action: direct
 origin: 匪口白箱
-target: [中红楼梯, 电箱]
+target: [红楼梯, 电箱]
 title: 匪中烧红楼梯电箱过点火
 oneline: 原地左键直投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [匪口白箱, 中红楼梯, 电箱]
+spots: [匪口白箱, 红楼梯, 电箱]
 tags: [Ste7en卡卡]
 sets: []
 related: []

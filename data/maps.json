@@ -69,7 +69,7 @@
   },
   "de_cache": {
     "name": "Cache",
-    "cn": "隐居之所",
+    "cn": "死城之谜",
     "duty": true,
     "radar": "assets/radar/de_cache.png",
     "radar_source": {

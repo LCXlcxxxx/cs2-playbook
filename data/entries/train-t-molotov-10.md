@@ -7,13 +7,13 @@ click: lmb
 move: walk-step
 action: direct
 origin: 匪口白箱
-target: [奥拉夫位]
+target: [A 包点（外场）]
 title: 匪中烧奥拉夫位火
 oneline: 走一步左键直投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [匪口白箱, 奥拉夫位]
+spots: [匪口白箱, A 包点（外场）]
 tags: [Ste7en卡卡]
 sets: []
 related: []

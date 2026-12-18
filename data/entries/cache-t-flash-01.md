@@ -6,14 +6,14 @@ type: flash
 click: lmb
 move: stand
 action: direct
-origin: 四箱
+origin: 死角
 target: [A 包点]
 title: A包死点自助闪
 oneline: 原地左键直投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [四箱, A 包点]
+spots: [死角, A 包点]
 tags: [不白自己, Ste7en卡卡]
 sets: []
 related: []

@@ -7,13 +7,13 @@ click: lmb
 move: stand
 action: jump
 origin: 警中
-target: [中红楼梯]
+target: [红楼梯]
 title: 警中封低台红楼梯烟
 oneline: 原地左键跳投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [警中, 中红楼梯]
+spots: [警中, 红楼梯]
 tags: [Ste7en卡卡]
 sets: []
 related: []

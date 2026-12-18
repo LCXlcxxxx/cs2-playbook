@@ -7,13 +7,13 @@ click: lmb
 move: stand
 action: jump
 origin: 警中
-target: [叠人位]
+target: [山下]
 title: 山上双烧火
 oneline: 原地左键跳投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [警中, 叠人位]
+spots: [警中, 山下]
 tags: [Ste7en卡卡]
 sets: []
 related: []

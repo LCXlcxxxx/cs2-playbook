@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-18T21:05:42",
- "builtAt": "2026-12-18T13:05:42Z",
+ "generated_at": "2026-12-18T21:26:49",
+ "builtAt": "2026-12-18T13:26:49Z",
  "SCHEMA": {
   "entry": [
    {
@@ -554,7 +554,7 @@ window.PLAYBOOK = {
   },
   "de_cache": {
    "name": "Cache",
-   "cn": "隐居之所",
+   "cn": "死城之谜",
    "duty": true,
    "radar": "assets/radar/de_cache.png",
    "radar_source": {
@@ -15514,7 +15514,7 @@ window.PLAYBOOK = {
    "action": "jump",
    "origin": "警中",
    "target": [
-    "叠人位"
+    "山下"
    ],
    "title": "山上双烧火",
    "oneline": "原地左键跳投",
@@ -15525,7 +15525,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "警中",
-    "叠人位"
+    "山下"
    ],
    "tags": [
     "Ste7en卡卡"
@@ -15557,12 +15557,12 @@ window.PLAYBOOK = {
    "pyf": [
     "shangshuangshaohuo",
     "jingzhong",
-    "renwei"
+    "xia"
    ],
    "pyi": [
     "sssh",
     "jz",
-    "rw"
+    "x"
    ]
   },
   {
@@ -16093,7 +16093,7 @@ window.PLAYBOOK = {
    "click": "lmb",
    "move": "stand",
    "action": "direct",
-   "origin": "四箱",
+   "origin": "死角",
    "target": [
     "A 包点"
    ],
@@ -16105,7 +16105,7 @@ window.PLAYBOOK = {
    ],
    "status": "draft",
    "spots": [
-    "四箱",
+    "死角",
     "A 包点"
    ],
    "tags": [
@@ -16138,12 +16138,12 @@ window.PLAYBOOK = {
    "notes": "聊天栏显示出手位置是官方地名『四合院』（四箱一带），练习方 T",
    "pyf": [
     "abaosidianzizhushan",
-    "xiang",
+    "sijiao",
     "abaodian"
    ],
    "pyi": [
     "absdzzs",
-    "x",
+    "sj",
     "abd"
    ]
   },
@@ -16474,7 +16474,7 @@ window.PLAYBOOK = {
    "click": "lmb",
    "move": "stand",
    "action": "direct",
-   "origin": "凹槽",
+   "origin": "匪中",
    "target": [
     "中路"
    ],
@@ -16486,7 +16486,7 @@ window.PLAYBOOK = {
    ],
    "status": "draft",
    "spots": [
-    "凹槽",
+    "匪中",
     "中路"
    ],
    "tags": [
@@ -16518,12 +16518,12 @@ window.PLAYBOOK = {
    "notes": "完美平台录的、没印阵营（聊天栏只有完美平台的功能提示）；站位和匪厅口是同一个院子的绿铁皮墙角",
    "pyf": [
     "zhonglushuangshaohuo",
-    "",
+    "feizhong",
     "zhonglu"
    ],
    "pyi": [
     "zlssh",
-    "",
+    "fz",
     "zl"
    ]
   },
@@ -17871,7 +17871,7 @@ window.PLAYBOOK = {
    "click": "both",
    "move": "w",
    "action": "jump",
-   "origin": "吱呀门",
+   "origin": "蓝门",
    "target": [
     "叉车"
    ],
@@ -17883,7 +17883,7 @@ window.PLAYBOOK = {
    ],
    "status": "draft",
    "spots": [
-    "吱呀门",
+    "蓝门",
     "叉车"
    ],
    "tags": [
@@ -17926,12 +17926,12 @@ window.PLAYBOOK = {
    "notes": "截图官方地名『A点大道』；『落点』那张是站在高处拍的落点位置",
    "pyf": [
     "lanmenwaifengchacheyan",
-    "men",
+    "lanmen",
     "chache"
    ],
    "pyi": [
     "lmwfccy",
-    "m",
+    "lm",
     "cc"
    ]
   },
@@ -58636,7 +58636,7 @@ window.PLAYBOOK = {
    "action": "jump",
    "origin": "警中",
    "target": [
-    "中红楼梯"
+    "红楼梯"
    ],
    "title": "警中封低台红楼梯烟",
    "oneline": "原地左键跳投",
@@ -58647,7 +58647,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "警中",
-    "中红楼梯"
+    "红楼梯"
    ],
    "tags": [
     "Ste7en卡卡"
@@ -58679,12 +58679,12 @@ window.PLAYBOOK = {
    "pyf": [
     "jingzhongfengtaihongloutiyan",
     "jingzhong",
-    "zhonghonglouti"
+    "honglouti"
    ],
    "pyi": [
     "jzfthlty",
     "jz",
-    "zhlt"
+    "hlt"
    ]
   },
   {
@@ -59687,7 +59687,7 @@ window.PLAYBOOK = {
    "action": "direct",
    "origin": "匪口白箱",
    "target": [
-    "奥拉夫位"
+    "A 包点（外场）"
    ],
    "title": "匪中烧奥拉夫位火",
    "oneline": "走一步左键直投",
@@ -59698,7 +59698,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "匪口白箱",
-    "奥拉夫位"
+    "A 包点（外场）"
    ],
    "tags": [
     "Ste7en卡卡"
@@ -59730,12 +59730,12 @@ window.PLAYBOOK = {
    "pyf": [
     "feizhongshaoweihuo",
     "feikoubaixiang",
-    "wei"
+    "abaodianwaichang"
    ],
    "pyi": [
     "fzswh",
     "fkbx",
-    "w"
+    "abdwc"
    ]
   },
   {
@@ -59870,7 +59870,7 @@ window.PLAYBOOK = {
    "action": "direct",
    "origin": "匪口白箱",
    "target": [
-    "中红楼梯"
+    "红楼梯"
    ],
    "title": "匪中烧红楼梯口火",
    "oneline": "原地左键直投",
@@ -59881,7 +59881,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "匪口白箱",
-    "中红楼梯"
+    "红楼梯"
    ],
    "tags": [
     "Ste7en卡卡"
@@ -59916,12 +59916,12 @@ window.PLAYBOOK = {
    "pyf": [
     "feizhongshaohongloutikouhuo",
     "feikoubaixiang",
-    "zhonghonglouti"
+    "honglouti"
    ],
    "pyi": [
     "fzshltkh",
     "fkbx",
-    "zhlt"
+    "hlt"
    ]
   },
   {
@@ -59934,7 +59934,7 @@ window.PLAYBOOK = {
    "action": "direct",
    "origin": "匪口白箱",
    "target": [
-    "中红楼梯",
+    "红楼梯",
     "电箱"
    ],
    "title": "匪中烧红楼梯电箱过点火",
@@ -59946,7 +59946,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "匪口白箱",
-    "中红楼梯",
+    "红楼梯",
     "电箱"
    ],
    "tags": [
@@ -59982,12 +59982,12 @@ window.PLAYBOOK = {
    "pyf": [
     "feizhongshaohongloutidianxiangguodianhuo",
     "feikoubaixiang",
-    "zhonghongloutidianxiang"
+    "hongloutidianxiang"
    ],
    "pyi": [
     "fzshltdxgdh",
     "fkbx",
-    "zhltdx"
+    "hltdx"
    ]
   },
   {
@@ -60621,7 +60621,7 @@ window.PLAYBOOK = {
    "click": "lmb",
    "move": "stand",
    "action": "jump",
-   "origin": "奥拉夫位",
+   "origin": "A 包点（外场）",
    "target": [
     "A 包点（外场）",
     "老三楼下"
@@ -60634,7 +60634,7 @@ window.PLAYBOOK = {
    ],
    "status": "draft",
    "spots": [
-    "奥拉夫位",
+    "A 包点（外场）",
     "A 包点（外场）",
     "老三楼下"
    ],
@@ -60667,12 +60667,12 @@ window.PLAYBOOK = {
    "notes": "一把火盖住A包点和三楼下两块；效果图聊天栏里除了燃烧瓶还有一颗烟雾弹的记录（同场扔的烟，没单独入清单）；聊天栏练习方是 T（游戏雷达印『炸弹安放区 A』）",
    "pyf": [
     "shaoabaodiansanlouxiahuo",
-    "wei",
+    "abaodianwaichang",
     "abaodianwaichanglaosanlouxia"
    ],
    "pyi": [
     "sabdslxh",
-    "w",
+    "abdwc",
     "abdwclslx"
    ]
   },
@@ -61124,7 +61124,7 @@ window.PLAYBOOK = {
    "click": "lmb",
    "move": "stand",
    "action": "direct",
-   "origin": "奥拉夫位",
+   "origin": "A 包点（外场）",
    "target": [
     "警中"
    ],
@@ -61136,7 +61136,7 @@ window.PLAYBOOK = {
    ],
    "status": "draft",
    "spots": [
-    "奥拉夫位",
+    "A 包点（外场）",
     "警中"
    ],
    "tags": [
@@ -61165,12 +61165,12 @@ window.PLAYBOOK = {
    "notes": "",
    "pyf": [
     "bujingzhongyanmiaodian",
-    "wei",
+    "abaodianwaichang",
     "jingzhong"
    ],
    "pyi": [
     "bjzymd",
-    "w",
+    "abdwc",
     "jz"
    ]
   },
@@ -61747,7 +61747,7 @@ window.PLAYBOOK = {
    "action": "jump",
    "origin": "匪口白箱",
    "target": [
-    "中红楼梯"
+    "红楼梯"
    ],
    "title": "匪口封红楼梯烟",
    "oneline": "原地左键跳投",
@@ -61758,7 +61758,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "匪口白箱",
-    "中红楼梯"
+    "红楼梯"
    ],
    "tags": [
     "Ste7en卡卡"
@@ -61790,12 +61790,12 @@ window.PLAYBOOK = {
    "pyf": [
     "feikoufenghongloutiyan",
     "feikoubaixiang",
-    "zhonghonglouti"
+    "honglouti"
    ],
    "pyi": [
     "fkfhlty",
     "fkbx",
-    "zhlt"
+    "hlt"
    ]
   },
   {
@@ -68560,8 +68560,8 @@ window.PLAYBOOK = {
      "CT出生点",
      "ct-spawn"
     ],
-    "u": 0.4809,
-    "v": 0.1432,
+    "u": 0.5044,
+    "v": 0.1455,
     "pyf": [
      "jingjia",
      "jingjia",
@@ -68581,8 +68581,8 @@ window.PLAYBOOK = {
      "遗迹",
      "ruins"
     ],
-    "u": 0.2918,
-    "v": 0.1697,
+    "u": 0.305,
+    "v": 0.1746,
     "pyf": [
      "",
      "",
@@ -68711,8 +68711,8 @@ window.PLAYBOOK = {
      "底线",
      "B底线"
     ],
-    "u": 0.7105,
-    "v": 0.2596,
+    "u": 0.7078,
+    "v": 0.2475,
     "pyf": [
      "dixian",
      "dixian",
@@ -68729,8 +68729,8 @@ window.PLAYBOOK = {
     "search": [
      "一道"
     ],
-    "u": 0.6613,
-    "v": 0.3096,
+    "u": 0.7066,
+    "v": 0.309,
     "pyf": [
      "yidao",
      "yidao"
@@ -68745,8 +68745,8 @@ window.PLAYBOOK = {
     "search": [
      "二道"
     ],
-    "u": 0.7785,
-    "v": 0.3041,
+    "u": 0.8359,
+    "v": 0.3045,
     "pyf": [
      "erdao",
      "erdao"
@@ -68762,8 +68762,8 @@ window.PLAYBOOK = {
      "A双架位",
      "双架位"
     ],
-    "u": 0.24,
-    "v": 0.345,
+    "u": 0.2207,
+    "v": 0.3415,
     "pyf": [
      "ashuangjiawei",
      "ashuangjiawei",
@@ -68780,8 +68780,8 @@ window.PLAYBOOK = {
     "search": [
      "A小"
     ],
-    "u": 0.2949,
-    "v": 0.3729,
+    "u": 0.3113,
+    "v": 0.3745,
     "pyf": [
      "axiao",
      "axiao"
@@ -68812,7 +68812,7 @@ window.PLAYBOOK = {
     "search": [
      "台阶"
     ],
-    "u": 0.7707,
+    "u": 0.8223,
     "v": 0.3854,
     "pyf": [
      "taijie",
@@ -68829,8 +68829,8 @@ window.PLAYBOOK = {
      "柱子",
      "B柱子"
     ],
-    "u": 0.7223,
-    "v": 0.426,
+    "u": 0.7345,
+    "v": 0.4269,
     "pyf": [
      "zi",
      "zi",
@@ -68848,8 +68848,8 @@ window.PLAYBOOK = {
      "B包点",
      "B点"
     ],
-    "u": 0.698,
-    "v": 0.4018,
+    "u": 0.7608,
+    "v": 0.4059,
     "pyf": [
      "bbaodian",
      "bbaodian",
@@ -68866,8 +68866,8 @@ window.PLAYBOOK = {
     "search": [
      "小黑屋"
     ],
-    "u": 0.5926,
-    "v": 0.4143,
+    "u": 0.6497,
+    "v": 0.4178,
     "pyf": [
      "xiaoheiwu",
      "xiaoheiwu"
@@ -68883,8 +68883,8 @@ window.PLAYBOOK = {
      "A大",
      "A main"
     ],
-    "u": 0.1473,
-    "v": 0.4002,
+    "u": 0.1604,
+    "v": 0.4019,
     "pyf": [
      "ada",
      "ada",
@@ -68901,8 +68901,8 @@ window.PLAYBOOK = {
     "search": [
      "A厅"
     ],
-    "u": 0.2074,
-    "v": 0.4682,
+    "u": 0.2276,
+    "v": 0.485,
     "pyf": [
      "a",
      "a"
@@ -68918,8 +68918,8 @@ window.PLAYBOOK = {
      "甜甜圈",
      "donut"
     ],
-    "u": 0.2863,
-    "v": 0.4463,
+    "u": 0.305,
+    "v": 0.4571,
     "pyf": [
      "",
      "",
@@ -68937,8 +68937,8 @@ window.PLAYBOOK = {
      "凹槽",
      "中路凹槽"
     ],
-    "u": 0.5145,
-    "v": 0.4619,
+    "u": 0.5403,
+    "v": 0.4628,
     "pyf": [
      "",
      "",
@@ -68956,8 +68956,8 @@ window.PLAYBOOK = {
      "中路",
      "mid"
     ],
-    "u": 0.4488,
-    "v": 0.4658,
+    "u": 0.4662,
+    "v": 0.4788,
     "pyf": [
      "zhonglu",
      "zhonglu",
@@ -68975,8 +68975,8 @@ window.PLAYBOOK = {
      "忍者位",
      "B忍者位"
     ],
-    "u": 0.6941,
-    "v": 0.4807,
+    "u": 0.7152,
+    "v": 0.4907,
     "pyf": [
      "zhewei",
      "zhewei",
@@ -68993,8 +68993,8 @@ window.PLAYBOOK = {
     "search": [
      "B斜坡"
     ],
-    "u": 0.7934,
-    "v": 0.4986,
+    "u": 0.8394,
+    "v": 0.4953,
     "pyf": [
      "b",
      "b"
@@ -69009,8 +69009,8 @@ window.PLAYBOOK = {
     "search": [
      "B双架位"
     ],
-    "u": 0.741,
-    "v": 0.5385,
+    "u": 0.7801,
+    "v": 0.5432,
     "pyf": [
      "bshuangjiawei",
      "bshuangjiawei"
@@ -69044,8 +69044,8 @@ window.PLAYBOOK = {
     "search": [
      "B凹槽"
     ],
-    "u": 0.673,
-    "v": 0.5291,
+    "u": 0.669,
+    "v": 0.5306,
     "pyf": [
      "b",
      "b"
@@ -69060,8 +69060,8 @@ window.PLAYBOOK = {
     "search": [
      "跳台"
     ],
-    "u": 0.523,
-    "v": 0.5689,
+    "u": 0.5272,
+    "v": 0.5648,
     "pyf": [
      "tiaotai",
      "tiaotai"
@@ -69076,7 +69076,7 @@ window.PLAYBOOK = {
     "search": [
      "跳台下"
     ],
-    "u": 0.4551,
+    "u": 0.5067,
     "v": 0.5893,
     "pyf": [
      "tiaotaixia",
@@ -69111,8 +69111,8 @@ window.PLAYBOOK = {
     "search": [
      "匪口"
     ],
-    "u": 0.3246,
-    "v": 0.5557,
+    "u": 0.4104,
+    "v": 0.5682,
     "pyf": [
      "feikou",
      "feikou"
@@ -69143,8 +69143,8 @@ window.PLAYBOOK = {
     "search": [
      "B门外"
     ],
-    "u": 0.7605,
-    "v": 0.6635,
+    "u": 0.7909,
+    "v": 0.6736,
     "pyf": [
      "bmenwai",
      "bmenwai"
@@ -69159,8 +69159,8 @@ window.PLAYBOOK = {
     "search": [
      "A外"
     ],
-    "u": 0.29,
-    "v": 0.685,
+    "u": 0.2868,
+    "v": 0.64,
     "pyf": [
      "awai",
      "awai"
@@ -69221,8 +69221,8 @@ window.PLAYBOOK = {
     "search": [
      "匪凹槽"
     ],
-    "u": 0.129,
-    "v": 0.24,
+    "u": 0.1547,
+    "v": 0.2093,
     "pyf": [
      "fei",
      "fei"
@@ -69237,8 +69237,8 @@ window.PLAYBOOK = {
     "search": [
      "匪楼梯"
     ],
-    "u": 0.055,
-    "v": 0.373,
+    "u": 0.3261,
+    "v": 0.2384,
     "pyf": [
      "feilouti",
      "feilouti"
@@ -69253,8 +69253,8 @@ window.PLAYBOOK = {
     "search": [
      "匪口"
     ],
-    "u": 0.115,
-    "v": 0.368,
+    "u": 0.4475,
+    "v": 0.3814,
     "pyf": [
      "feikou",
      "feikou"
@@ -69265,28 +69265,12 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "匪口大箱",
-    "search": [
-     "匪口大箱"
-    ],
-    "u": 0.125,
-    "v": 0.46,
-    "pyf": [
-     "feikoudaxiang",
-     "feikoudaxiang"
-    ],
-    "pyi": [
-     "fkdx",
-     "fkdx"
-    ]
-   },
-   {
     "name": "A旋梯",
     "search": [
      "A旋梯"
     ],
-    "u": 0.014,
-    "v": 0.61,
+    "u": 0.2447,
+    "v": 0.6024,
     "pyf": [
      "ati",
      "ati"
@@ -69301,8 +69285,8 @@ window.PLAYBOOK = {
     "search": [
      "B旋梯"
     ],
-    "u": 0.129,
-    "v": 0.63,
+    "u": 0.3882,
+    "v": 0.6371,
     "pyf": [
      "bti",
      "bti"
@@ -69318,8 +69302,8 @@ window.PLAYBOOK = {
      "红楼梯",
      "西红楼梯"
     ],
-    "u": 0.157,
-    "v": 0.588,
+    "u": 0.4606,
+    "v": 0.5859,
     "pyf": [
      "honglouti",
      "honglouti",
@@ -69329,22 +69313,6 @@ window.PLAYBOOK = {
      "hlt",
      "hlt",
      "hlt"
-    ]
-   },
-   {
-    "name": "中红楼梯",
-    "search": [
-     "中红楼梯"
-    ],
-    "u": 0.463,
-    "v": 0.592,
-    "pyf": [
-     "zhonghonglouti",
-     "zhonghonglouti"
-    ],
-    "pyi": [
-     "zhlt",
-     "zhlt"
     ]
    },
    {
@@ -69396,22 +69364,6 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "匪电梯",
-    "search": [
-     "匪电梯"
-    ],
-    "u": 0.317,
-    "v": 0.262,
-    "pyf": [
-     "feidianti",
-     "feidianti"
-    ],
-    "pyi": [
-     "fdt",
-     "fdt"
-    ]
-   },
-   {
     "name": "侧道",
     "search": [
      "侧道",
@@ -69454,8 +69406,8 @@ window.PLAYBOOK = {
     "search": [
      "侧道监视位"
     ],
-    "u": 0.512,
-    "v": 0.059,
+    "u": 0.5004,
+    "v": 0.0743,
     "pyf": [
      "cedaoshiwei",
      "cedaoshiwei"
@@ -69470,8 +69422,8 @@ window.PLAYBOOK = {
     "search": [
      "侧道垃圾桶"
     ],
-    "u": 0.755,
-    "v": 0.143,
+    "u": 0.7613,
+    "v": 0.1501,
     "pyf": [
      "cedaotong",
      "cedaotong"
@@ -69487,8 +69439,8 @@ window.PLAYBOOK = {
      "白车",
      "侧道白车"
     ],
-    "u": 0.647,
-    "v": 0.15,
+    "u": 0.636,
+    "v": 0.1364,
     "pyf": [
      "baiche",
      "baiche",
@@ -69505,8 +69457,8 @@ window.PLAYBOOK = {
     "search": [
      "侧道黄箱"
     ],
-    "u": 0.692,
-    "v": 0.198,
+    "u": 0.6975,
+    "v": 0.1495,
     "pyf": [
      "cedaohuangxiang",
      "cedaohuangxiang"
@@ -69521,8 +69473,8 @@ window.PLAYBOOK = {
     "search": [
      "侧道凹槽"
     ],
-    "u": 0.592,
-    "v": 0.223,
+    "u": 0.587,
+    "v": 0.1985,
     "pyf": [
      "cedao",
      "cedao"
@@ -69537,8 +69489,8 @@ window.PLAYBOOK = {
     "search": [
      "鸽子位"
     ],
-    "u": 0.88,
-    "v": 0.108,
+    "u": 0.8599,
+    "v": 0.1473,
     "pyf": [
      "ziwei",
      "ziwei"
@@ -69553,8 +69505,8 @@ window.PLAYBOOK = {
     "search": [
      "绿通"
     ],
-    "u": 0.804,
-    "v": 0.258,
+    "u": 0.8046,
+    "v": 0.28,
     "pyf": [
      "tong",
      "tong"
@@ -69569,8 +69521,8 @@ window.PLAYBOOK = {
     "search": [
      "绿通凹槽"
     ],
-    "u": 0.887,
-    "v": 0.223,
+    "u": 0.8359,
+    "v": 0.219,
     "pyf": [
      "tong",
      "tong"
@@ -69585,8 +69537,8 @@ window.PLAYBOOK = {
     "search": [
      "匪口白箱"
     ],
-    "u": 0.532,
-    "v": 0.306,
+    "u": 0.5084,
+    "v": 0.3506,
     "pyf": [
      "feikoubaixiang",
      "feikoubaixiang"
@@ -69597,31 +69549,12 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "奥拉夫位",
-    "search": [
-     "奥拉夫位",
-     "olaf"
-    ],
-    "u": 0.5,
-    "v": 0.35,
-    "pyf": [
-     "wei",
-     "wei",
-     "olaf"
-    ],
-    "pyi": [
-     "w",
-     "w",
-     "olaf"
-    ]
-   },
-   {
     "name": "老三楼下",
     "search": [
      "老三楼下"
     ],
-    "u": 0.685,
-    "v": 0.306,
+    "u": 0.6827,
+    "v": 0.3261,
     "pyf": [
      "laosanlouxia",
      "laosanlouxia"
@@ -69688,8 +69621,8 @@ window.PLAYBOOK = {
      "底线",
      "上底线"
     ],
-    "u": 0.936,
-    "v": 0.44,
+    "u": 0.918,
+    "v": 0.4457,
     "pyf": [
      "dixian",
      "dixian",
@@ -69862,8 +69795,8 @@ window.PLAYBOOK = {
     "search": [
      "警中大箱"
     ],
-    "u": 0.532,
-    "v": 0.637,
+    "u": 0.5876,
+    "v": 0.5933,
     "pyf": [
      "jingzhongdaxiang",
      "jingzhongdaxiang"
@@ -71387,8 +71320,8 @@ window.PLAYBOOK = {
      "狙位",
      "B狙位"
     ],
-    "u": 0.282,
-    "v": 0.317,
+    "u": 0.2925,
+    "v": 0.3119,
     "pyf": [
      "juwei",
      "juwei",
@@ -71456,8 +71389,8 @@ window.PLAYBOOK = {
     "search": [
      "警中"
     ],
-    "u": 0.567,
-    "v": 0.397,
+    "u": 0.5591,
+    "v": 0.4138,
     "pyf": [
      "jingzhong",
      "jingzhong"
@@ -71472,8 +71405,8 @@ window.PLAYBOOK = {
     "search": [
      "后巷"
     ],
-    "u": 0.296,
-    "v": 0.4,
+    "u": 0.2908,
+    "v": 0.3905,
     "pyf": [
      "houjingjia",
      "hou"
@@ -71536,8 +71469,8 @@ window.PLAYBOOK = {
     "search": [
      "B连接"
     ],
-    "u": 0.428,
-    "v": 0.418,
+    "u": 0.4264,
+    "v": 0.4099,
     "pyf": [
      "blianjie",
      "blianjie"
@@ -71568,8 +71501,8 @@ window.PLAYBOOK = {
     "search": [
      "凹槽"
     ],
-    "u": 0.226,
-    "v": 0.48,
+    "u": 0.2373,
+    "v": 0.4845,
     "pyf": [
      "",
      ""
@@ -71603,8 +71536,8 @@ window.PLAYBOOK = {
     "search": [
      "B平台"
     ],
-    "u": 0.407,
-    "v": 0.459,
+    "u": 0.399,
+    "v": 0.4549,
     "pyf": [
      "bpingtai",
      "bpingtai"
@@ -71619,8 +71552,8 @@ window.PLAYBOOK = {
     "search": [
      "二柱"
     ],
-    "u": 0.386,
-    "v": 0.508,
+    "u": 0.399,
+    "v": 0.4936,
     "pyf": [
      "er",
      "er"
@@ -71655,8 +71588,8 @@ window.PLAYBOOK = {
      "死点",
      "B死点"
     ],
-    "u": 0.438,
-    "v": 0.518,
+    "u": 0.3996,
+    "v": 0.5261,
     "pyf": [
      "sidian",
      "sidian",
@@ -71721,8 +71654,8 @@ window.PLAYBOOK = {
     "search": [
      "一柱"
     ],
-    "u": 0.306,
-    "v": 0.574,
+    "u": 0.3073,
+    "v": 0.5711,
     "pyf": [
      "yi",
      "yi"
@@ -71737,8 +71670,8 @@ window.PLAYBOOK = {
     "search": [
      "黑屋"
     ],
-    "u": 0.39,
-    "v": 0.574,
+    "u": 0.3939,
+    "v": 0.579,
     "pyf": [
      "heiwu",
      "heiwu"
@@ -71769,8 +71702,8 @@ window.PLAYBOOK = {
     "search": [
      "水渠双架"
     ],
-    "u": 0.595,
-    "v": 0.557,
+    "u": 0.5773,
+    "v": 0.5568,
     "pyf": [
      "shuishuangjia",
      "shuishuangjia"
@@ -71785,8 +71718,8 @@ window.PLAYBOOK = {
     "search": [
      "桥上"
     ],
-    "u": 0.505,
-    "v": 0.581,
+    "u": 0.501,
+    "v": 0.5904,
     "pyf": [
      "shang",
      "shang"
@@ -71801,8 +71734,8 @@ window.PLAYBOOK = {
     "search": [
      "狗洞"
     ],
-    "u": 0.539,
-    "v": 0.588,
+    "u": 0.5437,
+    "v": 0.5887,
     "pyf": [
      "goudong",
      "goudong"
@@ -71818,8 +71751,8 @@ window.PLAYBOOK = {
      "B水下",
      "水下"
     ],
-    "u": 0.456,
-    "v": 0.592,
+    "u": 0.4566,
+    "v": 0.5847,
     "pyf": [
      "bshuixia",
      "bshuixia",
@@ -71837,8 +71770,8 @@ window.PLAYBOOK = {
      "A水下",
      "水下"
     ],
-    "u": 0.64,
-    "v": 0.592,
+    "u": 0.6457,
+    "v": 0.5825,
     "pyf": [
      "ashuixia",
      "ashuixia",
@@ -71954,8 +71887,8 @@ window.PLAYBOOK = {
     "search": [
      "B通"
     ],
-    "u": 0.313,
-    "v": 0.692,
+    "u": 0.2919,
+    "v": 0.6576,
     "pyf": [
      "btong",
      "btong"
@@ -72063,8 +71996,8 @@ window.PLAYBOOK = {
      "A包",
      "A区"
     ],
-    "u": 0.3175,
-    "v": 0.25,
+    "u": 0.2965,
+    "v": 0.2247,
     "pyf": [
      "abaodian",
      "abaodian",
@@ -72089,8 +72022,8 @@ window.PLAYBOOK = {
      "B区",
      "B一层"
     ],
-    "u": 0.35,
-    "v": 0.84,
+    "u": 0.3489,
+    "v": 0.8154,
     "pyf": [
      "bbaodian",
      "bbaodian",
@@ -72117,8 +72050,8 @@ window.PLAYBOOK = {
      "A点大道",
      "a main"
     ],
-    "u": 0.46,
-    "v": 0.245,
+    "u": 0.4828,
+    "v": 0.2817,
     "pyf": [
      "a",
      "a",
@@ -72146,8 +72079,8 @@ window.PLAYBOOK = {
      "长A",
      "A门外"
     ],
-    "u": 0.75,
-    "v": 0.47,
+    "u": 0.6417,
+    "v": 0.4577,
     "pyf": [
      "feikou",
      "feikou",
@@ -72168,35 +72101,13 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "吱呀门",
-    "search": [
-     "吱呀门",
-     "蓝门",
-     "squeaky"
-    ],
-    "u": 0.376,
-    "v": 0.164,
-    "pyf": [
-     "men",
-     "men",
-     "lanmen",
-     "squeaky"
-    ],
-    "pyi": [
-     "m",
-     "m",
-     "lm",
-     "squeaky"
-    ]
-   },
-   {
     "name": "叉车",
     "search": [
      "叉车",
      "forklift"
     ],
-    "u": 0.404,
-    "v": 0.295,
+    "u": 0.4076,
+    "v": 0.3022,
     "pyf": [
      "chache",
      "chache",
@@ -72217,8 +72128,8 @@ window.PLAYBOOK = {
      "阳台",
      "balcony"
     ],
-    "u": 0.4,
-    "v": 0.325,
+    "u": 0.3825,
+    "v": 0.3273,
     "pyf": [
      "chacheerlou",
      "chacheerlou",
@@ -72237,36 +72148,14 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "四箱",
-    "search": [
-     "四箱",
-     "四合院",
-     "quad"
-    ],
-    "u": 0.289,
-    "v": 0.156,
-    "pyf": [
-     "xiang",
-     "xiang",
-     "he",
-     "quad"
-    ],
-    "pyi": [
-     "x",
-     "x",
-     "h",
-     "quad"
-    ]
-   },
-   {
     "name": "储物柜",
     "search": [
      "储物柜",
      "柜子",
      "locker"
     ],
-    "u": 0.508,
-    "v": 0.295,
+    "u": 0.5198,
+    "v": 0.2367,
     "pyf": [
      "",
      "",
@@ -72286,8 +72175,8 @@ window.PLAYBOOK = {
      "仓库",
      "warehouse"
     ],
-    "u": 0.475,
-    "v": 0.37,
+    "u": 0.4811,
+    "v": 0.3808,
     "pyf": [
      "ku",
      "ku",
@@ -72328,8 +72217,8 @@ window.PLAYBOOK = {
      "白车",
      "truck"
     ],
-    "u": 0.217,
-    "v": 0.341,
+    "u": 0.2167,
+    "v": 0.3694,
     "pyf": [
      "kache",
      "kache",
@@ -72349,8 +72238,8 @@ window.PLAYBOOK = {
      "中路",
      "mid"
     ],
-    "u": 0.42,
-    "v": 0.52,
+    "u": 0.4195,
+    "v": 0.5295,
     "pyf": [
      "zhonglu",
      "zhonglu",
@@ -72371,8 +72260,8 @@ window.PLAYBOOK = {
      "中路山下",
      "t mid"
     ],
-    "u": 0.55,
-    "v": 0.53,
+    "u": 0.6457,
+    "v": 0.5346,
     "pyf": [
      "feizhong",
      "feizhong",
@@ -72397,8 +72286,8 @@ window.PLAYBOOK = {
      "白盒",
      "white box"
     ],
-    "u": 0.59,
-    "v": 0.525,
+    "u": 0.5198,
+    "v": 0.5483,
     "pyf": [
      "baixiang",
      "baixiang",
@@ -72413,35 +72302,13 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "凹槽",
-    "search": [
-     "凹槽",
-     "中路凹槽",
-     "cubby"
-    ],
-    "u": 0.72,
-    "v": 0.52,
-    "pyf": [
-     "",
-     "",
-     "zhonglu",
-     "cubby"
-    ],
-    "pyi": [
-     "",
-     "",
-     "zl",
-     "cubby"
-    ]
-   },
-   {
     "name": "山上",
     "search": [
      "山上",
      "山顶"
     ],
-    "u": 0.645,
-    "v": 0.43,
+    "u": 0.5335,
+    "v": 0.4691,
     "pyf": [
      "shang",
      "shang",
@@ -72451,28 +72318,6 @@ window.PLAYBOOK = {
      "s",
      "s",
      "d"
-    ]
-   },
-   {
-    "name": "叠人位",
-    "search": [
-     "叠人位",
-     "boost点",
-     "boost"
-    ],
-    "u": 0.52,
-    "v": 0.451,
-    "pyf": [
-     "renwei",
-     "renwei",
-     "boostdian",
-     "boost"
-    ],
-    "pyi": [
-     "rw",
-     "rw",
-     "boostd",
-     "boost"
     ]
    },
    {
@@ -72520,8 +72365,8 @@ window.PLAYBOOK = {
      "风口",
      "vent"
     ],
-    "u": 0.441,
-    "v": 0.599,
+    "u": 0.4497,
+    "v": 0.6121,
     "pyf": [
      "tongkou",
      "tongkou",
@@ -72543,8 +72388,8 @@ window.PLAYBOOK = {
      "连接",
      "connector"
     ],
-    "u": 0.22,
-    "v": 0.57,
+    "u": 0.2714,
+    "v": 0.5414,
     "pyf": [
      "jingzhong",
      "jingzhong",
@@ -72588,8 +72433,8 @@ window.PLAYBOOK = {
      "B大道",
      "b main"
     ],
-    "u": 0.49,
-    "v": 0.8,
+    "u": 0.5044,
+    "v": 0.7573,
     "pyf": [
      "b",
      "b",
@@ -72617,8 +72462,8 @@ window.PLAYBOOK = {
      "Useless",
      "b halls"
     ],
-    "u": 0.63,
-    "v": 0.715,
+    "u": 0.5694,
+    "v": 0.6309,
     "pyf": [
      "blianjie",
      "blianjie",
@@ -72645,8 +72490,8 @@ window.PLAYBOOK = {
      "Sun Room",
      "sunroom"
     ],
-    "u": 0.6,
-    "v": 0.835,
+    "u": 0.4947,
+    "v": 0.8114,
     "pyf": [
      "guangfang",
      "guangfang",
@@ -72666,8 +72511,8 @@ window.PLAYBOOK = {
      "棋盘",
      "checkers"
     ],
-    "u": 0.38,
-    "v": 0.64,
+    "u": 0.3073,
+    "v": 0.6394,
     "pyf": [
      "",
      "",
@@ -72688,8 +72533,8 @@ window.PLAYBOOK = {
      "heaven",
      "rafters"
     ],
-    "u": 0.26,
-    "v": 0.69,
+    "u": 0.309,
+    "v": 0.7049,
     "pyf": [
      "berceng",
      "berceng",
@@ -72713,8 +72558,8 @@ window.PLAYBOOK = {
      "树房",
      "tree room"
     ],
-    "u": 0.189,
-    "v": 0.57,
+    "u": 0.19,
+    "v": 0.5733,
     "pyf": [
      "fang",
      "fang",
@@ -72732,8 +72577,8 @@ window.PLAYBOOK = {
      "发电机",
      "generator"
     ],
-    "u": 0.275,
-    "v": 0.79,
+    "u": 0.288,
+    "v": 0.8149,
     "pyf": [
      "dianji",
      "dianji",
@@ -72753,8 +72598,8 @@ window.PLAYBOOK = {
      "管下",
      "vent room"
     ],
-    "u": 0.43,
-    "v": 0.66,
+    "u": 0.3837,
+    "v": 0.6394,
     "pyf": [
      "fang",
      "fang",
@@ -72776,8 +72621,8 @@ window.PLAYBOOK = {
      "闪光房",
      "flash room"
     ],
-    "u": 0.57,
-    "v": 0.755,
+    "u": 0.5614,
+    "v": 0.8297,
     "pyf": [
      "shanguangfang",
      "shanguangfang",
@@ -72787,6 +72632,206 @@ window.PLAYBOOK = {
      "sgf",
      "sgf",
      "flashroom"
+    ]
+   },
+   {
+    "name": "后花园",
+    "search": [
+     "后花园"
+    ],
+    "u": 0.7026,
+    "v": 0.7311,
+    "pyf": [
+     "houhuayuan",
+     "houhuayuan"
+    ],
+    "pyi": [
+     "hhy",
+     "hhy"
+    ]
+   },
+   {
+    "name": "山下",
+    "search": [
+     "叠人位",
+     "boost点",
+     "boost",
+     "山下"
+    ],
+    "u": 0.489,
+    "v": 0.4708,
+    "pyf": [
+     "xia",
+     "renwei",
+     "boostdian",
+     "boost",
+     "xia"
+    ],
+    "pyi": [
+     "x",
+     "rw",
+     "boostd",
+     "boost",
+     "x"
+    ]
+   },
+   {
+    "name": "蓝门",
+    "search": [
+     "吱呀门",
+     "蓝门",
+     "squeaky"
+    ],
+    "u": 0.4013,
+    "v": 0.1848,
+    "pyf": [
+     "lanmen",
+     "men",
+     "lanmen",
+     "squeaky"
+    ],
+    "pyi": [
+     "lm",
+     "m",
+     "lm",
+     "squeaky"
+    ]
+   },
+   {
+    "name": "蓝房",
+    "search": [
+     "蓝房"
+    ],
+    "u": 0.5204,
+    "v": 0.1883,
+    "pyf": [
+     "lanfang",
+     "lanfang"
+    ],
+    "pyi": [
+     "lf",
+     "lf"
+    ]
+   },
+   {
+    "name": "死角",
+    "search": [
+     "四箱",
+     "四合院",
+     "quad",
+     "死角"
+    ],
+    "u": 0.2885,
+    "v": 0.1666,
+    "pyf": [
+     "sijiao",
+     "xiang",
+     "he",
+     "quad",
+     "sijiao"
+    ],
+    "pyi": [
+     "sj",
+     "x",
+     "h",
+     "quad",
+     "sj"
+    ]
+   },
+   {
+    "name": "双架",
+    "search": [
+     "双架"
+    ],
+    "u": 0.4315,
+    "v": 0.2196,
+    "pyf": [
+     "shuangjia",
+     "shuangjia"
+    ],
+    "pyi": [
+     "sj",
+     "sj"
+    ]
+   },
+   {
+    "name": "斜坡",
+    "search": [
+     "斜坡"
+    ],
+    "u": 0.2469,
+    "v": 0.6763,
+    "pyf": [
+     "",
+     ""
+    ],
+    "pyi": [
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "大箱",
+    "search": [
+     "大箱"
+    ],
+    "u": 0.3523,
+    "v": 0.489,
+    "pyf": [
+     "daxiang",
+     "daxiang"
+    ],
+    "pyi": [
+     "dx",
+     "dx"
+    ]
+   },
+   {
+    "name": "电箱",
+    "search": [
+     "电箱"
+    ],
+    "u": 0.284,
+    "v": 0.3634,
+    "pyf": [
+     "dianxiang",
+     "dianxiang"
+    ],
+    "pyi": [
+     "dx",
+     "dx"
+    ]
+   },
+   {
+    "name": "NBK",
+    "search": [
+     "NBK"
+    ],
+    "u": 0.358,
+    "v": 0.1529,
+    "pyf": [
+     "nbk",
+     "nbk"
+    ],
+    "pyi": [
+     "nbk",
+     "nbk"
+    ]
+   },
+   {
+    "name": "红箱",
+    "search": [
+     "红箱"
+    ],
+    "u": 0.3331,
+    "v": 0.264,
+    "pyf": [
+     "hongxiang",
+     "hongxiang"
+    ],
+    "pyi": [
+     "hx",
+     "hx"
     ]
    }
   ],
@@ -73429,8 +73474,8 @@ window.PLAYBOOK = {
     "search": [
      "内场"
     ],
-    "u": 0.478,
-    "v": 0.27,
+    "u": 0.4253,
+    "v": 0.2586,
     "pyf": [
      "neichang",
      "neichang"
@@ -73446,8 +73491,8 @@ window.PLAYBOOK = {
      "匪厅",
      "T厅"
     ],
-    "u": 0.445,
-    "v": 0.2525,
+    "u": 0.473,
+    "v": 0.2699,
     "pyf": [
      "fei",
      "fei",
@@ -73480,8 +73525,8 @@ window.PLAYBOOK = {
     "search": [
      "垃圾桶"
     ],
-    "u": 0.42,
-    "v": 0.276,
+    "u": 0.3324,
+    "v": 0.2659,
     "pyf": [
      "tong",
      "tong"
@@ -73496,8 +73541,8 @@ window.PLAYBOOK = {
     "search": [
      "卡车"
     ],
-    "u": 0.408,
-    "v": 0.293,
+    "u": 0.3312,
+    "v": 0.2867,
     "pyf": [
      "kache",
      "kache"
@@ -73512,8 +73557,8 @@ window.PLAYBOOK = {
     "search": [
      "外场"
     ],
-    "u": 0.395,
-    "v": 0.31,
+    "u": 0.6246,
+    "v": 0.3465,
     "pyf": [
      "waichang",
      "waichang"
@@ -73529,8 +73574,8 @@ window.PLAYBOOK = {
      "山上",
      "水箱"
     ],
-    "u": 0.493,
-    "v": 0.3175,
+    "u": 0.485,
+    "v": 0.314,
     "pyf": [
      "shangshuixiang",
      "shang",
@@ -73543,31 +73588,12 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "山上狙位",
-    "search": [
-     "山上狙位",
-     "狙位"
-    ],
-    "u": 0.468,
-    "v": 0.331,
-    "pyf": [
-     "shangjuwei",
-     "shangjuwei",
-     "juwei"
-    ],
-    "pyi": [
-     "sjw",
-     "sjw",
-     "jw"
-    ]
-   },
-   {
     "name": "铁门房",
     "search": [
      "铁门房"
     ],
-    "u": 0.488,
-    "v": 0.294,
+    "u": 0.4748,
+    "v": 0.2907,
     "pyf": [
      "menfang",
      "menfang"
@@ -73582,8 +73608,8 @@ window.PLAYBOOK = {
     "search": [
      "铁门"
     ],
-    "u": 0.528,
-    "v": 0.294,
+    "u": 0.5204,
+    "v": 0.2907,
     "pyf": [
      "men",
      "men"
@@ -73614,8 +73640,8 @@ window.PLAYBOOK = {
     "search": [
      "管道"
     ],
-    "u": 0.52,
-    "v": 0.301,
+    "u": 0.5407,
+    "v": 0.3021,
     "pyf": [
      "dao",
      "dao"
@@ -73630,8 +73656,8 @@ window.PLAYBOOK = {
     "search": [
      "凹槽"
     ],
-    "u": 0.498,
-    "v": 0.304,
+    "u": 0.534,
+    "v": 0.3143,
     "pyf": [
      "",
      ""
@@ -73646,8 +73672,8 @@ window.PLAYBOOK = {
     "search": [
      "正门"
     ],
-    "u": 0.556,
-    "v": 0.309,
+    "u": 0.6144,
+    "v": 0.3162,
     "pyf": [
      "zhengmen",
      "zhengmen"
@@ -73662,8 +73688,8 @@ window.PLAYBOOK = {
     "search": [
      "正门上"
     ],
-    "u": 0.532,
-    "v": 0.296,
+    "u": 0.5767,
+    "v": 0.3168,
     "pyf": [
      "zhengmenshang",
      "zhengmenshang"
@@ -73678,8 +73704,8 @@ window.PLAYBOOK = {
     "search": [
      "死管"
     ],
-    "u": 0.556,
-    "v": 0.294,
+    "u": 0.6028,
+    "v": 0.3032,
     "pyf": [
      "si",
      "si"
@@ -73694,8 +73720,8 @@ window.PLAYBOOK = {
     "search": [
      "仓库箱"
     ],
-    "u": 0.615,
-    "v": 0.2925,
+    "u": 0.6666,
+    "v": 0.3082,
     "pyf": [
      "kuxiang",
      "kuxiang"
@@ -73706,29 +73732,13 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "红房狙位",
-    "search": [
-     "红房狙位"
-    ],
-    "u": 0.638,
-    "v": 0.3075,
-    "pyf": [
-     "hongfangjuwei",
-     "hongfangjuwei"
-    ],
-    "pyi": [
-     "hfjw",
-     "hfjw"
-    ]
-   },
-   {
     "name": "红房/大仓",
     "search": [
      "红房",
      "大仓"
     ],
-    "u": 0.705,
-    "v": 0.33,
+    "u": 0.7303,
+    "v": 0.3323,
     "pyf": [
      "hongfangda",
      "hongfang",
@@ -73745,8 +73755,8 @@ window.PLAYBOOK = {
     "search": [
      "红箱"
     ],
-    "u": 0.565,
-    "v": 0.3425,
+    "u": 0.5701,
+    "v": 0.3587,
     "pyf": [
      "hongxiang",
      "hongxiang"
@@ -73761,8 +73771,8 @@ window.PLAYBOOK = {
     "search": [
      "K1"
     ],
-    "u": 0.7,
-    "v": 0.36,
+    "u": 0.6826,
+    "v": 0.3702,
     "pyf": [
      "k1",
      "k1"
@@ -73796,8 +73806,8 @@ window.PLAYBOOK = {
     "search": [
      "狙位"
     ],
-    "u": 0.56,
-    "v": 0.15,
+    "u": 0.5634,
+    "v": 0.1416,
     "pyf": [
      "juwei",
      "juwei"
@@ -73812,8 +73822,8 @@ window.PLAYBOOK = {
     "search": [
      "铁板斜坡"
     ],
-    "u": 0.575,
-    "v": 0.186,
+    "u": 0.5723,
+    "v": 0.1715,
     "pyf": [
      "ban",
      "ban"
@@ -73828,8 +73838,8 @@ window.PLAYBOOK = {
     "search": [
      "铁板"
     ],
-    "u": 0.57,
-    "v": 0.204,
+    "u": 0.5722,
+    "v": 0.7014,
     "pyf": [
      "ban",
      "ban"
@@ -73844,8 +73854,8 @@ window.PLAYBOOK = {
     "search": [
      "连接"
     ],
-    "u": 0.525,
-    "v": 0.2225,
+    "u": 0.5073,
+    "v": 0.2055,
     "pyf": [
      "lianjie",
      "lianjie"
@@ -73853,22 +73863,6 @@ window.PLAYBOOK = {
     "pyi": [
      "lj",
      "lj"
-    ]
-   },
-   {
-    "name": "双架",
-    "search": [
-     "双架"
-    ],
-    "u": 0.622,
-    "v": 0.251,
-    "pyf": [
-     "shuangjia",
-     "shuangjia"
-    ],
-    "pyi": [
-     "sj",
-     "sj"
     ]
    },
    {
@@ -73892,8 +73886,8 @@ window.PLAYBOOK = {
     "search": [
      "三楼下"
     ],
-    "u": 0.618,
-    "v": 0.219,
+    "u": 0.6422,
+    "v": 0.2181,
     "pyf": [
      "sanlouxia",
      "sanlouxia"
@@ -73908,8 +73902,8 @@ window.PLAYBOOK = {
     "search": [
      "三楼"
     ],
-    "u": 0.638,
-    "v": 0.206,
+    "u": 0.6483,
+    "v": 0.2278,
     "pyf": [
      "sanlou",
      "sanlou"
@@ -73924,8 +73918,8 @@ window.PLAYBOOK = {
     "search": [
      "陈列室"
     ],
-    "u": 0.468,
-    "v": 0.235,
+    "u": 0.5004,
+    "v": 0.2334,
     "pyf": [
      "",
      ""
@@ -73940,8 +73934,8 @@ window.PLAYBOOK = {
     "search": [
      "忍者位"
     ],
-    "u": 0.478,
-    "v": 0.261,
+    "u": 0.4991,
+    "v": 0.2533,
     "pyf": [
      "zhewei",
      "zhewei"
@@ -73988,8 +73982,8 @@ window.PLAYBOOK = {
     "search": [
      "更衣室"
     ],
-    "u": 0.658,
-    "v": 0.239,
+    "u": 0.6522,
+    "v": 0.2503,
     "pyf": [
      "",
      ""
@@ -74004,8 +73998,8 @@ window.PLAYBOOK = {
     "search": [
      "CT箱"
     ],
-    "u": 0.695,
-    "v": 0.246,
+    "u": 0.7409,
+    "v": 0.2575,
     "pyf": [
      "ctxiang",
      "ctxiang"
@@ -74021,8 +74015,8 @@ window.PLAYBOOK = {
      "警家",
      "CT出生点"
     ],
-    "u": 0.815,
-    "v": 0.235,
+    "u": 0.8152,
+    "v": 0.2295,
     "pyf": [
      "jingjia",
      "jingjia",
@@ -74040,8 +74034,8 @@ window.PLAYBOOK = {
      "B包点",
      "B点"
     ],
-    "u": 0.561,
-    "v": 0.7585,
+    "u": 0.5648,
+    "v": 0.7694,
     "pyf": [
      "bbaodian",
      "bbaodian",
@@ -74058,8 +74052,8 @@ window.PLAYBOOK = {
     "search": [
      "B斜坡"
     ],
-    "u": 0.56,
-    "v": 0.71,
+    "u": 0.5699,
+    "v": 0.6703,
     "pyf": [
      "b",
      "b"
@@ -74090,8 +74084,8 @@ window.PLAYBOOK = {
     "search": [
      "二层"
     ],
-    "u": 0.585,
-    "v": 0.731,
+    "u": 0.5716,
+    "v": 0.7159,
     "pyf": [
      "erceng",
      "erceng"
@@ -74107,8 +74101,8 @@ window.PLAYBOOK = {
      "B忍者位",
      "忍者位"
     ],
-    "u": 0.598,
-    "v": 0.774,
+    "u": 0.5995,
+    "v": 0.7341,
     "pyf": [
      "bzhewei",
      "bzhewei",
@@ -74125,8 +74119,8 @@ window.PLAYBOOK = {
     "search": [
      "活门"
     ],
-    "u": 0.545,
-    "v": 0.774,
+    "u": 0.6115,
+    "v": 0.77,
     "pyf": [
      "men",
      "men"
@@ -74137,28 +74131,12 @@ window.PLAYBOOK = {
     ]
    },
    {
-    "name": "死点",
-    "search": [
-     "死点"
-    ],
-    "u": 0.508,
-    "v": 0.776,
-    "pyf": [
-     "sidian",
-     "sidian"
-    ],
-    "pyi": [
-     "sd",
-     "sd"
-    ]
-   },
-   {
     "name": "死门",
     "search": [
      "死门"
     ],
-    "u": 0.472,
-    "v": 0.764,
+    "u": 0.5078,
+    "v": 0.7974,
     "pyf": [
      "simen",
      "simen"
@@ -74174,8 +74152,8 @@ window.PLAYBOOK = {
      "B管道",
      "管道"
     ],
-    "u": 0.438,
-    "v": 0.746,
+    "u": 0.5625,
+    "v": 0.8011,
     "pyf": [
      "bdao",
      "bdao",
@@ -74192,8 +74170,8 @@ window.PLAYBOOK = {
     "search": [
      "管道外"
     ],
-    "u": 0.418,
-    "v": 0.7275,
+    "u": 0.6115,
+    "v": 0.8008,
     "pyf": [
      "daowai",
      "daowai"
@@ -74209,8 +74187,8 @@ window.PLAYBOOK = {
      "K2",
      "洗手间"
     ],
-    "u": 0.33,
-    "v": 0.76,
+    "u": 0.6622,
+    "v": 0.7697,
     "pyf": [
      "k2shoujian",
      "k2",
@@ -74227,8 +74205,8 @@ window.PLAYBOOK = {
     "search": [
      "K1走廊"
     ],
-    "u": 0.622,
-    "v": 0.799,
+    "u": 0.575,
+    "v": 0.815,
     "pyf": [
      "k1zou",
      "k1zou"
@@ -74243,8 +74221,8 @@ window.PLAYBOOK = {
     "search": [
      "K1楼梯"
     ],
-    "u": 0.638,
-    "v": 0.834,
+    "u": 0.6383,
+    "v": 0.8213,
     "pyf": [
      "k1louti",
      "k1louti"
@@ -74260,8 +74238,8 @@ window.PLAYBOOK = {
      "K1大厅",
      "K1"
     ],
-    "u": 0.685,
-    "v": 0.8175,
+    "u": 0.6856,
+    "v": 0.8364,
     "pyf": [
      "k1da",
      "k1da",
@@ -74272,6 +74250,22 @@ window.PLAYBOOK = {
      "k1d",
      "k1"
     ]
+   },
+   {
+    "name": "死点",
+    "search": [
+     "死点"
+    ],
+    "u": 0.6075,
+    "v": 0.7902,
+    "pyf": [
+     "sidian",
+     "sidian"
+    ],
+    "pyi": [
+     "sd",
+     "sd"
+    ]
    }
   ],
   "de_vertigo": [
@@ -74281,8 +74275,8 @@ window.PLAYBOOK = {
      "B包点",
      "B点"
     ],
-    "u": 0.207,
-    "v": 0.1135,
+    "u": 0.2236,
+    "v": 0.1181,
     "pyf": [
      "bbaodian",
      "bbaodian",
@@ -74299,8 +74293,8 @@ window.PLAYBOOK = {
     "search": [
      "柱子"
     ],
-    "u": 0.235,
-    "v": 0.1225,
+    "u": 0.1586,
+    "v": 0.091,
     "pyf": [
      "zi",
      "zi"
@@ -74315,8 +74309,8 @@ window.PLAYBOOK = {
     "search": [
      "三箱"
     ],
-    "u": 0.262,
-    "v": 0.104,
+    "u": 0.26,
+    "v": 0.1021,
     "pyf": [
      "sanxiang",
      "sanxiang"
@@ -74347,8 +74341,8 @@ window.PLAYBOOK = {
     "search": [
      "一箱"
     ],
-    "u": 0.148,
-    "v": 0.1475,
+    "u": 0.1735,
+    "v": 0.1582,
     "pyf": [
      "yixiang",
      "yixiang"
@@ -74379,8 +74373,8 @@ window.PLAYBOOK = {
     "search": [
      "电箱"
     ],
-    "u": 0.245,
-    "v": 0.1525,
+    "u": 0.3221,
+    "v": 0.1226,
     "pyf": [
      "dianxiang",
      "dianxiang"
@@ -74395,8 +74389,8 @@ window.PLAYBOOK = {
     "search": [
      "跳台"
     ],
-    "u": 0.302,
-    "v": 0.159,
+    "u": 0.4178,
+    "v": 0.1428,
     "pyf": [
      "tiaotai",
      "tiaotai"
@@ -74411,8 +74405,8 @@ window.PLAYBOOK = {
     "search": [
      "老跳台"
     ],
-    "u": 0.275,
-    "v": 0.169,
+    "u": 0.2327,
+    "v": 0.1747,
     "pyf": [
      "laotiaotai",
      "laotiaotai"
@@ -74428,8 +74422,8 @@ window.PLAYBOOK = {
      "木板",
      "双架位"
     ],
-    "u": 0.222,
-    "v": 0.1725,
+    "u": 0.2133,
+    "v": 0.197,
     "pyf": [
      "banshuangjiawei",
      "ban",
@@ -74497,8 +74491,8 @@ window.PLAYBOOK = {
     "search": [
      "匪一楼"
     ],
-    "u": 0.505,
-    "v": 0.2325,
+    "u": 0.2088,
+    "v": 0.8617,
     "pyf": [
      "feiyilou",
      "feiyilou"
@@ -74548,8 +74542,8 @@ window.PLAYBOOK = {
     "search": [
      "发电机"
     ],
-    "u": 0.128,
-    "v": 0.361,
+    "u": 0.2207,
+    "v": 0.3058,
     "pyf": [
      "dianji",
      "dianji"
@@ -74564,8 +74558,8 @@ window.PLAYBOOK = {
     "search": [
      "匪二楼"
     ],
-    "u": 0.148,
-    "v": 0.395,
+    "u": 0.3062,
+    "v": 0.3075,
     "pyf": [
      "feierlou",
      "feierlou"
@@ -74580,8 +74574,8 @@ window.PLAYBOOK = {
     "search": [
      "后路"
     ],
-    "u": 0.475,
-    "v": 0.2725,
+    "u": 0.4361,
+    "v": 0.2653,
     "pyf": [
      "houlu",
      "houlu"
@@ -74597,8 +74591,8 @@ window.PLAYBOOK = {
      "中路",
      "mid"
     ],
-    "u": 0.362,
-    "v": 0.2725,
+    "u": 0.3221,
+    "v": 0.2702,
     "pyf": [
      "zhonglu",
      "zhonglu",
@@ -74615,8 +74609,8 @@ window.PLAYBOOK = {
     "search": [
      "中路箱子"
     ],
-    "u": 0.335,
-    "v": 0.2575,
+    "u": 0.4395,
+    "v": 0.2311,
     "pyf": [
      "zhongluxiangzi",
      "zhongluxiangzi"
@@ -74631,8 +74625,8 @@ window.PLAYBOOK = {
     "search": [
      "中厅"
     ],
-    "u": 0.362,
-    "v": 0.2175,
+    "u": 0.317,
+    "v": 0.2192,
     "pyf": [
      "zhong",
      "zhong"
@@ -74647,8 +74641,8 @@ window.PLAYBOOK = {
     "search": [
      "电梯房"
     ],
-    "u": 0.455,
-    "v": 0.294,
+    "u": 0.4543,
+    "v": 0.2966,
     "pyf": [
      "diantifang",
      "diantifang"
@@ -74663,8 +74657,8 @@ window.PLAYBOOK = {
     "search": [
      "电梯间"
     ],
-    "u": 0.408,
-    "v": 0.3175,
+    "u": 0.3859,
+    "v": 0.314,
     "pyf": [
      "diantijian",
      "diantijian"
@@ -74679,8 +74673,8 @@ window.PLAYBOOK = {
     "search": [
      "A连接"
     ],
-    "u": 0.512,
-    "v": 0.3075,
+    "u": 0.5528,
+    "v": 0.2482,
     "pyf": [
      "alianjie",
      "alianjie"
@@ -74695,8 +74689,8 @@ window.PLAYBOOK = {
     "search": [
      "狙位"
     ],
-    "u": 0.545,
-    "v": 0.28,
+    "u": 0.6935,
+    "v": 0.2146,
     "pyf": [
      "juwei",
      "juwei"
@@ -74711,8 +74705,8 @@ window.PLAYBOOK = {
     "search": [
      "后门"
     ],
-    "u": 0.578,
-    "v": 0.276,
+    "u": 0.6189,
+    "v": 0.1944,
     "pyf": [
      "houmen",
      "houmen"
@@ -74727,8 +74721,8 @@ window.PLAYBOOK = {
     "search": [
      "外围"
     ],
-    "u": 0.602,
-    "v": 0.2575,
+    "u": 0.7892,
+    "v": 0.2568,
     "pyf": [
      "wai",
      "wai"
@@ -74759,8 +74753,8 @@ window.PLAYBOOK = {
     "search": [
      "白箱"
     ],
-    "u": 0.598,
-    "v": 0.336,
+    "u": 0.6115,
+    "v": 0.3465,
     "pyf": [
      "baixiang",
      "baixiang"
@@ -74775,8 +74769,8 @@ window.PLAYBOOK = {
     "search": [
      "A小"
     ],
-    "u": 0.498,
-    "v": 0.344,
+    "u": 0.5061,
+    "v": 0.3274,
     "pyf": [
      "axiao",
      "axiao"
@@ -74810,8 +74804,8 @@ window.PLAYBOOK = {
     "search": [
      "A平台"
     ],
-    "u": 0.672,
-    "v": 0.304,
+    "u": 0.6394,
+    "v": 0.3864,
     "pyf": [
      "apingtai",
      "apingtai"
@@ -74826,8 +74820,8 @@ window.PLAYBOOK = {
     "search": [
      "沙袋"
     ],
-    "u": 0.645,
-    "v": 0.311,
+    "u": 0.7294,
+    "v": 0.3824,
     "pyf": [
      "shadai",
      "shadai"
@@ -74842,8 +74836,8 @@ window.PLAYBOOK = {
     "search": [
      "大坡"
     ],
-    "u": 0.762,
-    "v": 0.314,
+    "u": 0.5842,
+    "v": 0.3331,
     "pyf": [
      "da",
      "da"
@@ -74858,8 +74852,8 @@ window.PLAYBOOK = {
     "search": [
      "小坡"
     ],
-    "u": 0.728,
-    "v": 0.336,
+    "u": 0.6633,
+    "v": 0.3661,
     "pyf": [
      "xiao",
      "xiao"
@@ -74875,8 +74869,8 @@ window.PLAYBOOK = {
      "黄布",
      "铁板"
     ],
-    "u": 0.692,
-    "v": 0.3225,
+    "u": 0.546,
+    "v": 0.3656,
     "pyf": [
      "huangban",
      "huang",
@@ -74894,8 +74888,8 @@ window.PLAYBOOK = {
      "下层一箱",
      "一箱"
     ],
-    "u": 0.44,
-    "v": 0.776,
+    "u": 0.5443,
+    "v": 0.7504,
     "pyf": [
      "xiacengyixiang",
      "xiacengyixiang",
@@ -74913,8 +74907,8 @@ window.PLAYBOOK = {
      "下层木板",
      "木板"
     ],
-    "u": 0.48,
-    "v": 0.76,
+    "u": 0.5545,
+    "v": 0.7042,
     "pyf": [
      "xiacengbanshuangjiawei",
      "xiacengban",
@@ -74932,8 +74926,8 @@ window.PLAYBOOK = {
      "下层B楼梯",
      "B楼梯"
     ],
-    "u": 0.19,
-    "v": 0.6675,
+    "u": 0.1957,
+    "v": 0.719,
     "pyf": [
      "xiacengblouti",
      "xiacengblouti",
@@ -74950,8 +74944,8 @@ window.PLAYBOOK = {
     "search": [
      "B连接"
     ],
-    "u": 0.205,
-    "v": 0.68,
+    "u": 0.3022,
+    "v": 0.7261,
     "pyf": [
      "blianjie",
      "blianjie"
@@ -74966,8 +74960,8 @@ window.PLAYBOOK = {
     "search": [
      "连接"
     ],
-    "u": 0.352,
-    "v": 0.726,
+    "u": 0.3614,
+    "v": 0.7643,
     "pyf": [
      "lianjie",
      "lianjie"
@@ -74982,8 +74976,8 @@ window.PLAYBOOK = {
     "search": [
      "长廊"
     ],
-    "u": 0.402,
-    "v": 0.75,
+    "u": 0.4218,
+    "v": 0.7469,
     "pyf": [
      "",
      ""
@@ -74998,8 +74992,8 @@ window.PLAYBOOK = {
     "search": [
      "桥"
     ],
-    "u": 0.472,
-    "v": 0.736,
+    "u": 0.4885,
+    "v": 0.7267,
     "pyf": [
      "",
      ""
@@ -75015,8 +75009,8 @@ window.PLAYBOOK = {
      "A坡下",
      "叉车"
     ],
-    "u": 0.62,
-    "v": 0.8275,
+    "u": 0.5762,
+    "v": 0.7988,
     "pyf": [
      "axiachache",
      "axia",
@@ -75033,8 +75027,8 @@ window.PLAYBOOK = {
     "search": [
      "电梯间下"
     ],
-    "u": 0.502,
-    "v": 0.79,
+    "u": 0.4645,
+    "v": 0.8056,
     "pyf": [
      "diantijianxia",
      "diantijianxia"
@@ -75049,8 +75043,8 @@ window.PLAYBOOK = {
     "search": [
      "厕所"
     ],
-    "u": 0.572,
-    "v": 0.841,
+    "u": 0.3181,
+    "v": 0.8105,
     "pyf": [
      "cesuo",
      "cesuo"
@@ -75065,8 +75059,8 @@ window.PLAYBOOK = {
     "search": [
      "下层黄布"
     ],
-    "u": 0.552,
-    "v": 0.801,
+    "u": 0.5346,
+    "v": 0.8549,
     "pyf": [
      "xiacenghuangban",
      "xiacenghuang"
@@ -75081,8 +75075,8 @@ window.PLAYBOOK = {
     "search": [
      "下层大坡"
     ],
-    "u": 0.702,
-    "v": 0.799,
+    "u": 0.5859,
+    "v": 0.8301,
     "pyf": [
      "xiacengda",
      "xiacengda"
@@ -75097,8 +75091,8 @@ window.PLAYBOOK = {
     "search": [
      "下层小坡"
     ],
-    "u": 0.645,
-    "v": 0.874,
+    "u": 0.5825,
+    "v": 0.7674,
     "pyf": [
      "xiacengxiao",
      "xiacengxiao"
@@ -75106,6 +75100,22 @@ window.PLAYBOOK = {
     "pyi": [
      "xcx",
      "xcx"
+    ]
+   },
+   {
+    "name": "警家连接",
+    "search": [
+     "警家连接"
+    ],
+    "u": 0.5044,
+    "v": 0.1762,
+    "pyf": [
+     "jingjialianjie",
+     "jingjialianjie"
+    ],
+    "pyi": [
+     "jjlj",
+     "jjlj"
     ]
    }
   ]
