@@ -517,6 +517,11 @@ def load_callouts():
                     or not (0 <= c["u"] <= 1 and 0 <= c["v"] <= 1):
                 problems.append(["WARN", "data/callouts.json",
                                  f"{map_key}:{c.get('name')} 的 u/v 必须是 0~1 数字"])
+            # I70：报点框大小倍数（可选；查看器按 0.8~1.6 钳制显示，lint 只拦明显写错的）
+            if "scale" in c and (not isinstance(c["scale"], (int, float)) or isinstance(c["scale"], bool)
+                                 or not (0.5 <= c["scale"] <= 2.5)):
+                problems.append(["WARN", "data/callouts.json",
+                                 f"{map_key}:{c.get('name')} 的 scale（报点框大小倍数）必须是 0.5~2.5 的数字"])
             if not c.get("search"):
                 problems.append(["WARN", "data/callouts.json",
                                  f"{map_key}:{c.get('name')} 缺 search 关键词（点击过滤用）"])

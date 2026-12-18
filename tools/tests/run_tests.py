@@ -3243,6 +3243,165 @@ def s6_pixels(page, base):
     page.set_viewport_size({"width": 1280, "height": 720})
 
 
+@case("I70/报点框大小：编辑器手柄拖拽/倍数框改 scale（钳制、留空=1）→ 暂存并写盘；报点图与选点图同比例显示")
+def i70_callout_scale(page, base):
+    goto(page, base)
+    H.mw_click(page, '#tabs button[data-tab="tactics"]')
+    page.wait_for_timeout(300)
+    # 报点图默认 1 倍：字号 15px、没有写 --cs 以外的尺寸变化
+    fs0 = page.evaluate("() => getComputedStyle(document.querySelector('.callout-layer .callout-label')).fontSize")
+    assert fs0 == "15px", f"报点框默认字号应为 15px，实际 {fs0}"
+    cl = page.evaluate("() => [NaN, -1, 0, 'x', 9, 0.2, 1.25].map(clampCalScale)")
+    assert cl == [1, 1, 1, 1, 1.6, 0.8, 1.25], f"clampCalScale：非法/≤0 回落 1，越界钳到 0.8~1.6，实际 {cl}"
+    # 桩（把 data/callouts.json 换成内存文件）必须在编辑器打开之后再装，见下
+    try:
+        set_manage(page, True)
+        H.mw_click(page, "#open-editor")
+        page.wait_for_timeout(400)
+        n = H.mw_count(page, "#editor-wrap .callout-label")
+        assert n > 3 and H.mw_count(page, "#editor-wrap .callout-label .co-rz") == n, "编辑器里每个报点框都应有右下角大小手柄"
+        fs1 = page.evaluate("() => getComputedStyle(document.querySelector('#editor-wrap .callout-label')).fontSize")
+        assert fs1 == "15px", f"编辑器里报点框默认字号应为 15px，实际 {fs1}"
+        # 桩：把 data/callouts.json 换成内存文件（读-改-写链路照常走）。必须在编辑器打开之后再装——
+        # 打开编辑器会跑一次 initFsHandle()，没桥接的页面里它把句柄清空、状态置「未关联」
+        page.wait_for_function("() => fsStatus !== 'init'", timeout=5000)
+        page.evaluate("""() => {
+          window.__calSaved = { h: fsHandle, s: fsStatus };
+          window.__calDisk = JSON.stringify({ de_mirage: allCallouts().de_mirage.map(c => ({ name: c.name, search: c.search, u: c.u, v: c.v })) }, null, 2);
+          fsHandle = { kind: 'file', name: 'callouts.json',
+            queryPermission: async () => 'granted',
+            getFile: async () => ({ text: async () => window.__calDisk }),
+            createWritable: async () => { let buf = ''; return { write: async s => { buf = s; }, close: async () => { window.__calDisk = buf; } }; } };
+          fsStatus = 'ready';
+        }""")
+
+        def label_info(prefer=None):
+            # 挑一个手柄确实拿得到的标签，手势同真人：先指到标签本体（挤在一起时它浮到最前），再看手柄上是不是它；
+            # 被固定栏盖住的不要；名字是别的报点名前缀的也不要（后面按名找标签）。prefer 指定的排最前。
+            cands = page.evaluate("""() => { const all = allCallouts().de_mirage, out = [];
+                for (const b of document.querySelectorAll('#editor-wrap .callout-label')) {
+                  const i = Number(b.dataset.idx), c = all[i], g = b.querySelector('.co-rz').getBoundingClientRect(), r = b.getBoundingClientRect();
+                  out.push({ idx: i, name: c.name, left: b.style.left, top: b.style.top,
+                             gx: g.left + g.width / 2, gy: g.top + g.height / 2, cx: r.left + r.width / 2, cy: r.top + r.height / 2,
+                             prefix: all.some(o => o !== c && o.name.startsWith(c.name)) });
+                } return out; }""")
+            cands.sort(key=lambda o: o["idx"] != prefer)
+            for o in cands:
+                if o["prefix"]:
+                    continue
+                page.mouse.move(o["cx"], o["cy"])
+                page.wait_for_timeout(60)
+                o["z"] = page.evaluate("""(i) => { const b = document.querySelector(`#editor-wrap .callout-label[data-idx="${i}"]`);
+                    const g = b.querySelector('.co-rz').getBoundingClientRect(), at = document.elementFromPoint(g.left + g.width / 2, g.top + g.height / 2);
+                    return at && at.closest('.co-rz') === b.querySelector('.co-rz') ? getComputedStyle(b).zIndex : null; }""", o["idx"])
+                if o["z"]:
+                    return o
+            return None
+
+        def drag_grip(info, k, want_cs, prev):
+            page.mouse.move(info["gx"], info["gy"])
+            page.wait_for_timeout(60)
+            page.mouse.down()
+            page.mouse.move(info["cx"] + (info["gx"] - info["cx"]) * k, info["cy"] + (info["gy"] - info["cy"]) * k, steps=6)
+            page.wait_for_timeout(80)
+            during = page.evaluate("""(i) => { const b = document.querySelector(`#editor-wrap .callout-label[data-idx="${i}"]`);
+                return { cs: b.style.getPropertyValue('--cs'), dragging: b.classList.contains('dragging'),
+                         saved: allCallouts().de_mirage[i].scale }; }""", info["idx"])
+            page.mouse.up()
+            page.wait_for_timeout(200)
+            assert during["cs"] == want_cs and during["dragging"], f"拖拽中应实时缩放（期望 --cs={want_cs}），实际 {during}"
+            assert during["saved"] == prev, f"松手前不应存盘（拖动中 scale 应仍是 {prev!r}），实际 {during['saved']!r}"
+            return during
+
+        def state_of(idx):
+            return page.evaluate("""(i) => { const c = allCallouts().de_mirage[i];
+                const b = document.querySelector(`#editor-wrap .callout-label[data-idx="${i}"]`);
+                return { scale: c.scale, fs: getComputedStyle(b).fontSize, left: b.style.left, top: b.style.top,
+                         cs: b.style.getPropertyValue('--cs'),
+                         row: document.querySelector(`#editor-list .editor-row[data-idx="${i}"] .f-scale`).value }; }""", idx)
+
+        # ① 手柄拖拽放大：指针到标签中心的距离拉到 2 倍 → 钳到上限 1.6；中心点不动；松手才存
+        z0 = page.evaluate("() => getComputedStyle(document.querySelector('#editor-wrap .callout-label')).zIndex")
+        assert z0 == "5", f"没指到的报点框层级应为 5，实际 {z0}"
+        info = label_info()
+        assert info, "编辑器里应至少有一个报点框的大小手柄能拿到"
+        assert info["z"] == "9", f"指到的报点框应浮到最前（挤在一起的标签才拿得到自己的手柄），实际 z-index {info['z']}"
+        drag_grip(info, 2, "1.6", None)
+        st = state_of(info["idx"])
+        assert st["scale"] == 1.6 and st["fs"] == "24px" and st["row"] == "1.6" and st["cs"] == "1.6", f"松手后应存 scale=1.6 且字号 24px：{st}"
+        assert st["left"] == info["left"] and st["top"] == info["top"], f"调大小不得改动报点位置：{st} vs {info}"
+
+        # ①b 同一个标签再往回拖到 0.4 倍距离 → 1.6×0.4=0.64 钳到下限 0.8
+        again = label_info(prefer=info["idx"])
+        assert again and again["idx"] == info["idx"], "放大后同一个手柄应仍拿得到"
+        drag_grip(again, 0.4, "0.8", 1.6)
+        st = state_of(info["idx"])
+        assert st["scale"] == 0.8 and st["fs"] == "12px" and st["row"] == "0.8" and st["cs"] == "0.8", f"缩小后应存 scale=0.8 且字号 12px：{st}"
+
+        # ② 倍数框：正常值 / 越界钳制 / 留空 = 1（显式存 1，免得文件里的旧倍数留下来）；不重画编辑器、焦点不丢
+        idx = info["idx"]
+        row_sel = f'#editor-list .editor-row[data-idx="{idx}"] .f-scale'
+        for typed, want, want_fs in (("0.8", 0.8, "12px"), ("5", 1.6, "24px"), ("0.1", 0.8, "12px"),
+                                     ("", 1, "15px"), ("1.2", 1.2, "18px")):
+            page.fill(row_sel, typed)
+            page.dispatch_event(row_sel, "change")
+            page.wait_for_timeout(120)
+            got = page.evaluate("""([i, sel]) => { const box = document.querySelector(sel), c = allCallouts().de_mirage[i];
+                const b = document.querySelector(`#editor-wrap .callout-label[data-idx="${i}"]`);
+                return { scale: c.scale, fs: getComputedStyle(b).fontSize, box: box.value,
+                         focus: document.activeElement === box }; }""", [idx, row_sel])
+            assert got["scale"] == want and got["fs"] == want_fs and got["box"] == str(want), \
+                f"倍数框输入 {typed!r} 应得 scale={want} 字号 {want_fs} 框内回显 {want}，实际 {got}"
+            assert got["focus"], "改倍数不应重画编辑器（焦点要留在倍数框里，上下箭头才能连按）"
+        bad = page.evaluate("""([i, sel]) => { const box = document.querySelector(sel);
+            box.value = 'abc'; box.dispatchEvent(new Event('change', { bubbles: true }));
+            return { box: box.value, scale: allCallouts().de_mirage[i].scale }; }""", [idx, row_sel])
+        assert bad == {"box": "1", "scale": 1}, f"倍数框里的非法文字应回落 1 倍：{bad}"
+
+        # ③ 写盘：同名点按字段覆盖，scale 要进文件（缺省的 1 也显式落盘）；别的点不带 scale
+        page.evaluate("async () => { await writeCalloutsFileNow(); }")
+        disk = page.evaluate("() => JSON.parse(window.__calDisk).de_mirage")
+        hit = [c for c in disk if c["name"] == info["name"]]
+        assert hit and hit[0]["scale"] == 1, f"写盘后该报点应带 scale=1（缺省值也落盘，盖掉文件里的旧倍数）：{hit}"
+        assert all("scale" not in c for c in disk if c["name"] != info["name"]), "没调过的报点不应写 scale"
+
+        # ③b 对账口径：scale=1 是缺省值——副本写 1、文件（data.js）里没写这个字段，算「文件已收录」不搁置
+        tk = page.evaluate("""(i) => { const c = allCallouts().de_mirage[i], mk = p => ({ points: [p], removed: [] });
+            return { d1: calloutsTakenOver(mk({ ...c, scale: 1 }), 'de_mirage'),
+                     d13: calloutsTakenOver(mk({ ...c, scale: 1.3 }), 'de_mirage'),
+                     moved: calloutsTakenOver(mk({ ...c, scale: 1, u: +(c.u + 0.05).toFixed(4) }), 'de_mirage'),
+                     fileScale: (data.callouts.de_mirage.find(x => x.name === c.name) || {}).scale }; }""", idx)
+        assert tk == {"d1": True, "d13": False, "moved": False, "fileScale": None}, \
+            f"对账：副本 scale=1 应视为缺省、与没写 scale 的文件一致；非缺省倍数/挪过位置才算对不上。实际 {tk}"
+
+        # ④ 调到 1.2 写盘 → 退出编辑器：报点图同比例显示；选点图（选起点/目标弹窗）同样
+        page.fill(row_sel, "1.2")
+        page.dispatch_event(row_sel, "change")
+        page.wait_for_timeout(120)
+        page.evaluate("async () => { await writeCalloutsFileNow(); }")
+        disk = page.evaluate("() => JSON.parse(window.__calDisk).de_mirage")
+        hit = [c for c in disk if c["name"] == info["name"]]
+        assert hit and hit[0]["scale"] == 1.2, f"写盘后该报点应带 scale=1.2：{hit}"
+        H.mw_click(page, "#editor-done")
+        page.wait_for_timeout(350)
+        tb = page.evaluate("""(nm) => { const b = [...document.querySelectorAll('.callout-layer .callout-label')].find(x => x.textContent.startsWith(nm));
+            return b ? { fs: getComputedStyle(b).fontSize, cs: b.style.getPropertyValue('--cs') } : null; }""", info["name"])
+        assert tb == {"fs": "18px", "cs": "1.2"}, f"报点图上的报点框应按 1.2 倍显示：{tb}"
+        pk = page.evaluate("""async (nm) => {
+            openCalloutPicker({ map: 'de_mirage', onDone() {} });
+            await new Promise(r => setTimeout(r, 120));
+            const b = [...document.querySelectorAll('.picker-map .callout-label')].find(x => x.textContent.startsWith(nm));
+            const out = b ? { fs: getComputedStyle(b).fontSize, cs: b.style.getPropertyValue('--cs') } : null;
+            document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+            await new Promise(r => setTimeout(r, 120));
+            return { ...out, closed: !document.querySelector('.picker-overlay') }; }""", info["name"])
+        assert pk == {"fs": "18px", "cs": "1.2", "closed": True}, f"选点图上的报点框应按 1.2 倍显示并可 Esc 关闭：{pk}"
+    finally:
+        # 还原：管理模式、桩句柄（后面的像素比对用默认态；localStorage 在下次 goto 时由 init 脚本清掉）
+        page.evaluate("() => { fsHandle = window.__calSaved.h; fsStatus = window.__calSaved.s; delete window.__calSaved; }")
+        set_manage(page, False)
+
+
 CASES = [
     s1_tab_and_map, s1_type_filter, s1_side_filter, s1_search_tokens,
     s1_chips, s1_sets_toggle,
@@ -3275,6 +3434,7 @@ CASES = [
     i53_bridge,
 r3l22_minimap,
 r3l22_recent_wall_diff,
+    i70_callout_scale,
     s6_pixels,
 ]
 

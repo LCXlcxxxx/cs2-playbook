@@ -27,7 +27,7 @@
 ```text
 AGENTS.md  宪法 | README.md  入口 | index.html  查看器（双击即开）| help.html  使用说明 | **CS2道具速查.exe  桌面版（托盘常驻，首选；build_exe.py 现打，不入 git）** | 一键启动.bat  Python 兜底启动 | 同步并打包.bat  出发布包
 docs/  PROGRESS（台账）DEV UI RECORD BUILD_PLAN PROMPTS CONTENT_IDEAS CHECK-01* iterations/
-data/  maps.json（注册表）+ callouts.json（报点 u/v 0~1）+ glossary.md（术语）+ entries/（条目一 .md 一条）
+data/  maps.json（注册表）+ callouts.json（报点 u/v 0~1，可选 scale=报点框倍数）+ glossary.md（术语）+ entries/（条目一 .md 一条）
 tactics/  战术板一 .md 一板 | assets/  radar/ + js/css/ + icons/ + help/（使用手册配图，随 pack 进发布包）
 media/<map>/<id>/  道具截图（固定槽位，见四）——media/ 入 git；文件夹批量录入/（素材池）原图不入 git（2026-10-28 定稿：录完即弃防膨胀，仅 README/占位说明入库）
 tools/  pb.py（单文件 CLI）+ pb.cmd + **pb_tray.py（托盘 exe 入口）+ build_exe.py（打包脚本）** + pb_app.py（本地桥接服务）+ pin.ahk/pin.bat + pydict.json + harvest.py + friend_import/（朋友跑图收藏 → 核对页的整理工具与清单，开发会话专用）
@@ -82,11 +82,12 @@ timeline:                # 可选（≤20 步；t=倒计时 "M:SS"（1:55=开局
 `media/<map>/<id>/` 固定槽位命名，查看器按序竖排叠角标：`1-stand`（站位，全景含可辨识地标）、`2-aim`（瞄点，准星居中看清对哪条边）、`4-result`（落点&效果，烟墙/火区/闪爆实际范围）。**完整条目至少 3 图，没图不算录完**；宽度上限 1920、png/jpg/webp/**gif**、16:9 原比例；**单图上限 1MB**——网页上传/分拣台/粘贴写入时自动压缩（先降质量后缩宽，看得清为准，小图不重压）；**GIF 动图例外**：原样保留不压缩不缩放（canvas 重编码会丢帧变静图），建议 ≤5MB、超 8MB 传图时提醒；扩展槽（`5-alt` 备选站位、`5-demo` 演示等）按文件名排序追加，个别道具补 `5-landing` 落点视角（不设基础槽）。
 
 ## 五、查看器与战术板行为
-全部交互行为规格在 **docs/UI.md**（顶栏控件、过滤组合语义、列表/详情/编辑器、三图层、Esc 链、键盘动线、留白锚点导航、I19 数据链路的用户可见表现）。硬底线重申：单栏禁双栏（一.1）、正文 ≥18px 角标 ≥15px、file:// 直开且数据只经 `build/data.js` 以 `<script>` 引入（**禁止 fetch JSON**——file:// 被 CORS 拦死）、图片相对路径。
+全部交互行为规格在 **docs/UI.md**（顶栏控件、过滤组合语义、列表/详情/编辑器、三图层、Esc 链、键盘动线、留白锚点导航、I19 数据链路的用户可见表现）。硬底线重申：单栏禁双栏（一.1）、正文 ≥18px 角标 ≥15px（唯一例外：报点框可逐点缩到 0.8 倍 = 12px，见六）、file:// 直开且数据只经 `build/data.js` 以 `<script>` 引入（**禁止 fetch JSON**——file:// 被 CORS 拦死）、图片相对路径。
 
 ## 六、动线与点位坐标
 - 一律存 **0~1 归一化坐标**（u 横向/v 纵向，相对底图宽高），渲染乘实际尺寸，换底图分辨率不失效；底图 `assets/radar/<map>.png` 边长 ≥1024px，**来源和许可必须写进 maps.json**。
 - **定位语义**：报点=区域级，道具图层落点=精准位置（未调点停在报点中心；`pin_origin`/`pin_target(s)` 仅覆写图层画图坐标，报点层与一切匹配/过滤语义不受影响）。
+- **报点框大小（I70，2026-12-18）**：报点可选 `scale`（显示倍数，**0.8~1.6**，缺省 1、缺省不写）——只缩放报点框的字号与内边距，中心仍钉在 u/v，不影响任何匹配/过滤语义；三处（报点图/选点弹窗/编辑器）同比例。下限 0.8（=12px）是「角标 ≥15px」的唯一显式例外，只为化解挤在一起的重叠（用户在 ⚙ 编辑报点里逐点调）。
 
 ## 七、工具（开发会话专用，使用者不可见）
 「同步并打包.bat」（根目录）= `pb build` + `pb pack` + 完成提示，是使用者的唯一"命令"。pb.py 为单文件 CLI 纯标准库：`lint / build / pack / new / shots / verify / migrate-difficulty`，命令明细、shots 规则与 report 内容见 docs/DEV.md。双端对称纪律：徽章/枚举中文表在 pb.py 与 app.js 各一份，改一处必须 grep 另一处。`tools/friend_import/`（2026-12-16）：把朋友的跑图截图收藏整理成「核对页」的开发工具——清单 `manifest_<map>.py` 一颗道具一条判断，`build_review.py` 出核对页，`pack_review.py` 出发给朋友的便携核对包（解压双击 index.html，朋友核对后每图导出一个 JSON 发回）；图像处理与浏览器自测用 Pillow / Playwright（开发会话的可选依赖，不在使用者的任何路径上），规程见同目录 HOWTO.md。

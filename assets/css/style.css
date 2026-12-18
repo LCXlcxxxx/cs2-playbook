@@ -558,13 +558,14 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
 .callout-label {
   position: absolute;
   transform: translate(-50%, -50%);
-  font-size: 15px;
+  /* I70：报点框大小——--cs 由 calLabelStyle 按报点的 scale 写入（缺省 1 = 原 15px / 2px 11px，逐像素不变） */
+  font-size: calc(15px * var(--cs, 1));
   font-weight: 600;
   color: #eef2f8;
   background: rgba(10, 13, 18, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 999px;
-  padding: 2px 11px;
+  padding: calc(2px * var(--cs, 1)) calc(11px * var(--cs, 1));
   cursor: pointer;
   white-space: nowrap;
   z-index: 5;
@@ -621,7 +622,7 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
 .editor-list { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
 .editor-row {
   display: grid;
-  grid-template-columns: 150px 1fr 150px 70px;
+  grid-template-columns: 150px 1fr 200px 70px;   /* I70：第三列多放一个「倍数」框 */
   gap: 8px;
   align-items: center;
 }
@@ -639,6 +640,33 @@ body:not(.pb-manage) .pb-mng { display: none !important; }
   color: var(--text-dim);
   text-align: right;
 }
+/* I70：报点框大小——第三列 = 倍数框 + 坐标 */
+.editor-row .f-geo { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+.editor-row .f-scale-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 14px;
+  color: var(--text-dim);
+  white-space: nowrap;
+  cursor: help;
+}
+.editor-row input.f-scale { width: 56px; font-size: 14px; padding: 3px 5px; text-align: right; }
+/* 报点编辑器里的标签右下角大小手柄（只在这里出现） */
+#editor-wrap .callout-label .co-rz {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: var(--accent);
+  border: 1px solid #fff;
+  cursor: nwse-resize;
+}
+#editor-wrap .callout-label .co-rz:hover { transform: scale(1.25); }
+/* 挤在一起的标签：指到哪个哪个浮到最前，否则被盖住的那个的手柄拿不到（拖动中的 z=10 仍在更上层） */
+#editor-wrap .callout-label:hover { z-index: 9; }
 
 /* ---------- 道具条目编辑器 ---------- */
 

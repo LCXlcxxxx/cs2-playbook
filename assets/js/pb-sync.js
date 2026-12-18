@@ -148,6 +148,8 @@ function cmpMismatch(copy, built, extraSkip, path) {
   if (isPlainObj(copy) && isPlainObj(built)) {
     for (const k of Object.keys(copy)) {
       if (k.startsWith("_") || CMP_SKIP_KEYS.has(k) || (extraSkip && extraSkip.has(k))) continue;
+      // I70：报点框倍数 scale=1 是缺省值——副本写 1、文件里没写这个字段，算一致
+      if (k === "scale" && cmpNorm(copy[k]) === 1) continue;
       const d = cmpMismatch(copy[k], built[k], extraSkip, path ? `${path}.${k}` : k);
       if (d) return d;
     }
@@ -1601,7 +1603,9 @@ function editableCalloutsFor(mapKey) {
   // 取「可编辑数组」：优先本地叠加层该图；否则用内置数据副本（保证新点在完整列表上加）
   const ov = calloutsOverlay();
   if (Array.isArray(ov[mapKey]?.points)) return ov[mapKey].points.slice();
-  return ((data.callouts || {})[mapKey] || []).slice();
+  // 内置数据必须深拷贝（I70 顺手修）：slice() 只换个数组、元素还是 data.callouts 里的原对象，
+  // 第一次改某张图时挪位置/改倍数会直接改掉内存里的磁盘基线——对账正是拿它当「文件里是什么」来比
+  try { return JSON.parse(JSON.stringify((data.callouts || {})[mapKey] || [])); } catch { return []; }
 }
 
 // 写盘成功后的记帐（I19）：刷新 savedAt（显示缓存语义，等下次 build 退役）+ 标记已写

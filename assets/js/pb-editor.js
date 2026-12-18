@@ -556,7 +556,7 @@ function openCalloutPicker({ map, startTab, origin, targets, spots, onDone, onCa
         <img class="radar" src="${mapInfo.radar}" alt="雷达底图" draggable="false">
         ${list.map((c, i) => `
           <button type="button" class="callout-label" data-pi="${i}"
-                  style="left:${c.u * 100}%;top:${c.v * 100}%">${escapeHtml(c.name)}</button>`).join("")}
+                  style="${calLabelStyle(c)}">${escapeHtml(c.name)}</button>`).join("")}
       </div>
       <div class="picker-foot">
         <span class="picker-status"></span>
@@ -1329,6 +1329,16 @@ function openSettings() {
 
 /* ---------------- 报点编辑器 ---------------- */
 
+// I70：报点框大小——每个报点可选 scale（倍数，缺省 1；范围 0.8~1.6，下限保住竖屏上看得清）。标签字号 = 15px × scale、
+// 内边距同比缩放；报点图（pb-tactics）、选点图（openCalloutPicker）、编辑器三处都用 calLabelStyle，改一处三处同步。
+const CAL_SCALE_MIN = 0.8, CAL_SCALE_MAX = 1.6;
+function clampCalScale(x) {
+  return Number.isFinite(x) && x > 0 ? Math.min(CAL_SCALE_MAX, Math.max(CAL_SCALE_MIN, x)) : 1;
+}
+function calLabelStyle(c) {
+  return `left:${c.u * 100}%;top:${c.v * 100}%;--cs:${clampCalScale(Number(c.scale))}`;
+}
+
 function calloutEditor() {
   const mapsWithRadar = mapOrder().filter(m => data.maps[m].radar_exists);   // I29：与顶栏同序
   const el = document.createElement("article");
@@ -1421,7 +1431,7 @@ function refreshFsButton() {
   if (fsStatus === "ready") {
     slot.innerHTML = `<span class="fs-state">自动保存已开启</span>`;
     if (hint && !state.editorPlacing)
-      hint.textContent = "拖动/加删/改名即实时保存到项目文件，首页与选点图同步更新；双击「同步并打包.bat」更新发布包。";
+      hint.textContent = "拖动标签挪位置，拖标签右下角的小方块调报点框大小（挤在一起时指到哪个哪个浮到最前）；加删/改名即实时保存到项目文件，首页与选点图同步更新；双击「同步并打包.bat」更新发布包。";
   } else if (fsStatus === "unsupported") {
     slot.innerHTML = `<span class="fs-state">此浏览器不支持自动保存</span>`;
     if (hint) hint.textContent = "改动保存在浏览器本地；需要同步到文件时用「导出 callouts.json」按钮。";
@@ -1455,13 +1465,16 @@ function refreshEditor(el) {
     <div class="callout-layer">
     ${list.map((c, i) => `
       <button class="callout-label draggable" data-idx="${i}"
-              style="left:${c.u * 100}%;top:${c.v * 100}%">${escapeHtml(c.name)}</button>`).join("")}
+              style="${calLabelStyle(c)}">${escapeHtml(c.name)}<span class="co-rz" title="拖动调整报点框大小" aria-hidden="true"></span></button>`).join("")}
     </div>
     ${state.editorPlacing ? `<div class="placing-mark">点击放置新报点</div>` : ""}`;
 
-  // 拖拽 + 点击跳行（位移 <4px 视为点击，在 startDrag 的 pointerup 里触发）
+  // 拖拽 + 点击跳行（位移 <4px 视为点击，在 startDrag 的 pointerup 里触发）；右下角手柄 = 调大小（I70）
   $$(".callout-label", wrap).forEach(btn => {
-    btn.addEventListener("pointerdown", ev => startDrag(ev, btn, el, mapKey));
+    btn.addEventListener("pointerdown", ev => {
+      if (ev.target.closest(".co-rz")) { startResize(ev, btn, el, mapKey); return; }
+      startDrag(ev, btn, el, mapKey);
+    });
   });
   // 放置新报点
   wrap.onclick = ev => {
@@ -1485,7 +1498,9 @@ function refreshEditor(el) {
       <input class="f-name" value="${escapeHtml(c.name)}" title="报点名">
       <input class="f-search" value="${escapeHtml((c.search || []).join(","))}"
              title="搜索词（逗号分隔），点击该报点时按这些词精确匹配条目的 spots">
-      <span class="f-pos">u${c.u.toFixed(3)} v${c.v.toFixed(3)}</span>
+      <span class="f-geo"><label class="f-scale-wrap" title="报点框大小（倍数，0.8~1.6；留空 = 默认 1 倍）">
+        <input class="f-scale" type="number" min="0.8" max="1.6" step="0.05" value="${c.scale ?? ""}" placeholder="1">倍</label>
+        <span class="f-pos">u${c.u.toFixed(3)} v${c.v.toFixed(3)}</span></span>
       <button class="editor-btn danger" data-del="${i}">删除</button>
     </div>`).join("");
 
@@ -1515,6 +1530,20 @@ function refreshEditor(el) {
       const arr = editableCalloutsFor(mapKey);
       arr[i].search = ev.target.value.split(/[,，]/).map(s => s.trim()).filter(Boolean);
       saveCalloutsForMap(mapKey, arr);
+    });
+    // I70：报点框大小（倍数）。留空/非法 = 1；超出范围钳到 0.8~1.6；一律存显式数值
+    // （写盘是「同名点按字段覆盖」，不存字段会让文件里的旧倍数留下来）。只动这一个标签和
+    // 这个框，不重画编辑器——焦点留在框里，上下箭头可以连按。
+    $(".f-scale", row).addEventListener("change", ev => {
+      const arr = editableCalloutsFor(mapKey);
+      if (!arr[i]) return;
+      const raw = String(ev.target.value).trim();
+      const sc = raw === "" ? 1 : +clampCalScale(Number(raw)).toFixed(2);
+      arr[i].scale = sc;
+      saveCalloutsForMap(mapKey, arr);
+      ev.target.value = String(sc);
+      const btn = $(`#editor-wrap .callout-label[data-idx="${i}"]`, el);
+      if (btn) btn.style.setProperty("--cs", sc);
     });
     $(`[data-del]`, row).addEventListener("click", () => {
       const arr = editableCalloutsFor(mapKey);
@@ -1562,6 +1591,43 @@ function startDrag(ev, btn, el, mapKey) {
   };
   btn.addEventListener("pointermove", move);
   btn.addEventListener("pointerup", up);
+}
+
+// I70：拖报点框右下角手柄调大小——指针到标签中心的距离拉大/缩小多少倍，报点框就放大/缩小多少倍
+// （标签中心始终钉在 u/v 上）。松手才存盘；没拖出变化不存。
+function startResize(ev, btn, el, mapKey) {
+  ev.preventDefault();
+  ev.stopPropagation();
+  const idx = Number(btn.dataset.idx);
+  const start = clampCalScale(Number(editableCalloutsFor(mapKey)[idx]?.scale));
+  const r0 = btn.getBoundingClientRect();
+  const cx = r0.left + r0.width / 2, cy = r0.top + r0.height / 2;
+  const d0 = Math.max(12, Math.hypot(ev.clientX - cx, ev.clientY - cy));
+  btn.setPointerCapture(ev.pointerId);
+  btn.classList.add("dragging");
+  const move = e => {
+    const s = start * Math.hypot(e.clientX - cx, e.clientY - cy) / d0;
+    btn.style.setProperty("--cs", +clampCalScale(s).toFixed(3));
+  };
+  const up = () => {
+    btn.classList.remove("dragging");
+    btn.removeEventListener("pointermove", move);
+    btn.removeEventListener("pointerup", up);
+    btn.removeEventListener("pointercancel", up);
+    const s = +(btn.style.getPropertyValue("--cs") || start);
+    const arr = editableCalloutsFor(mapKey);
+    if (Math.abs(s - start) >= 0.01 && arr[idx]) {
+      arr[idx].scale = +s.toFixed(2);
+      saveCalloutsForMap(mapKey, arr);
+    }
+    const fin = clampCalScale(Number(arr[idx]?.scale));            // 没拖出变化 = 回到原倍数
+    btn.style.setProperty("--cs", fin);
+    const box = $(`.editor-row[data-idx="${idx}"] .f-scale`, el);   // 列表里的倍数框跟着更新
+    if (box) box.value = String(+fin.toFixed(2));
+  };
+  btn.addEventListener("pointermove", move);
+  btn.addEventListener("pointerup", up);
+  btn.addEventListener("pointercancel", up);
 }
 
 // 点地图报点标签 → 编辑列表滚到对应行 + 高亮 + 聚焦名称框

@@ -208,7 +208,7 @@ function calloutMapCard() {
             : `${asOrigin ? `<span class="co-mark o">↗</span>` : ""}${asTarget ? `<span class="co-mark t">●</span>` : ""}`;
         return `
           <button class="callout-label" data-idx="${i}"
-                  style="left:${c.u * 100}%;top:${c.v * 100}%">${escapeHtml(c.name)}${mark}</button>`;
+                  style="${calLabelStyle(c)}">${escapeHtml(c.name)}${mark}</button>`;
       }).join("")}
       </div>`}
     </div>
