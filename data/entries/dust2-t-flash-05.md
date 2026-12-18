@@ -1,0 +1,24 @@
+---
+id: dust2-t-flash-05
+map: de_dust2
+side: T
+type: flash
+click: lmb
+move: stand
+action: direct
+origin: A斜坡
+target: [A 包点]
+title: A大斜坡自助瞬爆闪（瞄点②）
+oneline: 原地左键直投
+difficulty: normal
+phase: [default]
+status: draft
+spots: [A斜坡, A 包点]
+tags: [瞬爆, Ste7en卡卡]
+sets: []
+related: []
+source:
+  kind: video
+  creator: Ste7en卡卡
+  url: "https://space.bilibili.com/2802167"
+---

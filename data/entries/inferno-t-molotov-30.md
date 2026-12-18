@@ -1,0 +1,24 @@
+---
+id: inferno-t-molotov-30
+map: de_inferno
+side: T
+type: molotov
+click: lmb
+move: stand
+action: jump
+origin: 石板
+target: [警家]
+title: 石板上烧警家火
+oneline: 原地左键跳投
+difficulty: normal
+phase: [default]
+status: draft
+spots: [石板, 警家]
+tags: [Ste7en卡卡]
+sets: [石板上扔警家、棺材、死点烟火雷]
+related: []
+source:
+  kind: video
+  creator: Ste7en卡卡
+  url: "https://space.bilibili.com/2802167"
+---

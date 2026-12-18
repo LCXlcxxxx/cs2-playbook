@@ -1,0 +1,26 @@
+---
+id: inferno-t-smoke-17
+map: de_inferno
+side: T
+type: smoke
+click: lmb
+move: stand
+action: jump
+origin: VIP
+target: [连接]
+title: VIP下封连接隔断烟（瞄点①）
+oneline: 原地左键跳投
+difficulty: normal
+phase: [default]
+status: draft
+spots: [VIP, 连接]
+tags: [Ste7en卡卡]
+sets: [VIP下一点五封烟]
+related: []
+source:
+  kind: video
+  creator: Ste7en卡卡
+  url: "https://space.bilibili.com/2802167"
+---
+
+连接烟和连接隔断烟都是封连接的，一颗深一颗隔断口，按局面用

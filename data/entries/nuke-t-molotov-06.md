@@ -1,0 +1,26 @@
+---
+id: nuke-t-molotov-06
+map: de_nuke
+side: T
+type: molotov
+click: lmb
+move: stand
+action: direct
+origin: 山上/水箱
+target: [黄房]
+title: 水塔烧黄房上、横梁火
+oneline: 原地左键直投
+difficulty: normal
+phase: [default]
+status: draft
+spots: [山上/水箱, 黄房]
+tags: [Ste7en卡卡]
+sets: []
+related: []
+source:
+  kind: video
+  creator: Ste7en卡卡
+  url: "https://space.bilibili.com/2802167"
+---
+
+聊天栏地名「核燃料储存仓」=水箱（山上）；一张火烧黄房顶和横梁两块

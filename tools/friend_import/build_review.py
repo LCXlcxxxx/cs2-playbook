@@ -177,6 +177,9 @@ html = tpl.replace("__DATA__", payload)
 PAGE.write_text(html, encoding="utf-8", newline="\n")
 
 n_flag = sum(1 for r in rows if r["flags"])
+if "dump" in _opts:   # --dump=<文件>：把核对页的初始条目另存一份 JSON（朋友发回的结果要和它逐条对比）
+    Path(_opts["dump"]).write_text(json.dumps({"map": MAP, "builtAt": data["builtAt"], "rows": rows}, ensure_ascii=False, indent=1),
+                                   encoding="utf-8", newline="\n")
 n_inc = sum(1 for r in rows if r["include"])
 print(f"{MAP}：{len(rows)} 颗，其中带疑问 {n_flag} 颗，默认导入 {n_inc} 颗，默认不导 {len(rows) - n_inc} 颗")
 print(f"战术包 {len({r['set'] for r in rows if r['set']})} 个；带站位图 {sum(1 for r in rows if any(i['slot'] == '1-stand' for i in r['images']))} 颗，"

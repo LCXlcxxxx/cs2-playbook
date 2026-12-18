@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-16T22:27:22",
- "builtAt": "2026-12-16T14:27:22Z",
+ "generated_at": "2026-12-18T20:10:54",
+ "builtAt": "2026-12-18T12:10:54Z",
  "SCHEMA": {
   "entry": [
    {
@@ -618,6 +618,17521 @@ window.PLAYBOOK = {
   }
  },
  "entries": [
+  {
+   "id": "ancient-ct-molotov-01",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "跳台",
+   "target": [
+    "B 凹槽"
+   ],
+   "title": "跳台满烧B小凹槽火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "B 凹槽"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在跳台上往 B小凹槽里烧（清聚在凹槽里准备进 B 的 T）",
+   "pyf": [
+    "tiaotaimanshaobxiaohuo",
+    "tiaotai",
+    "b"
+   ],
+   "pyi": [
+    "ttmsbxh",
+    "tt",
+    "b"
+   ]
+  },
+  {
+   "id": "ancient-ct-molotov-02",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "二道",
+   "target": [
+    "B 凹槽"
+   ],
+   "title": "二道烧B小凹槽火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二道",
+    "B 凹槽"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "erdaoshaobxiaohuo",
+    "erdao",
+    "b"
+   ],
+   "pyi": [
+    "edsbxh",
+    "ed",
+    "b"
+   ]
+  },
+  {
+   "id": "ancient-ct-molotov-03",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "二道",
+   "target": [
+    "B 双架位"
+   ],
+   "title": "二道烧双架狙击箱火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二道",
+    "B 双架位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『双架狙击箱』对应到报点表的『B 双架位』",
+   "pyf": [
+    "erdaoshaoshuangjiajuxianghuo",
+    "erdao",
+    "bshuangjiawei"
+   ],
+   "pyi": [
+    "edssjjxh",
+    "ed",
+    "bsjw"
+   ]
+  },
+  {
+   "id": "ancient-ct-molotov-04",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "底线",
+   "target": [
+    "B 包点"
+   ],
+   "title": "底线烧B包点火（双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "底线",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点按编号各配一张效果图，落点都在 B 字箱前同一片——三种扔法任选",
+   "pyf": [
+    "dixianshaobbaodianhuoshuangjiantiaotou",
+    "dixian",
+    "bbaodian"
+   ],
+   "pyi": [
+    "dxsbbdhsjtt",
+    "dx",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-ct-molotov-05",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "底线",
+   "target": [
+    "B 包点"
+   ],
+   "title": "底线烧B包点火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "底线",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点按编号各配一张效果图，落点都在 B 字箱前同一片——三种扔法任选",
+   "pyf": [
+    "dixianshaobbaodianhuozhanli",
+    "dixian",
+    "bbaodian"
+   ],
+   "pyi": [
+    "dxsbbdhzl",
+    "dx",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-ct-molotov-06",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "底线",
+   "target": [
+    "B 包点"
+   ],
+   "title": "底线烧B包点火（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "底线",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点按编号各配一张效果图，落点都在 B 字箱前同一片——三种扔法任选",
+   "pyf": [
+    "dixianshaobbaodianhuotiaotou",
+    "dixian",
+    "bbaodian"
+   ],
+   "pyi": [
+    "dxsbbdhtt",
+    "dx",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-ct-molotov-07",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "二箱"
+   ],
+   "title": "警家长廊烧大箱火（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "二箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "大箱在 A 包点上，落点记到『A 包点』",
+   "pyf": [
+    "jingjiashaodaxianghuotiaotou",
+    "jingjia",
+    "erxiang"
+   ],
+   "pyi": [
+    "jjsdxhtt",
+    "jj",
+    "ex"
+   ]
+  },
+  {
+   "id": "ancient-ct-molotov-08",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "A 包点"
+   ],
+   "title": "警家长廊烧大箱火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种瞄点按扩展名配的效果图（jpg 配 jpg、png 配 png）；大箱在 A 包点上，落点记到『A 包点』",
+   "pyf": [
+    "jingjiashaodaxianghuozhanli",
+    "jingjia",
+    "abaodian"
+   ],
+   "pyi": [
+    "jjsdxhzl",
+    "jj",
+    "abd"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-01",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "A厅"
+   ],
+   "title": "A包点封A厅烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "A厅"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "abaodianfengayan",
+    "abaodian",
+    "a"
+   ],
+   "pyi": [
+    "abdfay",
+    "abd",
+    "a"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-02",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 包点",
+   "target": [
+    "B门"
+   ],
+   "title": "B包点黑屋补B门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "B门"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "完美平台录的、没印阵营（练习服显示飞行 5.7 秒、反弹 6–7 次）",
+   "pyf": [
+    "bbaodianheiwububmenyan",
+    "bbaodian",
+    "bmen"
+   ],
+   "pyi": [
+    "bbdhwbbmy",
+    "bbd",
+    "bm"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-03",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B 凹槽",
+   "target": [
+    "B门"
+   ],
+   "title": "B小凹槽补B门烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 凹槽",
+    "B门"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "T 从 B小凹槽往 B门补烟（拦 CT 从 B门出来偷袭）",
+   "pyf": [
+    "bxiaobubmenyan",
+    "b",
+    "bmen"
+   ],
+   "pyi": [
+    "bxbbmy",
+    "b",
+    "bm"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-04",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "小黑屋",
+   "target": [
+    "B斜坡"
+   ],
+   "title": "黑屋封B长烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "小黑屋",
+    "B斜坡"
+   ],
+   "tags": [
+    "回防",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋烧B包死点、封B长烟（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "heiwufengbyan",
+    "xiaoheiwu",
+    "b"
+   ],
+   "pyi": [
+    "hwfby",
+    "xhw",
+    "b"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-05",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "二道",
+   "target": [
+    "B斜坡"
+   ],
+   "title": "二道封B长烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二道",
+    "B斜坡"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "二道封B长、黑屋满封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "erdaofengbyan",
+    "erdao",
+    "b"
+   ],
+   "pyi": [
+    "edfby",
+    "ed",
+    "b"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-06",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "二道",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "二道满封黑屋烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二道",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "二道封B长、黑屋满封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习服显示飞行 9.3 秒、反弹 5 次",
+   "pyf": [
+    "erdaomanfengheiwuyan",
+    "erdao",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "edmfhwy",
+    "ed",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-07",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "二道",
+   "target": [
+    "B门"
+   ],
+   "title": "二道封B门烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二道",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种瞄点按编号各配一张效果图，落点看起来是同一处——留一个也行",
+   "pyf": [
+    "erdaofengbmenyanmiaodian",
+    "erdao",
+    "bmen"
+   ],
+   "pyi": [
+    "edfbmymd",
+    "ed",
+    "bm"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-08",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "二道",
+   "target": [
+    "B门"
+   ],
+   "title": "二道封B门烟（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二道",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "erdaofengbmenyanmiaodian",
+    "erdao",
+    "bmen"
+   ],
+   "pyi": [
+    "edfbmymd",
+    "ed",
+    "bm"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-09",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "底线",
+   "target": [
+    "B斜坡"
+   ],
+   "title": "底线回防封B长烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "底线",
+    "B斜坡"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "底线回防烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "dixianhuifangfengbyan",
+    "dixian",
+    "b"
+   ],
+   "pyi": [
+    "dxhffby",
+    "dx",
+    "b"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-10",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "底线",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "底线回防封黑屋烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "底线",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "底线回防烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "dixianhuifangfengheiwuyan",
+    "dixian",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "dxhffhwy",
+    "dx",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-11",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "底线",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "底线警家口封小黑屋烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "底线",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『底线警家口』是底线靠警家一侧的口子，起点记到『底线』",
+   "pyf": [
+    "dixianjingjiakoufengxiaoheiwuyan",
+    "dixian",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "dxjjkfxhwy",
+    "dx",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-12",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "B斜坡"
+   ],
+   "title": "警家出生位封B长烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "B斜坡"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-12/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-ct-smoke-12/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_ancient/ancient-ct-smoke-12/5-alt2.jpg"
+    },
+    {
+     "slot": "5-alt3",
+     "label": "5-alt3",
+     "path": "media/de_ancient/ancient-ct-smoke-12/5-alt3.jpg"
+    },
+    {
+     "slot": "5-alt4",
+     "label": "5-alt4",
+     "path": "media/de_ancient/ancient-ct-smoke-12/5-alt4.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "五个出生位各有一张瞄点，按自己出生在第几号位选对应的扔（五张共用一张效果图）",
+   "pyf": [
+    "jingjiachushengweifengbyan",
+    "jingjia",
+    "b"
+   ],
+   "pyi": [
+    "jjcswfby",
+    "jj",
+    "b"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-13",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "B门"
+   ],
+   "title": "警家出生位封B门烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-13/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-ct-smoke-13/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_ancient/ancient-ct-smoke-13/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "按出生位选对应的瞄点；练习服显示飞行 7–8 秒、反弹 7 次",
+   "pyf": [
+    "jingjiachushengweifengbmenyan",
+    "jingjia",
+    "bmen"
+   ],
+   "pyi": [
+    "jjcswfbmy",
+    "jj",
+    "bm"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-14",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "警家回防封甜甜圈烟（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家回防封甜甜圈（站立扔、跳投）、A厅口烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-ct-smoke-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "jingjiahuifangfengyanzhanli",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjhffyzl",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-15",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "警家回防封甜甜圈烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-ct-smoke-15/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『回防封甜甜圈烟（站立扔）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "jingjiahuifangfengyantiaotou",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjhffytt",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-16",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A厅"
+   ],
+   "title": "警家回防封A厅口烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A厅"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家回防封甜甜圈（站立扔、跳投）、A厅口烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiahuifangfengakouyan",
+    "jingjia",
+    "a"
+   ],
+   "pyi": [
+    "jjhffaky",
+    "jj",
+    "a"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-17",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A大"
+   ],
+   "title": "警家回防封A大烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A大"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家回防烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-ct-smoke-17/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "jingjiahuifangfengadayan",
+    "jingjia",
+    "ada"
+   ],
+   "pyi": [
+    "jjhffady",
+    "jj",
+    "ad"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-18",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "警家回防封甜甜圈烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家回防烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiahuifangfengyan",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjhffy",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-19",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "匪口"
+   ],
+   "title": "警家封A厅匪口烟（瞄点①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "匪口"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种瞄点按编号各配一张效果图，落点看起来是同一处——留一个也行",
+   "pyf": [
+    "jingjiafengafeikouyanmiaodian",
+    "jingjia",
+    "feikou"
+   ],
+   "pyi": [
+    "jjfafkymd",
+    "jj",
+    "fk"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-20",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "匪口"
+   ],
+   "title": "警家封A厅匪口烟（瞄点②）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "匪口"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiafengafeikouyanmiaodian",
+    "jingjia",
+    "feikou"
+   ],
+   "pyi": [
+    "jjfafkymd",
+    "jj",
+    "fk"
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-21",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "凹槽"
+   ],
+   "title": "警家封中路凹槽烟（瞄点①）",
+   "oneline": "原地右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "凹槽"
+   ],
+   "tags": [
+    "灭火",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『灭火烟』我理解成中路凹槽被对方烧了火时能扔下去浇灭的烟；两种瞄点落点看起来是同一处，留一个也行",
+   "pyf": [
+    "jingjiafengzhongluyanmiaodian",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjfzlymd",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-ct-smoke-22",
+   "map": "de_ancient",
+   "side": "CT",
+   "type": "smoke",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "凹槽"
+   ],
+   "title": "警家封中路凹槽烟（瞄点②）",
+   "oneline": "原地右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "凹槽"
+   ],
+   "tags": [
+    "灭火",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-ct-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-ct-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiafengzhongluyanmiaodian",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjfzlymd",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-flash-01",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B门后点扔B包点瞬爆闪",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "B 包点"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bmenhoudianbbaodianshunbaoshan",
+    "bmen",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bmhdbbdsbs",
+    "bm",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-02",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "小黑屋",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "小黑屋口扔反弹瞬爆闪（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "小黑屋"
+   ],
+   "tags": [
+    "瞬爆",
+    "反弹",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-flash-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "xiaoheiwukoufandanshunbaoshanmiaodian",
+    "xiaoheiwu",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "xhwkfdsbsmd",
+    "xhw",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-03",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "小黑屋",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "小黑屋口扔反弹瞬爆闪（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "小黑屋"
+   ],
+   "tags": [
+    "瞬爆",
+    "反弹",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和站位按编号配对",
+   "pyf": [
+    "xiaoheiwukoufandanshunbaoshanmiaodian",
+    "xiaoheiwu",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "xhwkfdsbsmd",
+    "xhw",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-04",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "小黑屋",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "小黑屋口扔反弹瞬爆闪（最简单瞄点③）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "小黑屋"
+   ],
+   "tags": [
+    "瞬爆",
+    "反弹",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-flash-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "朋友说这是最简单的一版，建议先用这个",
+   "pyf": [
+    "xiaoheiwukoufandanshunbaoshanmiaodian",
+    "xiaoheiwu",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "xhwkfdsbsmd",
+    "xhw",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-05",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "小黑屋",
+   "target": [
+    "B 包点"
+   ],
+   "title": "黑屋出黑屋闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "小黑屋",
+    "B 包点"
+   ],
+   "tags": [
+    "瞬爆",
+    "不白自己",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋瞬爆不白自己闪"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "heiwuchuheiwushan",
+    "xiaoheiwu",
+    "bbaodian"
+   ],
+   "pyi": [
+    "hwchws",
+    "xhw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-06",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "猎豹房",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "猎豹房进黑屋闪（第二版）",
+   "oneline": "原地右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "猎豹房",
+    "小黑屋"
+   ],
+   "tags": [
+    "瞬爆",
+    "不白自己",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋瞬爆不白自己闪"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "baofangjinheiwushandier",
+    "baofang",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bfjhwsde",
+    "bf",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-07",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B小/连接",
+   "target": [
+    "猎豹房"
+   ],
+   "title": "侧门猎豹房闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "猎豹房"
+   ],
+   "tags": [
+    "瞬爆",
+    "不白自己",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋瞬爆不白自己闪"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "cemenbaofangshan",
+    "bxiaolianjie",
+    "baofang"
+   ],
+   "pyi": [
+    "cmbfs",
+    "bxlj",
+    "bf"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-08",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "rmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "猎豹房",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "猎豹房进黑屋闪（第一版）",
+   "oneline": "蹲下右键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "猎豹房",
+    "小黑屋"
+   ],
+   "tags": [
+    "瞬爆",
+    "不白自己",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下右键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『进黑屋闪（第二版）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "baofangjinheiwushandiyi",
+    "baofang",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bfjhwsdy",
+    "bf",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-flash-09",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "flash",
+   "click": "rmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "猎豹房",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "猎豹房进黑屋闪（第三版）",
+   "oneline": "蹲下右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "猎豹房",
+    "小黑屋"
+   ],
+   "tags": [
+    "瞬爆",
+    "不白自己",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·右键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-flash-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-flash-09/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-t-flash-09/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "第三版有两张瞄点共用一张效果图，我并成了一条；和『进黑屋闪（第二版）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "baofangjinheiwushandisan",
+    "baofang",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bfjhwsds",
+    "bf",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-01",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "遗迹"
+   ],
+   "title": "A包烧遗迹口火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "遗迹"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从包点烧遗迹口（CT 回防的入口）",
+   "pyf": [
+    "abaoshaokouhuo",
+    "abaodian",
+    ""
+   ],
+   "pyi": [
+    "abskh",
+    "abd",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-02",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "A厅",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A厅满烧大箱、忍者箱火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A厅",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-02/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-t-molotov-02/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_ancient/ancient-t-molotov-02/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一张火盖住大箱和忍者箱两个位置；大箱、忍者箱都在 A 包点上，落点记到『A 包点』；『精细瞄点』是开镜放大版",
+   "pyf": [
+    "amanshaodaxiangzhexianghuo",
+    "a",
+    "abaodian"
+   ],
+   "pyi": [
+    "amsdxzxh",
+    "a",
+    "abd"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-03",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "run",
+   "action": "direct",
+   "origin": "A厅",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A厅烧树位火",
+   "oneline": "跑左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A厅",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-03/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-t-molotov-03/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『树位』是包点墙上带树的花坛，落点记到『A 包点』",
+   "pyf": [
+    "ashaoweihuo",
+    "a",
+    "abaodian"
+   ],
+   "pyi": [
+    "aswh",
+    "a",
+    "abd"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-04",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B小/连接",
+   "target": [
+    "二道"
+   ],
+   "title": "B小烧二道火（瞄点①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "二道"
+   ],
+   "tags": [
+    "双烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B小丢二道双烧火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-molotov-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "两个瞄点按编号各配一张效果图",
+   "pyf": [
+    "bxiaoshaoerdaohuomiaodian",
+    "bxiaolianjie",
+    "erdao"
+   ],
+   "pyi": [
+    "bxsedhmd",
+    "bxlj",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-05",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B小/连接",
+   "target": [
+    "二道"
+   ],
+   "title": "B小烧二道火（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "二道"
+   ],
+   "tags": [
+    "双烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧二道火（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bxiaoshaoerdaohuomiaodian",
+    "bxiaolianjie",
+    "erdao"
+   ],
+   "pyi": [
+    "bxsedhmd",
+    "bxlj",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-06",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 凹槽",
+   "target": [
+    "跳台"
+   ],
+   "title": "B小凹槽烧跳台火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 凹槽",
+    "跳台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bxiaoshaotiaotaihuo",
+    "b",
+    "tiaotai"
+   ],
+   "pyi": [
+    "bxstth",
+    "b",
+    "tt"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-07",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B小/连接",
+   "target": [
+    "柱子"
+   ],
+   "title": "B小烧B包点柱子后火",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "柱子"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烧柱子后面",
+   "pyf": [
+    "bxiaoshaobbaodianzihouhuo",
+    "bxiaolianjie",
+    "zi"
+   ],
+   "pyi": [
+    "bxsbbdzhh",
+    "bxlj",
+    "z"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-08",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B小/连接",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B小烧B包点死点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『死点』是 B 包点的一个死角位，落点记到『B 包点』",
+   "pyf": [
+    "bxiaoshaobbaodiansidianhuo",
+    "bxiaolianjie",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bxsbbdsdh",
+    "bxlj",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-09",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B斜坡",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "B长烧小黑屋阴人位火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B斜坡",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-09/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-t-molotov-09/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_ancient/ancient-t-molotov-09/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烧小黑屋里躲人的位置；两张『对点』是有没有烟时的瞄点对照",
+   "pyf": [
+    "bshaoxiaoheiwuyinrenweihuo",
+    "b",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bsxhwyrwh",
+    "b",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-10",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "B 包点",
+    "柱子"
+   ],
+   "title": "B门后箱子烧B包死点及柱子前火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "B 包点",
+    "柱子"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-10/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-t-molotov-10/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一张火盖住死点和柱子前两块；『死点』是 B 包点的死角位，记到『B 包点』",
+   "pyf": [
+    "bmenhouxiangzishaobbaosidianziqianhuo",
+    "bmen",
+    "bbaodianzi"
+   ],
+   "pyi": [
+    "bmhxzsbbsdzqh",
+    "bm",
+    "bbdz"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-11",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "二道"
+   ],
+   "title": "B门烧二道火（改版后瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B门烧二道两点火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bmenshaoerdaohuohoumiaodian",
+    "bmen",
+    "erdao"
+   ],
+   "pyi": [
+    "bmsedhhmd",
+    "bm",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-12",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "二道"
+   ],
+   "title": "B门烧二道火（改版后瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧二道火（改版后瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bmenshaoerdaohuohoumiaodian",
+    "bmen",
+    "erdao"
+   ],
+   "pyi": [
+    "bmsedhhmd",
+    "bm",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-13",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "柱子"
+   ],
+   "title": "B门箱子上烧B包点柱子后火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "柱子"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bmenxiangzishangshaobbaodianzihouhuo",
+    "bmen",
+    "zi"
+   ],
+   "pyi": [
+    "bmxzssbbdzhh",
+    "bm",
+    "z"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-14",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "凹槽"
+   ],
+   "title": "中路匪口烧中路凹槽火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "凹槽"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "zhonglufeikoushaozhongluhuo",
+    "feikou",
+    ""
+   ],
+   "pyi": [
+    "zlfkszlh",
+    "fk",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-15",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "跳台"
+   ],
+   "title": "匪家烧跳台火（新版）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "跳台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-molotov-15/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "从匪家烧『跳台』——跳台在中路入口，应该是烧前压到跳台上的 CT",
+   "pyf": [
+    "feijiashaotiaotaihuo",
+    "feijia",
+    "tiaotai"
+   ],
+   "pyi": [
+    "fjstth",
+    "fj",
+    "tt"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-16",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "猎豹房",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "猎豹房烧黑屋阴人位火（瞄点③）",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "猎豹房",
+    "小黑屋"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "满烧黑屋左右阴人火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和效果图按编号配对；朋友说的『左右阴人位』哪张是左哪张是右我分不出来",
+   "pyf": [
+    "baofangshaoheiwuyinrenweihuomiaodian",
+    "baofang",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bfshwyrwhmd",
+    "bf",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-17",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "猎豹房",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "猎豹房烧黑屋阴人位火（瞄点④）",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "猎豹房",
+    "小黑屋"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和效果图按编号配对；朋友说的『左右阴人位』哪张是左哪张是右我分不出来；和『烧黑屋阴人位火（瞄点③）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "baofangshaoheiwuyinrenweihuomiaodian",
+    "baofang",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bfshwyrwhmd",
+    "bf",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-18",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "猎豹房",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "猎豹房烧黑屋阴人位火（瞄点⑤）",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "猎豹房",
+    "小黑屋"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和效果图按编号配对；朋友说的『左右阴人位』哪张是左哪张是右我分不出来；和『烧黑屋阴人位火（瞄点③）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "baofangshaoheiwuyinrenweihuomiaodian",
+    "baofang",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bfshwyrwhmd",
+    "bf",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-19",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "小黑屋",
+   "target": [
+    "B 包点"
+   ],
+   "title": "黑屋烧B包死点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "小黑屋",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋烧B包死点、封B长烟（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『死点』是 B 包点的死角位，落点记到『B 包点』",
+   "pyf": [
+    "heiwushaobbaosidianhuo",
+    "xiaoheiwu",
+    "bbaodian"
+   ],
+   "pyi": [
+    "hwsbbsdh",
+    "xhw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-molotov-20",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "甜甜圈",
+   "target": [
+    "A 包点"
+   ],
+   "title": "甜甜圈烧A包点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "甜甜圈",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-molotov-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-molotov-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "shaoabaodianhuo",
+    "",
+    "abaodian"
+   ],
+   "pyi": [
+    "sabdh",
+    "",
+    "abd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-01",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A厅",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "A厅口封甜甜圈烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A厅",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『A厅口』记到『A厅』",
+   "pyf": [
+    "akoufengyan",
+    "a",
+    ""
+   ],
+   "pyi": [
+    "akfy",
+    "a",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-02",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "A外",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "A厅外封甜甜圈内侧烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A外",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A厅外封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "awaifengneiceyan",
+    "awai",
+    ""
+   ],
+   "pyi": [
+    "awfncy",
+    "aw",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-03",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "A外",
+   "target": [
+    "警家"
+   ],
+   "title": "A厅外封警家烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A外",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A厅外封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "awaifengjingjiayan",
+    "awai",
+    "jingjia"
+   ],
+   "pyi": [
+    "awfjjy",
+    "aw",
+    "jj"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-04",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 包点",
+   "target": [
+    "警家"
+   ],
+   "title": "B包点fake警家烟",
+   "oneline": "左键跳投，落地按“D”可无声",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "警家"
+   ],
+   "tags": [
+    "假烟",
+    "无声",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bbaodianfakejingjiayan",
+    "bbaodian",
+    "jingjia"
+   ],
+   "pyi": [
+    "bbdfakejjy",
+    "bbd",
+    "jj"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-05",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 包点",
+   "target": [
+    "二道"
+   ],
+   "title": "B包点补二道烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "二道"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从包点补的二道烟",
+   "pyf": [
+    "bbaodianbuerdaoyan",
+    "bbaodian",
+    "erdao"
+   ],
+   "pyi": [
+    "bbdbedy",
+    "bbd",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-06",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 凹槽",
+   "target": [
+    "一道"
+   ],
+   "title": "B小凹槽封一道烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 凹槽",
+    "一道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B小凹槽封一、二道烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和效果图按编号配对",
+   "pyf": [
+    "bxiaofengyidaoyanmiaodian",
+    "b",
+    "yidao"
+   ],
+   "pyi": [
+    "bxfydymd",
+    "b",
+    "yd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-07",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 凹槽",
+   "target": [
+    "一道"
+   ],
+   "title": "B小凹槽封一道烟（瞄点②）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 凹槽",
+    "一道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和效果图按编号配对；和『封一道烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bxiaofengyidaoyanmiaodian",
+    "b",
+    "yidao"
+   ],
+   "pyi": [
+    "bxfydymd",
+    "b",
+    "yd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-08",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 凹槽",
+   "target": [
+    "二道"
+   ],
+   "title": "B小凹槽封二道烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 凹槽",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B小凹槽封一、二道烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和效果图按编号配对",
+   "pyf": [
+    "bxiaofengerdaoyanmiaodian",
+    "b",
+    "erdao"
+   ],
+   "pyi": [
+    "bxfedymd",
+    "b",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-09",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 凹槽",
+   "target": [
+    "二道"
+   ],
+   "title": "B小凹槽封二道烟（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 凹槽",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点和效果图按编号配对；和『封二道烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bxiaofengerdaoyanmiaodian",
+    "b",
+    "erdao"
+   ],
+   "pyi": [
+    "bxfedymd",
+    "b",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-10",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B小/连接",
+   "target": [
+    "警家"
+   ],
+   "title": "B小封A包点警家烟",
+   "oneline": "W左键跳投 ，扔完顺势上台子可无声落地",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "警家"
+   ],
+   "tags": [
+    "假烟",
+    "无声",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-10/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "bxiaofengabaodianjingjiayan",
+    "bxiaolianjie",
+    "jingjia"
+   ],
+   "pyi": [
+    "bxfabdjjy",
+    "bxlj",
+    "jj"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-11",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B小/连接",
+   "target": [
+    "一道"
+   ],
+   "title": "B小封一道烟（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "一道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B小封一、二道烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bxiaofengyidaoyanzhanli",
+    "bxiaolianjie",
+    "yidao"
+   ],
+   "pyi": [
+    "bxfydyzl",
+    "bxlj",
+    "yd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-12",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "B小/连接",
+   "target": [
+    "一道"
+   ],
+   "title": "B小封一道烟（双键前跳投）",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "一道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封一道烟（站立扔）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bxiaofengyidaoyanshuangjianqiantiaotou",
+    "bxiaolianjie",
+    "yidao"
+   ],
+   "pyi": [
+    "bxfydysjqtt",
+    "bxlj",
+    "yd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-13",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B小/连接",
+   "target": [
+    "二道"
+   ],
+   "title": "B小封二道烟（左右键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B小封一、二道烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bxiaofengerdaoyanzuoyoujiantiaotou",
+    "bxiaolianjie",
+    "erdao"
+   ],
+   "pyi": [
+    "bxfedyzyjtt",
+    "bxlj",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-14",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B小/连接",
+   "target": [
+    "警家",
+    "底线"
+   ],
+   "title": "B小封警家口烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B小/连接",
+    "警家",
+    "底线"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bxiaofengjingjiakouyan",
+    "bxiaolianjie",
+    "jingjiadixian"
+   ],
+   "pyi": [
+    "bxfjjky",
+    "bxlj",
+    "jjdx"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-15",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "二道"
+   ],
+   "title": "B门后点扔二道烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bmenhoudianerdaoyan",
+    "bmen",
+    "erdao"
+   ],
+   "pyi": [
+    "bmhdedy",
+    "bm",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-16",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "二道"
+   ],
+   "title": "B门封二道烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-16/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "bmenfengerdaoyan",
+    "bmen",
+    "erdao"
+   ],
+   "pyi": [
+    "bmfedy",
+    "bm",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-17",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "B门水渠封黑屋深烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟落得深，盖到小黑屋里侧；完美平台录的、没印阵营（练习服显示飞行 5.6–5.8 秒、反弹 6 次），按用途记 T",
+   "pyf": [
+    "bmenshuifengheiwuyan",
+    "bmenwai",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bmsfhwy",
+    "bmw",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-18",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B门",
+   "target": [
+    "一道"
+   ],
+   "title": "B门封一道烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "一道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B门烧二道两点火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-18/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "效果图是和下面那颗二道火一起拍的（一张图里烟和火都有）",
+   "pyf": [
+    "bmenfengyidaoyan",
+    "bmen",
+    "yidao"
+   ],
+   "pyi": [
+    "bmfydy",
+    "bm",
+    "yd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-19",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "二道"
+   ],
+   "title": "B门烧二道火（配合一道烟）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "效果图是和上面那颗一道烟一起拍的（一张图里烟和火都有）；和『烧二道火（改版后瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bmenshaoerdaohuopeiheyidaoyan",
+    "bmen",
+    "erdao"
+   ],
+   "pyi": [
+    "bmsedhphydy",
+    "bm",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-20",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B门箱子封B包点隔断烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『隔断烟』是把柱子和包点隔开的烟，落点记到『B 包点』",
+   "pyf": [
+    "bmenxiangzifengbbaodiangeduanyantiaotou",
+    "bmen",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bmxzfbbdgdytt",
+    "bm",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-21",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B门",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B门箱子封B包点隔断烟（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法落点看起来一样，留一个也行",
+   "pyf": [
+    "bmenxiangzifengbbaodiangeduanyanzhanli",
+    "bmen",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bmxzfbbdgdyzl",
+    "bm",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-22",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "B门箱子封B包点黑屋烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bmenxiangzifengbbaodianheiwuyan",
+    "bmen",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "bmxzfbbdhwy",
+    "bm",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-23",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "底线"
+   ],
+   "title": "B门箱子封底线箱子烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "底线"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "落在底线的箱子那里",
+   "pyf": [
+    "bmenxiangzifengdixianxiangziyan",
+    "bmen",
+    "dixian"
+   ],
+   "pyi": [
+    "bmxzfdxxzy",
+    "bm",
+    "dx"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-24",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口",
+   "target": [
+    "中路"
+   ],
+   "title": "匪中封中路烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "中路"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feizhongfengzhongluyan",
+    "feikou",
+    "zhonglu"
+   ],
+   "pyi": [
+    "fzfzly",
+    "fk",
+    "zl"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-25",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "匪口封甜甜圈里烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟落在甜甜圈里面",
+   "pyf": [
+    "feikoufengliyan",
+    "feikou",
+    ""
+   ],
+   "pyi": [
+    "fkfly",
+    "fk",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-26",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "警家"
+   ],
+   "title": "匪口封警家烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feikoufengjingjiayan",
+    "feikou",
+    "jingjia"
+   ],
+   "pyi": [
+    "fkfjjy",
+    "fk",
+    "jj"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-27",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "VIP"
+   ],
+   "title": "匪口补VIP烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "VIP"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习服显示飞行 7.5 秒、反弹 6 次",
+   "pyf": [
+    "feikoubuvipyan",
+    "feikou",
+    "vip"
+   ],
+   "pyi": [
+    "fkbvipy",
+    "fk",
+    "vip"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-28",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A外",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "匪家A厅口封甜甜圈烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A外",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiaakoufengyan",
+    "awai",
+    ""
+   ],
+   "pyi": [
+    "fjakfy",
+    "aw",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-29",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "匪家右侧封跳台黑屋烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "小黑屋"
+   ],
+   "tags": [
+    "可混",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟落在小黑屋靠跳台一侧；『可混』我理解成能借着烟混进去",
+   "pyf": [
+    "feijiayoucefengtiaotaiheiwuyan",
+    "feijia",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "fjycftthwy",
+    "fj",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-30",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B 包点"
+   ],
+   "title": "匪家封B包点隔断烟（站位①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-30/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『隔断烟』是把柱子和包点隔开的烟，落点记到『B 包点』",
+   "pyf": [
+    "feijiafengbbaodiangeduanyanzhanwei",
+    "feijia",
+    "bbaodian"
+   ],
+   "pyi": [
+    "fjfbbdgdyzw",
+    "fj",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-31",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B 包点"
+   ],
+   "title": "匪家封B包点隔断烟（站位②）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-31/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "两个站位按编号各配一张瞄点和效果图，落点看起来一样，留一个也行",
+   "pyf": [
+    "feijiafengbbaodiangeduanyanzhanwei",
+    "feijia",
+    "bbaodian"
+   ],
+   "pyi": [
+    "fjfbbdgdyzw",
+    "fj",
+    "bbd"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-32",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中路"
+   ],
+   "title": "匪家封中路烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中路"
+   ],
+   "tags": [
+    "灭火",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『灭火烟』我理解成中路被对方烧了火时能扔下去浇灭的烟（平时也能当封路烟）",
+   "pyf": [
+    "feijiafengzhongluyan",
+    "feijia",
+    "zhonglu"
+   ],
+   "pyi": [
+    "fjfzly",
+    "fj",
+    "zl"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-33",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "匪家封甜甜圈口烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "甜甜圈"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-33/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "落在中路通往甜甜圈的口子上",
+   "pyf": [
+    "feijiafengkouyan",
+    "feijia",
+    ""
+   ],
+   "pyi": [
+    "fjfky",
+    "fj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-34",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "匪家封小黑屋右侧烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-34/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-34/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "落在小黑屋靠右的一侧",
+   "pyf": [
+    "feijiafengxiaoheiwuyouceyan",
+    "feijia",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "fjfxhwycy",
+    "fj",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-35",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "匪家封黑屋前点烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "小黑屋"
+   ],
+   "tags": [
+    "可混",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-35/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-35/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "落在小黑屋靠前（靠 T 侧）的位置；『可混』我理解成能借着烟混进去",
+   "pyf": [
+    "feijiafengheiwuqiandianyan",
+    "feijia",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "fjfhwqdy",
+    "fj",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-36",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "匪家左侧封跳台小黑屋烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "小黑屋"
+   ],
+   "tags": [
+    "可混",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-36/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-36/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟落在小黑屋靠跳台一侧；『可混』我理解成能借着烟混进去",
+   "pyf": [
+    "feijiazuocefengtiaotaixiaoheiwuyan",
+    "feijia",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "fjzcfttxhwy",
+    "fj",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-37",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "小黑屋"
+   ],
+   "title": "匪家底封黑屋烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "小黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-37/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-37/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪家底』是匪家最里面，起点记到『匪家』",
+   "pyf": [
+    "feijiadifengheiwuyan",
+    "feijia",
+    "xiaoheiwu"
+   ],
+   "pyi": [
+    "fjdfhwy",
+    "fj",
+    "xhw"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-38",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "匪家快速封甜甜圈烟（版本②）",
+   "oneline": "跑左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "甜甜圈"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家快速封甜甜圈、警家烟（跑跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-38/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-38/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-38/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-t-smoke-38/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_ancient/ancient-t-smoke-38/5-alt2.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "同一个甜甜圈快烟朋友拍了三版（①跑三步跳投、②带站位和起跳点、③跑到最后跳投），②的图最全我当主版本——三选一即可",
+   "pyf": [
+    "feijiakuaifengyan",
+    "feijia",
+    ""
+   ],
+   "pyi": [
+    "fjkfy",
+    "fj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-39",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "匪家快速封甜甜圈烟（版本①）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "甜甜圈"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-39/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-39/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一个甜甜圈快烟朋友拍了三版（①跑三步跳投、②带站位和起跳点、③跑到最后跳投），②的图最全我当主版本——三选一即可；和『快速封甜甜圈烟（版本②）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiakuaifengyan",
+    "feijia",
+    ""
+   ],
+   "pyi": [
+    "fjkfy",
+    "fj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-40",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "甜甜圈"
+   ],
+   "title": "匪家快速封甜甜圈烟（版本③）",
+   "oneline": "跑左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "甜甜圈"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-40/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-40/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_ancient/ancient-t-smoke-40/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一个甜甜圈快烟朋友拍了三版（①跑三步跳投、②带站位和起跳点、③跑到最后跳投），②的图最全我当主版本——三选一即可；版本③的两张图是完美平台录的、没印阵营；和『快速封甜甜圈烟（版本②）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiakuaifengyan",
+    "feijia",
+    ""
+   ],
+   "pyi": [
+    "fjkfy",
+    "fj",
+    ""
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-41",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "警家"
+   ],
+   "title": "匪家快速封警家烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "警家"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家快速封甜甜圈、警家烟（跑跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-41/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-41/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiakuaifengjingjiayan",
+    "feijia",
+    "jingjia"
+   ],
+   "pyi": [
+    "fjkfjjy",
+    "fj",
+    "jj"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-42",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "二道"
+   ],
+   "title": "匪家封二道快烟",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "二道"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-42/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-42/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-42/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "文件夹名只写了『匪家道具』，里面只有这一颗二道快烟",
+   "pyf": [
+    "feijiafengerdaokuaiyan",
+    "feijia",
+    "erdao"
+   ],
+   "pyi": [
+    "fjfedky",
+    "fj",
+    "ed"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-43",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "跳台",
+   "target": [
+    "VIP"
+   ],
+   "title": "跳台黑屋口封VIP烟",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "VIP"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-43/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-43/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『跳台黑屋口』我拆成起点『跳台』（截图里站位在 T 侧上方的高墙上）",
+   "pyf": [
+    "tiaotaiheiwukoufengvipyan",
+    "tiaotai",
+    "vip"
+   ],
+   "pyi": [
+    "tthwkfvipy",
+    "tt",
+    "vip"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-44",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "A 包点",
+   "target": [
+    "警家"
+   ],
+   "title": "忍者箱补警家烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "警家"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-44/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-44/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后站在忍者箱上补的警家烟；『忍者箱』是 A 包点上的一个箱子，起点记到『A 包点』",
+   "pyf": [
+    "zhexiangbujingjiayan",
+    "abaodian",
+    "jingjia"
+   ],
+   "pyi": [
+    "zxbjjy",
+    "abd",
+    "jj"
+   ]
+  },
+  {
+   "id": "ancient-t-smoke-45",
+   "map": "de_ancient",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台下",
+   "target": [
+    "二道"
+   ],
+   "title": "跳台下封二道烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台下",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_ancient/ancient-t-smoke-45/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_ancient/ancient-t-smoke-45/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_ancient/ancient-t-smoke-45/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tiaotaixiafengerdaoyan",
+    "tiaotaixia",
+    "erdao"
+   ],
+   "pyi": [
+    "ttxfedy",
+    "ttx",
+    "ed"
+   ]
+  },
+  {
+   "id": "anubis-ct-he-01",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "he",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "旋转楼梯"
+   ],
+   "title": "水渠炸楼梯雷（瞄点①）",
+   "oneline": "跑两步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "旋转楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新版炸楼梯雷（跑两步丢）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-he-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-he-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "没印阵营，按用途（炸CT守的楼梯）记T；「新版」是相对旧版说的（旧版没拍）",
+   "pyf": [
+    "shuiloutileimiaodian",
+    "ashuixia",
+    "louti"
+   ],
+   "pyi": [
+    "sltlmd",
+    "asx",
+    "lt"
+   ]
+  },
+  {
+   "id": "anubis-ct-he-02",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "he",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警A小/连接",
+   "target": [
+    "A外"
+   ],
+   "title": "走廊炸A外箱后雷",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "A外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-he-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-he-02/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "4-result"
+   ],
+   "notes": "从连接的走廊往A外箱子后面炸雷（清蹲的T）；截图练习方CT（官方印走廊）",
+   "pyf": [
+    "zouawaixianghoulei",
+    "jingaxiaolianjie",
+    "awai"
+   ],
+   "pyi": [
+    "zawxhl",
+    "jaxlj",
+    "aw"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-01",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警A小/连接",
+   "target": [
+    "A外"
+   ],
+   "title": "A连烧A厅外火",
+   "oneline": "原地双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "A外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-molotov-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "alianshaoawaihuo",
+    "jingaxiaolianjie",
+    "awai"
+   ],
+   "pyi": [
+    "alsawh",
+    "jaxlj",
+    "aw"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-02",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警A小/连接",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A连烧A小道火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-molotov-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "从连接上层的窗户把火丢到下面T过来的小道上，落点和起点同属连接一带",
+   "pyf": [
+    "alianshaoaxiaodaohuo",
+    "jingaxiaolianjie",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "alsaxdh",
+    "jaxlj",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-03",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B 连接",
+   "target": [
+    "B平台"
+   ],
+   "title": "B连烧包点台上火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 连接",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印宫殿内部（B连接那间）；从连接烧台上清T",
+   "pyf": [
+    "blianshaobaodiantaishanghuo",
+    "blianjie",
+    "bpingtai"
+   ],
+   "pyi": [
+    "blsbdtsh",
+    "blj",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-04",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B 连接",
+   "target": [
+    "一柱"
+   ],
+   "title": "B门反弹一柱火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 连接",
+    "一柱"
+   ],
+   "tags": [
+    "反弹",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B门反弹一柱火、三角位火（跑两步扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "反弹=先砸墙再弹到一柱上",
+   "pyf": [
+    "bmenfandanyihuo",
+    "blianjie",
+    "yi"
+   ],
+   "pyi": [
+    "bmfdyh",
+    "blj",
+    "y"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-05",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "后巷/警家",
+   "target": [
+    "凹槽"
+   ],
+   "title": "B门三角位火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后巷/警家",
+    "凹槽"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B门反弹一柱火、三角位火（跑两步扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印巷道（=警家往B的通道）",
+   "pyf": [
+    "bmensanjiaoweihuo",
+    "houjingjia",
+    ""
+   ],
+   "pyi": [
+    "bmsjwh",
+    "hjj",
+    ""
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-06",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "一柱",
+   "target": [
+    "B门外"
+   ],
+   "title": "一柱烧B外贴墙火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "一柱",
+    "B门外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从包点里的一柱烧门外贴墙进来的T；截图练习方是CT（官方印炸弹安放区B）",
+   "pyf": [
+    "yishaobwaitieqianghuo",
+    "yi",
+    "bmenwai"
+   ],
+   "pyi": [
+    "ysbwtqh",
+    "y",
+    "bmw"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-07",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警A小/连接",
+   "target": [
+    "A外"
+   ],
+   "title": "走廊烧A厅外火（瞄点①·CT从走廊扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "A外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "截图官方地名『走廊』，记到『警A小/连接』；从走廊的窗口往 A外水塘里烧",
+   "pyf": [
+    "zoushaoawaihuomiaodianctcongzou",
+    "jingaxiaolianjie",
+    "awai"
+   ],
+   "pyi": [
+    "zsawhmdctcz",
+    "jaxlj",
+    "aw"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-08",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "A外"
+   ],
+   "title": "A包点烧A厅外火（瞄点②·T从包点反清）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "A外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "反清A厅外火（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-molotov-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "abaodianshaoawaihuomiaodiantcongbaodianfanqing",
+    "abaodian",
+    "awai"
+   ],
+   "pyi": [
+    "abdsawhmdtcbdfq",
+    "abd",
+    "aw"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-09",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "A外"
+   ],
+   "title": "A包点烧A厅外火（瞄点③·CT从包点反清）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "A外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三张效果图都烧在A外的水塘一带；瞄点①是 CT 从走廊扔的另一版，瞄点②③是从包点扔的；和『烧A厅外火（瞄点②·T从包点反清）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "abaodianshaoawaihuomiaodianctcongbaodianfanqing",
+    "abaodian",
+    "awai"
+   ],
+   "pyi": [
+    "abdsawhmdctcbdfq",
+    "abd",
+    "aw"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-10",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "隧道",
+   "target": [
+    "喷泉/圆柱"
+   ],
+   "title": "天堂烧柱子火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "隧道",
+    "喷泉/圆柱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印隧道阶梯（天堂那边的楼梯），记到『隧道』；柱子=A包点的圆柱（喷泉/圆柱）",
+   "pyf": [
+    "shaozihuo",
+    "dao",
+    ""
+   ],
+   "pyi": [
+    "szh",
+    "d",
+    ""
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-11",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "隧道",
+   "target": [
+    "喷泉/圆柱"
+   ],
+   "title": "密室烧柱子火",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "隧道",
+    "喷泉/圆柱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "密室封A厅烟、烧柱子火（蹲下扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "shaozihuo",
+    "dao",
+    ""
+   ],
+   "pyi": [
+    "szh",
+    "d",
+    ""
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-12",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黑屋",
+   "target": [
+    "B平台"
+   ],
+   "title": "黑屋烧B包台上死点火（瞄点①·站立扔·CT版）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新黑屋道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从黑屋往台上死点烧（CT回防先烧再进）；截图练习方CT（燃烧弹）",
+   "pyf": [
+    "heiwushaobbaotaishangsidianhuomiaodianzhanlict",
+    "heiwu",
+    "bpingtai"
+   ],
+   "pyi": [
+    "hwsbbtssdhmdzlct",
+    "hw",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-13",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "黑屋",
+   "target": [
+    "死点"
+   ],
+   "title": "黑屋警火烧死点",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新黑屋道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "警火=CT的火（回防烧死点）",
+   "pyf": [
+    "heiwujinghuoshaosidian",
+    "heiwu",
+    "sidian"
+   ],
+   "pyi": [
+    "hwjhssd",
+    "hw",
+    "sd"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-14",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "黑屋",
+   "target": [
+    "B平台"
+   ],
+   "title": "黑屋丢B包台子火",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从黑屋往台子上烧（回防清台上）；截图练习方CT（燃烧弹）",
+   "pyf": [
+    "heiwudiubbaotaizihuo",
+    "heiwu",
+    "bpingtai"
+   ],
+   "pyi": [
+    "hwdbbtzh",
+    "hw",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-15",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "后巷/警家",
+   "target": [
+    "黑屋"
+   ],
+   "title": "警家通道烧黑屋火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后巷/警家",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家回防B区道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiatongdaoshaoheiwuhuo",
+    "houjingjia",
+    "heiwu"
+   ],
+   "pyi": [
+    "jjtdshwh",
+    "hjj",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-ct-molotov-16",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "后巷/警家",
+   "target": [
+    "B平台"
+   ],
+   "title": "警家通道烧B包台上死点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后巷/警家",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "台上死点=B平台上包点边的死角",
+   "pyf": [
+    "jingjiatongdaoshaobbaotaishangsidianhuo",
+    "houjingjia",
+    "bpingtai"
+   ],
+   "pyi": [
+    "jjtdsbbtssdh",
+    "hjj",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-01",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警A小/连接",
+   "target": [
+    "A通"
+   ],
+   "title": "A连封A厅烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A连封A厅烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点落点同一处，二选一",
+   "pyf": [
+    "alianfengayanmiaodian",
+    "jingaxiaolianjie",
+    "atong"
+   ],
+   "pyi": [
+    "alfaymd",
+    "jaxlj",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-02",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警A小/连接",
+   "target": [
+    "A通"
+   ],
+   "title": "A连封A厅烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封A厅烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "alianfengayanmiaodian",
+    "jingaxiaolianjie",
+    "atong"
+   ],
+   "pyi": [
+    "alfaymd",
+    "jaxlj",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-03",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B平台",
+   "target": [
+    "B 水下"
+   ],
+   "title": "B包台上封水下烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B平台",
+    "B 水下"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印B点后方；封的是B侧的水道",
+   "pyf": [
+    "bbaotaishangfengshuixiayan",
+    "bpingtai",
+    "bshuixia"
+   ],
+   "pyi": [
+    "bbtsfsxy",
+    "bpt",
+    "bsx"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-04",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B平台",
+   "target": [
+    "黑屋"
+   ],
+   "title": "B包台子补黑屋外烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B平台",
+    "黑屋"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟落在黑屋口外一带，拦T从水道过来",
+   "pyf": [
+    "bbaotaizibuheiwuwaiyan",
+    "bpingtai",
+    "heiwu"
+   ],
+   "pyi": [
+    "bbtzbhwwy",
+    "bpt",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-05",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "黑屋"
+   ],
+   "title": "警家狙击点封黑屋回防烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-smoke-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "回防时先封黑屋再进点",
+   "pyf": [
+    "jingjiajudianfengheiwuhuifangyan",
+    "jingjia",
+    "heiwu"
+   ],
+   "pyi": [
+    "jjjdfhwhfy",
+    "jj",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-06",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "隧道",
+   "target": [
+    "A通"
+   ],
+   "title": "密室封A厅烟",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "隧道",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "密室封A厅烟、烧柱子火（蹲下扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-smoke-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "朋友叫『密室』，官方印的是隧道阶梯，起点记到『隧道』；站位图配给了这条",
+   "pyf": [
+    "fengayan",
+    "dao",
+    "atong"
+   ],
+   "pyi": [
+    "fay",
+    "d",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-07",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B平台",
+   "target": [
+    "黑屋"
+   ],
+   "title": "B包台上封黑屋口烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B平台",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新黑屋道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "文件夹叫「新黑屋道具」，按截图起点都在黑屋（官方连接渠道）/B台上一带；起点官方印B点后方",
+   "pyf": [
+    "bbaotaishangfengheiwukouyan",
+    "bpingtai",
+    "heiwu"
+   ],
+   "pyi": [
+    "bbtsfhwky",
+    "bpt",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-08",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警A小/连接",
+   "target": [
+    "A通"
+   ],
+   "title": "石墙封A厅烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "石墙=连接口的石墙位（官方印走廊）",
+   "pyf": [
+    "qiangfengayan",
+    "jingaxiaolianjie",
+    "atong"
+   ],
+   "pyi": [
+    "qfay",
+    "jaxlj",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-09",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "后巷/警家",
+   "target": [
+    "B门"
+   ],
+   "title": "警家通道封B门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后巷/警家",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家回防B区道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiatongdaofengbmenyan",
+    "houjingjia",
+    "bmen"
+   ],
+   "pyi": [
+    "jjtdfbmy",
+    "hjj",
+    "bm"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-10",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A外"
+   ],
+   "title": "警家封A厅外烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "截图练习方是CT（官方印CT侧上方）",
+   "pyf": [
+    "jingjiafengawaiyan",
+    "jingjia",
+    "awai"
+   ],
+   "pyi": [
+    "jjfawy",
+    "jj",
+    "aw"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-11",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A通"
+   ],
+   "title": "警家封A厅烟（站位①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家封A厅烟（前跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-smoke-11/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "jingjiafengayanzhanwei",
+    "jingjia",
+    "atong"
+   ],
+   "pyi": [
+    "jjfayzw",
+    "jj",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-12",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A通"
+   ],
+   "title": "警家封A厅烟（站位②）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-smoke-12/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "两个站位两颗烟落点一样，二选一；和『封A厅烟（站位①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "jingjiafengayanzhanwei",
+    "jingjia",
+    "atong"
+   ],
+   "pyi": [
+    "jjfayzw",
+    "jj",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-13",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "跳台"
+   ],
+   "title": "警家封A小跳台烟（瞄点①·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "跳台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家封A小跳台"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "没聊天行（没印阵营）",
+   "pyf": [
+    "jingjiafengaxiaotiaotaiyanmiaodianqiantiaotou",
+    "jingjia",
+    "tiaotai"
+   ],
+   "pyi": [
+    "jjfaxttymdqtt",
+    "jj",
+    "tt"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-14",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "跳台"
+   ],
+   "title": "警家封A小跳台烟（瞄点②·静音走一步跳投）",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "跳台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "静音走一步=Shift+W一步再跳投；和『封A小跳台烟（瞄点①·前跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "jingjiafengaxiaotiaotaiyanmiaodianzouyibutiaotou",
+    "jingjia",
+    "tiaotai"
+   ],
+   "pyi": [
+    "jjfaxttymdzybtt",
+    "jj",
+    "tt"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-15",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "旋转楼梯"
+   ],
+   "title": "警家封楼梯快烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "旋转楼梯"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-15/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_anubis/anubis-ct-smoke-15/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_anubis/anubis-ct-smoke-15/5-alt2.jpg"
+    },
+    {
+     "slot": "5-alt3",
+     "label": "5-alt3",
+     "path": "media/de_anubis/anubis-ct-smoke-15/5-alt3.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "四张瞄点共用一张效果图，按自己站的位置选一张瞄点扔；第④张也可用前跳投；完美平台录的、没印阵营（飞行3.5–6.7秒、反弹5–7次）",
+   "pyf": [
+    "jingjiafengloutikuaiyan",
+    "jingjia",
+    "louti"
+   ],
+   "pyi": [
+    "jjfltky",
+    "jj",
+    "lt"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-16",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "CT 水下"
+   ],
+   "title": "警家封水下烟（蹲下跳投）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "CT 水下"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家封水下烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-smoke-16/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "jingjiafengshuixiayandunxiatiaotou",
+    "jingjia",
+    "ctshuixia"
+   ],
+   "pyi": [
+    "jjfsxydxtt",
+    "jj",
+    "ctsx"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-17",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "CT 水下"
+   ],
+   "title": "警家封水下烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "CT 水下"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-ct-smoke-17/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烟盖在CT一侧的水道上（落点记到CT水下）；起点官方印CT侧上方；两种扔法二选一；和『封水下烟（蹲下跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "jingjiafengshuixiayantiaotou",
+    "jingjia",
+    "ctshuixia"
+   ],
+   "pyi": [
+    "jjfsxytt",
+    "jj",
+    "ctsx"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-18",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A通"
+   ],
+   "title": "警家快速封A厅烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A通"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiakuaifengayan",
+    "jingjia",
+    "atong"
+   ],
+   "pyi": [
+    "jjkfay",
+    "jj",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-ct-smoke-19",
+   "map": "de_anubis",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "后巷/警家",
+   "target": [
+    "黑屋"
+   ],
+   "title": "警家通道回防黑屋烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后巷/警家",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-ct-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-ct-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印巷道（警家往B的通道）",
+   "pyf": [
+    "jingjiatongdaohuifangheiwuyan",
+    "houjingjia",
+    "heiwu"
+   ],
+   "pyi": [
+    "jjtdhfhwy",
+    "hjj",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-flash-01",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黑屋",
+   "target": [
+    "B 包点"
+   ],
+   "title": "小黑屋B包点自助闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B 包点"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "小黑屋自助瞬爆闪"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "出黑屋进包点时给自己弹的瞬爆闪（截图练习方T）",
+   "pyf": [
+    "xiaoheiwubbaodianzizhushan",
+    "heiwu",
+    "bbaodian"
+   ],
+   "pyi": [
+    "xhwbbdzzs",
+    "hw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "anubis-t-flash-02",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黑屋",
+   "target": [
+    "黑屋"
+   ],
+   "title": "小黑屋自助闪（屋里）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "小黑屋自助瞬爆闪"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-flash-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "在黑屋里给自己弹的",
+   "pyf": [
+    "xiaoheiwuzizhushanwuli",
+    "heiwu",
+    "heiwu"
+   ],
+   "pyi": [
+    "xhwzzswl",
+    "hw",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-he-01",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "he",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "A 水下",
+   "target": [
+    "旋转楼梯"
+   ],
+   "title": "水渠炸楼梯雷（瞄点②）",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "旋转楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-he-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-he-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点二选一；和『炸楼梯雷（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "shuiloutileimiaodian",
+    "ashuixia",
+    "louti"
+   ],
+   "pyi": [
+    "sltlmd",
+    "asx",
+    "lt"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-01",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A通",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口烧石墙火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A通",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A厅口满封A连烟、烧石墙火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "石墙=连接口一带CT蹲的石墙位（72号「石墙封A厅烟」那条石墙）",
+   "pyf": [
+    "akoushaoqianghuo",
+    "atong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "aksqh",
+    "at",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-02",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "A通",
+   "target": [
+    "铁门"
+   ],
+   "title": "A厅口烧密室口火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A通",
+    "铁门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "截图里练习方T、站位在主屋口（官方印炸弹安放区A）",
+   "pyf": [
+    "akoushaokouhuo",
+    "atong",
+    "men"
+   ],
+   "pyi": [
+    "akskh",
+    "at",
+    "m"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-03",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A通",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口烧石墙火（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A通",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A厅口烧石墙火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "石墙=连接口的石墙位；两种扔法落点同一片，二选一",
+   "pyf": [
+    "akoushaoqianghuotiaotou",
+    "atong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "aksqhtt",
+    "at",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-04",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A通",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口烧石墙火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A通",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "这张效果图没印聊天行（另一版印了T）；和『烧石墙火（跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "akoushaoqianghuozhanli",
+    "atong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "aksqhzl",
+    "at",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-05",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "A外"
+   ],
+   "title": "A厅外烧脚手架凹槽火",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "A外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烧的是A指示牌墙下垫木板的凹槽，就在A外边上",
+   "pyf": [
+    "awaishaojiaoshoujiahuo",
+    "ashuixia",
+    "awai"
+   ],
+   "pyi": [
+    "awsjsjh",
+    "asx",
+    "aw"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-06",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "A 水下",
+   "target": [
+    "警A小/连接",
+    "A 包点"
+   ],
+   "title": "A外水下烧石墙及包点非预瞄位火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "警A小/连接",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一张火盖住石墙和包点非预瞄位两处；石墙=连接口的石墙位",
+   "pyf": [
+    "awaishuixiashaoqiangbaodianyumiaoweihuo",
+    "ashuixia",
+    "jingaxiaolianjieabaodian"
+   ],
+   "pyi": [
+    "awsxsqbdymwh",
+    "asx",
+    "jaxljabd"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-07",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台",
+   "target": [
+    "中门"
+   ],
+   "title": "A小侧道跳台烧中门火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在跳台上（官方印T侧上方）往中门口下面烧",
+   "pyf": [
+    "axiaocedaotiaotaishaozhongmenhuo",
+    "tiaotai",
+    "zhongmen"
+   ],
+   "pyi": [
+    "axcdttszmh",
+    "tt",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-08",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "跳台",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A小跳台烧石墙箱子火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A小跳台封A连烟、烧石墙箱子火（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-08/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "石墙箱子=连接口石墙位的箱子；效果图共用（配给了上一条）",
+   "pyf": [
+    "axiaotiaotaishaoqiangxiangzihuo",
+    "tiaotai",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "axttsqxzh",
+    "tt",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-09",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "一柱"
+   ],
+   "title": "B外烧一柱火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "一柱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bwaishaoyihuo",
+    "bmenwai",
+    "yi"
+   ],
+   "pyi": [
+    "bwsyh",
+    "bmw",
+    "y"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-10",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B外烧包点火（瞄点①）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B外烧包点火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bwaishaobaodianhuomiaodian",
+    "bmenwai",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bwsbdhmd",
+    "bmw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-11",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B外烧包点火（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-molotov-11/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "瞄点②没标扔法，我按跳投记；站位2配给这条；两种扔法落点同一片，二选一；和『烧包点火（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bwaishaobaodianhuomiaodian",
+    "bmenwai",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bwsbdhmd",
+    "bmw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-12",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "黑屋"
+   ],
+   "title": "B外烧黑屋火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-molotov-12/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "bwaishaoheiwuhuo",
+    "bmenwai",
+    "heiwu"
+   ],
+   "pyi": [
+    "bwshwh",
+    "bmw",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-13",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "黑屋"
+   ],
+   "title": "B外烧黑屋里火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-molotov-13/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "比「B外烧黑屋火」扔得更进屋里，两条近似留一条也行",
+   "pyf": [
+    "bwaishaoheiwulihuo",
+    "bmenwai",
+    "heiwu"
+   ],
+   "pyi": [
+    "bwshwlh",
+    "bmw",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-14",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "桥上",
+   "target": [
+    "中门"
+   ],
+   "title": "中路烧中门凹槽火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "桥上",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-molotov-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-14/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "4-result"
+   ],
+   "notes": "没有效果图（只有瞄点和站位）；凹槽=中门下的凹槽",
+   "pyf": [
+    "zhonglushaozhongmenhuo",
+    "shang",
+    "zhongmen"
+   ],
+   "pyi": [
+    "zlszmh",
+    "s",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-15",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "中门",
+   "target": [
+    "中门"
+   ],
+   "title": "中门烧中门凹槽火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在门上往门下的凹槽里烧（5E显示飞行2.0秒、反弹1次）；没印阵营，按用途记T",
+   "pyf": [
+    "zhongmenshaozhongmenhuo",
+    "zhongmen",
+    "zhongmen"
+   ],
+   "pyi": [
+    "zmszmh",
+    "zm",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-16",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "桥上",
+   "target": [
+    "中门"
+   ],
+   "title": "匪中被封烟烧凹槽火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "桥上",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪中封警中烟、被封烟情况下烧凹槽火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-molotov-16/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "feizhongbeifengyanshaohuo",
+    "shang",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fzbfysh",
+    "s",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-17",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "黑屋"
+   ],
+   "title": "匪出口快速烧进黑屋火",
+   "oneline": "跑左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "黑屋"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-17/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_anubis/anubis-t-molotov-17/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "跑到阴影处再跳投（那张图是起跳位置）",
+   "pyf": [
+    "feichukoukuaishaojinheiwuhuo",
+    "feizhong",
+    "heiwu"
+   ],
+   "pyi": [
+    "fckksjhwh",
+    "fz",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-18",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "桥上",
+   "target": [
+    "中门"
+   ],
+   "title": "桥新中门火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "桥上",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "官方印的叫桥（站在桥上扔）；和「中门凹槽火」同类，朋友标了「新」",
+   "pyf": [
+    "zhongmenhuo",
+    "shang",
+    "zhongmen"
+   ],
+   "pyi": [
+    "zmh",
+    "s",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-19",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A厅口水下烧包点火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新版A厅口水下封天堂烟、烧包点火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "效果图里火烧在A包点地上（和天堂烟一张截图里拍的）",
+   "pyf": [
+    "akoushuixiashaobaodianhuo",
+    "ashuixia",
+    "abaodian"
+   ],
+   "pyi": [
+    "aksxsbdh",
+    "asx",
+    "abd"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-20",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口水下烧石墙新箱火（瞄点①·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新版A厅口水下封天堂烟、烧石墙箱子火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "石墙新箱=A外边上石墙位的新箱子（CT蹲点）；三种扔法各一版任选，对点=对照瞄点",
+   "pyf": [
+    "akoushuixiashaoqiangxianghuomiaodianqiantiaotou",
+    "ashuixia",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "aksxsqxhmdqtt",
+    "asx",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-21",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口水下烧石墙新箱火（瞄点②·跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-21/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_anubis/anubis-t-molotov-21/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧石墙新箱火（瞄点①·前跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "akoushuixiashaoqiangxianghuomiaodiantiaotou",
+    "ashuixia",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "aksxsqxhmdtt",
+    "asx",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-22",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 水下",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口水下烧石墙新箱火（瞄点③·站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-22/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_anubis/anubis-t-molotov-22/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧石墙新箱火（瞄点①·前跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "akoushuixiashaoqiangxianghuomiaodianzhanli",
+    "ashuixia",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "aksxsqxhmdzl",
+    "asx",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-23",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黑屋",
+   "target": [
+    "B 包点"
+   ],
+   "title": "小黑屋烧B包点后火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印连接渠道（=黑屋）；烧包点后方CT蹲的位置",
+   "pyf": [
+    "xiaoheiwushaobbaodianhouhuo",
+    "heiwu",
+    "bbaodian"
+   ],
+   "pyi": [
+    "xhwsbbdhh",
+    "hw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-24",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黑屋",
+   "target": [
+    "B 包点"
+   ],
+   "title": "小黑屋被封烟烧包点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-molotov-24/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-24/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "黑屋被CT封了烟时往包点火里烧（下包后烧点位）；截图练习方T、官方印水渠（黑屋边上）",
+   "pyf": [
+    "xiaoheiwubeifengyanshaobaodianhuo",
+    "heiwu",
+    "bbaodian"
+   ],
+   "pyi": [
+    "xhwbfysbdh",
+    "hw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-25",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "黑屋",
+   "target": [
+    "B平台"
+   ],
+   "title": "黑屋烧B包台上死点火（瞄点②·跳投·T版）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一处死点CT/T两边都练过（CT回防烧点/T下包后烧点位）；截图练习方T（燃烧瓶）；台上死点=B平台上包点边的死角；和『烧B包台上死点火（瞄点①·站立扔·CT版）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "heiwushaobbaotaishangsidianhuomiaodiantiaotout",
+    "heiwu",
+    "bpingtai"
+   ],
+   "pyi": [
+    "hwsbbtssdhmdttt",
+    "hw",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-26",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台",
+   "target": [
+    "中门"
+   ],
+   "title": "楼梯烧中门凹槽火（瞄点①·跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "楼梯烧中门凹槽火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个位置都能烧中门凹槽，各拍了一版，选顺手的用；这版从T侧上方（跳台）扔",
+   "pyf": [
+    "loutishaozhongmenhuomiaodiantiaotou",
+    "tiaotai",
+    "zhongmen"
+   ],
+   "pyi": [
+    "ltszmhmdtt",
+    "tt",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-27",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "警A小/连接",
+   "target": [
+    "中门"
+   ],
+   "title": "楼梯烧中门凹槽火（瞄点②·跑两步扔）",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "这版从走廊扔；和『烧中门凹槽火（瞄点①·跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "loutishaozhongmenhuomiaodianpaoliangbu",
+    "jingaxiaolianjie",
+    "zhongmen"
+   ],
+   "pyi": [
+    "ltszmhmdplb",
+    "jaxlj",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-28",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "旋转楼梯",
+   "target": [
+    "中门"
+   ],
+   "title": "楼梯烧中门凹槽火（瞄点③·跑一步跳投）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "旋转楼梯",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "这版从街道（楼梯）扔；和『烧中门凹槽火（瞄点①·跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "loutishaozhongmenhuomiaodianpaoyibutiaotou",
+    "louti",
+    "zhongmen"
+   ],
+   "pyi": [
+    "ltszmhmdpybtt",
+    "lt",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-molotov-29",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "旋转楼梯",
+   "target": [
+    "中门"
+   ],
+   "title": "楼梯烧中门火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "旋转楼梯",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "楼梯烧中门火、封A连烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-molotov-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-molotov-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "loutishaozhongmenhuo",
+    "louti",
+    "zhongmen"
+   ],
+   "pyi": [
+    "ltszmh",
+    "lt",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-01",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "A通",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口封A连烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A通",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "A厅＝主屋那条道（官方印主屋），起点记到A通；封连接拦CT从走廊回防",
+   "pyf": [
+    "akoufengalianyan",
+    "atong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "akfaly",
+    "at",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-02",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A通",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅口满封A连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A通",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A厅口满封A连烟、烧石墙火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "满封=烟把连接口封满",
+   "pyf": [
+    "akoumanfengalianyan",
+    "atong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "akmfaly",
+    "at",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-03",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A厅外封A连烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在水渠里扔（官方印水渠），朋友叫A厅外，起点记到A水下",
+   "pyf": [
+    "awaifengalianyan",
+    "ashuixia",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "awfaly",
+    "asx",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-04",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A通",
+   "target": [
+    "A2/天堂",
+    "警家"
+   ],
+   "title": "A厅封天堂警家口烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A通",
+    "A2/天堂",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一颗烟盖住天堂和警家口两个方向",
+   "pyf": [
+    "afengjingjiakouyan",
+    "atong",
+    "a2jingjia"
+   ],
+   "pyi": [
+    "afjjky",
+    "at",
+    "a2jj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-05",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "警A小/连接",
+   "target": [
+    "A2/天堂"
+   ],
+   "title": "A小封天堂烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警A小/连接",
+    "A2/天堂"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "没聊天行（没印阵营），按用途（T进A封天堂）记T",
+   "pyf": [
+    "axiaofengyan",
+    "jingaxiaolianjie",
+    "a2"
+   ],
+   "pyi": [
+    "axfy",
+    "jaxlj",
+    "a2"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-06",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "跳台",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "A小跳台封A连烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A小跳台封A连烟、烧石墙箱子火（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "axiaotiaotaifengalianyan",
+    "tiaotai",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "axttfaly",
+    "tt",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-07",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "B 连接"
+   ],
+   "title": "A小道fake B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "B 连接"
+   ],
+   "tags": [
+    "假烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在水渠里扔的（官方印水渠）；fake=假烟，骗CT以为要打B",
+   "pyf": [
+    "axiaodaofakeblianyan",
+    "ashuixia",
+    "blianjie"
+   ],
+   "pyi": [
+    "axdfakebly",
+    "asx",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-08",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台",
+   "target": [
+    "B 连接"
+   ],
+   "title": "A小道封B连烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A小道封B连烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点是同一颗烟三个回合各拍的一版，选一个用",
+   "pyf": [
+    "axiaodaofengblianyanmiaodian",
+    "tiaotai",
+    "blianjie"
+   ],
+   "pyi": [
+    "axdfblymd",
+    "tt",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-09",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台",
+   "target": [
+    "B 连接"
+   ],
+   "title": "A小道封B连烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封B连烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "axiaodaofengblianyanmiaodian",
+    "tiaotai",
+    "blianjie"
+   ],
+   "pyi": [
+    "axdfblymd",
+    "tt",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-10",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台",
+   "target": [
+    "B 连接"
+   ],
+   "title": "A小道封B连烟（瞄点③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封B连烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "axiaodaofengblianyanmiaodian",
+    "tiaotai",
+    "blianjie"
+   ],
+   "pyi": [
+    "axdfblymd",
+    "tt",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-11",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B平台",
+   "target": [
+    "黑屋"
+   ],
+   "title": "B包台子补黑屋烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B平台",
+    "黑屋"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从台上补黑屋的烟（拦CT从水道回防）；截图里练习方是T",
+   "pyf": [
+    "bbaotaizibuheiwuyan",
+    "bpingtai",
+    "heiwu"
+   ],
+   "pyi": [
+    "bbtzbhwy",
+    "bpt",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-12",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "B平台"
+   ],
+   "title": "B外封B包点台上烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B外封B包点台上烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bwaifengbbaodiantaishangyantiaotou",
+    "bmenwai",
+    "bpingtai"
+   ],
+   "pyi": [
+    "bwfbbdtsytt",
+    "bmw",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-13",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "B平台"
+   ],
+   "title": "B外封B包点台上烟（跑一步跳投）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法落点同一处，二选一；和『封B包点台上烟（跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bwaifengbbaodiantaishangyanpaoyibutiaotou",
+    "bmenwai",
+    "bpingtai"
+   ],
+   "pyi": [
+    "bwfbbdtsypybtt",
+    "bmw",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-14",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B门外",
+   "target": [
+    "B 连接"
+   ],
+   "title": "B外封B连烟（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B外封B连烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bwaifengblianyanzhanli",
+    "bmenwai",
+    "blianjie"
+   ],
+   "pyi": [
+    "bwfblyzl",
+    "bmw",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-15",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门外",
+   "target": [
+    "B 连接"
+   ],
+   "title": "B外封B连烟（双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法落点同一处，二选一；和『封B连烟（站立扔）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bwaifengblianyanshuangjiantiaotou",
+    "bmenwai",
+    "blianjie"
+   ],
+   "pyi": [
+    "bwfblysjtt",
+    "bmw",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-16",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B门外",
+   "target": [
+    "B门"
+   ],
+   "title": "B外封B门可混烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "B门"
+   ],
+   "tags": [
+    "可混",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟封在大门口，可以借着烟混进门",
+   "pyf": [
+    "bwaifengbmenkeyan",
+    "bmenwai",
+    "bmen"
+   ],
+   "pyi": [
+    "bwfbmky",
+    "bmw",
+    "bm"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-17",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B门外",
+   "target": [
+    "黑屋"
+   ],
+   "title": "B外封小黑屋烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门外",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bwaifengxiaoheiwuyan",
+    "bmenwai",
+    "heiwu"
+   ],
+   "pyi": [
+    "bwfxhwy",
+    "bmw",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-18",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "中门",
+   "target": [
+    "B 连接"
+   ],
+   "title": "中路中门右侧封B连瀑布烟",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中门",
+    "B 连接"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "中路封警家B连烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "zhongluzhongmenyoucefengblianyan",
+    "zhongmen",
+    "blianjie"
+   ],
+   "pyi": [
+    "zlzmycfbly",
+    "zm",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-19",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "中门",
+   "target": [
+    "B 连接"
+   ],
+   "title": "中路中门左侧封B连瀑布烟（瞄点①）",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中门",
+    "B 连接"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "中路封警家B连烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "完美平台录的、没印阵营（练习服显示飞行8.6秒、反弹6次）",
+   "pyf": [
+    "zhongluzhongmenzuocefengblianyanmiaodian",
+    "zhongmen",
+    "blianjie"
+   ],
+   "pyi": [
+    "zlzmzcfblymd",
+    "zm",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-20",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中门",
+   "target": [
+    "B 连接"
+   ],
+   "title": "中路中门左侧封B连瀑布烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中门",
+    "B 连接"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "左右两个位置同一用途；左侧两种扔法二选一；和『中门左侧封B连瀑布烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "zhongluzhongmenzuocefengblianyanmiaodian",
+    "zhongmen",
+    "blianjie"
+   ],
+   "pyi": [
+    "zlzmzcfblymd",
+    "zm",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-21",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "中门",
+   "target": [
+    "A2/天堂"
+   ],
+   "title": "中门封天堂烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中门",
+    "A2/天堂"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "没聊天行（没印阵营），按用途（T拿中门后封天堂）记T",
+   "pyf": [
+    "zhongmenfengyan",
+    "zhongmen",
+    "a2"
+   ],
+   "pyi": [
+    "zmfy",
+    "zm",
+    "a2"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-22",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "桥上",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪中封B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "桥上",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-smoke-22/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "官方印的叫桥（站在桥上扔）",
+   "pyf": [
+    "feizhongfengblianyan",
+    "shang",
+    "blianjie"
+   ],
+   "pyi": [
+    "fzfbly",
+    "s",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-23",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "桥上",
+   "target": [
+    "警中"
+   ],
+   "title": "匪中封警中烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "桥上",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪中封警中烟、被封烟情况下烧凹槽火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feizhongfengjingzhongyan",
+    "shang",
+    "jingzhong"
+   ],
+   "pyi": [
+    "fzfjzy",
+    "s",
+    "jz"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-24",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "黑屋"
+   ],
+   "title": "匪出口封黑屋深烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-smoke-24/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "匪口/匪出口/匪家出口都是官方『遗址』那块，起点记到匪中；烟落得很深，盖到黑屋里侧",
+   "pyf": [
+    "feichukoufengheiwuyan",
+    "feizhong",
+    "heiwu"
+   ],
+   "pyi": [
+    "fckfhwy",
+    "fz",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-25",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪口封B连烟（瞄点①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪口封B连烟（前跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feikoufengblianyanmiaodian",
+    "feizhong",
+    "blianjie"
+   ],
+   "pyi": [
+    "fkfblymd",
+    "fz",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-26",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪口封B连烟（瞄点②）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点同一颗烟，二选一；和『封B连烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feikoufengblianyanmiaodian",
+    "feizhong",
+    "blianjie"
+   ],
+   "pyi": [
+    "fkfblymd",
+    "fz",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-27",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪中",
+   "target": [
+    "中门"
+   ],
+   "title": "匪口封中路烟（站立扔变式）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-27/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "瞄点上移、改站立扔就变成封中路的烟（朋友原话写在文件名里）；落点记到中门",
+   "pyf": [
+    "feikoufengzhongluyanzhanlibian",
+    "feizhong",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fkfzlyzlb",
+    "fz",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-28",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "匪口广告牌封A连深烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪口广告牌封A连、B连深烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feikoufengalianyan",
+    "feizhong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "fkfaly",
+    "fz",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-29",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪口广告牌封B连深烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪口广告牌封A连、B连深烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-29/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "站在广告牌上往两个连接扔深烟；效果图共用（配给了上一条）",
+   "pyf": [
+    "feikoufengblianyan",
+    "feizhong",
+    "blianjie"
+   ],
+   "pyi": [
+    "fkfbly",
+    "fz",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-30",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪中",
+   "target": [
+    "中门"
+   ],
+   "title": "匪口封中路烟（第二时间）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "第二时间=等CT的先手烟散了再补一颗",
+   "pyf": [
+    "feikoufengzhongluyandiershijian",
+    "feizhong",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fkfzlydesj",
+    "fz",
+    "zm"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-31",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B平台"
+   ],
+   "title": "匪家封B包台上烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家一点四封（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一点四封=站在出生位一点封四路烟（台上/连接/警家包点/黑屋），官方印初始点",
+   "pyf": [
+    "feijiafengbbaotaishangyan",
+    "feijia",
+    "bpingtai"
+   ],
+   "pyi": [
+    "fjfbbtsy",
+    "fj",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-32",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪家封B连烟（瞄点①）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家一点四封（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiafengblianyanmiaodian",
+    "feijia",
+    "blianjie"
+   ],
+   "pyi": [
+    "fjfblymd",
+    "fj",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-33",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪家封B连烟（瞄点②）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-33/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点是两个回合各拍的一版，二选一；和『封B连烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiafengblianyanmiaodian",
+    "feijia",
+    "blianjie"
+   ],
+   "pyi": [
+    "fjfblymd",
+    "fj",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-34",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "警家"
+   ],
+   "title": "匪家封警家包点烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家一点四封（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-34/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-34/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友叫「警家包点烟/警家报点烟」，烟挡在警家往包点看的路上，落点记到警家",
+   "pyf": [
+    "feijiafengjingjiabaodianyan",
+    "feijia",
+    "jingjia"
+   ],
+   "pyi": [
+    "fjfjjbdy",
+    "fj",
+    "jj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-35",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "黑屋"
+   ],
+   "title": "匪家封黑屋烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家一点四封（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-35/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-35/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiafengheiwuyan",
+    "feijia",
+    "heiwu"
+   ],
+   "pyi": [
+    "fjfhwy",
+    "fj",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-36",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪家出口封B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出口B连、B包隔断烟、B包台子烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-36/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-36/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiachukoufengblianyan",
+    "feizhong",
+    "blianjie"
+   ],
+   "pyi": [
+    "fjckfbly",
+    "fz",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-37",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B 包点"
+   ],
+   "title": "匪家出口封B包隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出口B连、B包隔断烟、B包台子烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-37/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-37/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "隔断烟=把包点和回防路线隔开的烟",
+   "pyf": [
+    "feijiachukoufengbbaogeduanyan",
+    "feizhong",
+    "bbaodian"
+   ],
+   "pyi": [
+    "fjckfbbgdy",
+    "fz",
+    "bbd"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-38",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B平台"
+   ],
+   "title": "匪家出口封B包台子烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出口B连、B包隔断烟、B包台子烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-38/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-38/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiachukoufengbbaotaiziyan",
+    "feizhong",
+    "bpingtai"
+   ],
+   "pyi": [
+    "fjckfbbtzy",
+    "fz",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-39",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "匪家出口封A连烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出口封A连烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-39/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-39/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点是同一颗烟三个回合各拍的一版，选一个用",
+   "pyf": [
+    "feijiachukoufengalianyanmiaodian",
+    "feizhong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "fjckfalymd",
+    "fz",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-40",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "匪家出口封A连烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-smoke-40/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-40/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-40/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『封A连烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiachukoufengalianyanmiaodian",
+    "feizhong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "fjckfalymd",
+    "fz",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-41",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "匪家出口封A连烟（瞄点③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-41/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-41/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封A连烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiachukoufengalianyanmiaodian",
+    "feizhong",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "fjckfalymd",
+    "fz",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-42",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "黑屋"
+   ],
+   "title": "匪家出生位快速黑屋烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "黑屋"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-42/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-42/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "完美平台录的、没印阵营（练习服显示飞行8.5秒、反弹6次）；和52号「匪家封黑屋烟」近似，二选一",
+   "pyf": [
+    "feijiachushengweikuaiheiwuyan",
+    "feijia",
+    "heiwu"
+   ],
+   "pyi": [
+    "fjcswkhwy",
+    "fj",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-43",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B门"
+   ],
+   "title": "匪家口封B门延伸烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-43/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-43/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印遗址；「延伸」=烟盖过B门往外延伸的那段（拦水道方向）",
+   "pyf": [
+    "feijiakoufengbmenyanyan",
+    "feizhong",
+    "bmen"
+   ],
+   "pyi": [
+    "fjkfbmyy",
+    "fz",
+    "bm"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-44",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪家右出口封B连烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-smoke-44/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-44/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-44/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "没聊天行（没印阵营），按同系列「匪家出口＝遗址」记到匪中",
+   "pyf": [
+    "feijiayouchukoufengblianyan",
+    "feizhong",
+    "blianjie"
+   ],
+   "pyi": [
+    "fjyckfbly",
+    "fz",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-45",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B平台"
+   ],
+   "title": "匪家封B台上烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B平台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-45/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-45/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "台上=B包点的平台（记到B平台）",
+   "pyf": [
+    "feijiafengbtaishangyan",
+    "feijia",
+    "bpingtai"
+   ],
+   "pyi": [
+    "fjfbtsy",
+    "fj",
+    "bpt"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-46",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "匪中"
+   ],
+   "title": "匪家封中路下水烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "匪中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家封中路下水烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-46/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-46/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiafengzhongluxiashuiyanmiaodian",
+    "feijia",
+    "feizhong"
+   ],
+   "pyi": [
+    "fjfzlxsymd",
+    "fj",
+    "fz"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-47",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "匪中"
+   ],
+   "title": "匪家封中路下水烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "匪中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-47/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-47/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两版瞄点二选一；和『封中路下水烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiafengzhongluxiashuiyanmiaodian",
+    "feijia",
+    "feizhong"
+   ],
+   "pyi": [
+    "fjfzlxsymd",
+    "fj",
+    "fz"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-48",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "黑屋"
+   ],
+   "title": "匪家封黑屋烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "黑屋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-48/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-48/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "没聊天行（没印阵营）；和47号「匪家出生位快速黑屋烟」近似，二选一",
+   "pyf": [
+    "feijiafengheiwuyan",
+    "feijia",
+    "heiwu"
+   ],
+   "pyi": [
+    "fjfhwy",
+    "fj",
+    "hw"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-49",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "A2/天堂"
+   ],
+   "title": "A厅口水下封天堂烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "A2/天堂"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新版A厅口水下封天堂烟、烧包点火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-smoke-49/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-49/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "4-result"
+   ],
+   "notes": "站在水渠里扔（官方印水渠）；没单独的效果图（共用下面那张，站位图配给了这条）",
+   "pyf": [
+    "akoushuixiafengyan",
+    "ashuixia",
+    "a2"
+   ],
+   "pyi": [
+    "aksxfy",
+    "asx",
+    "a2"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-50",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "A 水下",
+   "target": [
+    "A2/天堂"
+   ],
+   "title": "A厅口水下封天堂烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 水下",
+    "A2/天堂"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新版A厅口水下封天堂烟、烧石墙箱子火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-50/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-50/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在水渠里扔（官方印水渠）",
+   "pyf": [
+    "akoushuixiafengyan",
+    "ashuixia",
+    "a2"
+   ],
+   "pyi": [
+    "aksxfy",
+    "asx",
+    "a2"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-51",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B 连接"
+   ],
+   "title": "匪家快封B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B 连接"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-51/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-51/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiakuaifengblianyan",
+    "feijia",
+    "blianjie"
+   ],
+   "pyi": [
+    "fjkfbly",
+    "fj",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-52",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "黑屋",
+   "target": [
+    "B 连接"
+   ],
+   "title": "黑屋封B连烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "新黑屋道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-52/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-52/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从黑屋封连接（拦CT回防）",
+   "pyf": [
+    "heiwufengblianyan",
+    "heiwu",
+    "blianjie"
+   ],
+   "pyi": [
+    "hwfbly",
+    "hw",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-53",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "黑屋",
+   "target": [
+    "B 连接"
+   ],
+   "title": "黑屋外封B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋外封B连、警家通道烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_anubis/anubis-t-smoke-53/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-53/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-53/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在水渠边（黑屋外，官方印水渠）",
+   "pyf": [
+    "heiwuwaifengblianyan",
+    "heiwu",
+    "blianjie"
+   ],
+   "pyi": [
+    "hwwfbly",
+    "hw",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-54",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "黑屋",
+   "target": [
+    "后巷/警家"
+   ],
+   "title": "黑屋外封警家通道烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "后巷/警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋外封B连、警家通道烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-54/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-54/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "警家通道=巷道（CT回防B的路），落点记到后巷/警家",
+   "pyf": [
+    "heiwuwaifengjingjiatongdaoyan",
+    "heiwu",
+    "houjingjia"
+   ],
+   "pyi": [
+    "hwwfjjtdy",
+    "hw",
+    "hjj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-55",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "黑屋",
+   "target": [
+    "B 连接"
+   ],
+   "title": "黑屋外靠墙封B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黑屋",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "黑屋外封B连、警家通道烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-55/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-55/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "靠墙站位版，和第一条封B连烟二选一",
+   "pyf": [
+    "heiwuwaiqiangfengblianyan",
+    "heiwu",
+    "blianjie"
+   ],
+   "pyi": [
+    "hwwqfbly",
+    "hw",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-56",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "旋转楼梯",
+   "target": [
+    "A通"
+   ],
+   "title": "楼梯封A厅过点烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "旋转楼梯",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-56/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-56/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点官方印街道（楼梯那块），记到旋转楼梯；「过点烟」我理解成让队友能安全过点的烟",
+   "pyf": [
+    "loutifengaguodianyan",
+    "louti",
+    "atong"
+   ],
+   "pyi": [
+    "ltfagdy",
+    "lt",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-57",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "旋转楼梯",
+   "target": [
+    "A通"
+   ],
+   "title": "楼梯封A厅防侦查烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "旋转楼梯",
+    "A通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-57/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-57/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "防侦查=不让CT从A厅peek侦查",
+   "pyf": [
+    "loutifengafangyan",
+    "louti",
+    "atong"
+   ],
+   "pyi": [
+    "ltfafy",
+    "lt",
+    "at"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-58",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "旋转楼梯",
+   "target": [
+    "B 连接"
+   ],
+   "title": "楼梯封B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "旋转楼梯",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-58/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-58/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "loutifengblianyan",
+    "louti",
+    "blianjie"
+   ],
+   "pyi": [
+    "ltfbly",
+    "lt",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-59",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "CT 水下",
+   "target": [
+    "警家"
+   ],
+   "title": "楼梯水下封警家烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "CT 水下",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "楼梯水下封警家、B连烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-59/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-59/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在楼梯边的水里扔（官方印水渠），起点记到CT水下——如有误请改",
+   "pyf": [
+    "loutishuixiafengjingjiayan",
+    "ctshuixia",
+    "jingjia"
+   ],
+   "pyi": [
+    "ltsxfjjy",
+    "ctsx",
+    "jj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-60",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "CT 水下",
+   "target": [
+    "B 连接"
+   ],
+   "title": "楼梯水下封B连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "CT 水下",
+    "B 连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "楼梯水下封警家、B连烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-60/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-60/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "loutishuixiafengblianyan",
+    "ctshuixia",
+    "blianjie"
+   ],
+   "pyi": [
+    "ltsxfbly",
+    "ctsx",
+    "blj"
+   ]
+  },
+  {
+   "id": "anubis-t-smoke-61",
+   "map": "de_anubis",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "旋转楼梯",
+   "target": [
+    "警A小/连接"
+   ],
+   "title": "楼梯封A连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "旋转楼梯",
+    "警A小/连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "楼梯烧中门火、封A连烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_anubis/anubis-t-smoke-61/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_anubis/anubis-t-smoke-61/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "loutifengalianyan",
+    "louti",
+    "jingaxiaolianjie"
+   ],
+   "pyi": [
+    "ltfaly",
+    "lt",
+    "jaxlj"
+   ]
+  },
+  {
+   "id": "cache-ct-molotov-01",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "卡车",
+   "target": [
+    "A 包点"
+   ],
+   "title": "卡车死点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "卡车",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A区回防道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-ct-molotov-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站位图和叉车过点隔断烟共用（聊天栏显示也是在卡车扔的）；死点在 A 包点上，落点记到『A 包点』",
+   "pyf": [
+    "kachesidianhuo",
+    "kache",
+    "abaodian"
+   ],
+   "pyi": [
+    "kcsdh",
+    "kc",
+    "abd"
+   ]
+  },
+  {
+   "id": "cache-ct-molotov-02",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二层",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B二层B区回防火（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二层",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "文件夹名没写起点，聊天栏显示是官方地名『天堂』（B二层）扔的；按截图时间配对：瞄点1（43:28）配效果图2（43:30），瞄点2 配效果图1",
+   "pyf": [
+    "bercengbquhuifanghuomiaodian",
+    "berceng",
+    "bbaodian"
+   ],
+   "pyi": [
+    "becbqhfhmd",
+    "bec",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-ct-molotov-03",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B二层",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B二层B区回防火（瞄点②）",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二层",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bercengbquhuifanghuomiaodian",
+    "berceng",
+    "bbaodian"
+   ],
+   "pyi": [
+    "becbqhfhmd",
+    "bec",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-ct-molotov-04",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警中",
+   "target": [
+    "叠人位"
+   ],
+   "title": "山上双烧火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警中",
+    "叠人位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏两颗燃烧瓶都是练习方 CT 在官方地名『中路』扔的",
+   "pyf": [
+    "shangshuangshaohuo",
+    "jingzhong",
+    "renwei"
+   ],
+   "pyi": [
+    "sssh",
+    "jz",
+    "rw"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-01",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "卡车",
+   "target": [
+    "叉车"
+   ],
+   "title": "卡车叉车过点隔断烟（瞄点①）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "卡车",
+    "叉车"
+   ],
+   "tags": [
+    "过点",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A区回防道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-ct-smoke-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-01/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_cache/cache-ct-smoke-01/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_cache/cache-ct-smoke-01/5-alt2.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在卡车的车斗木板上；聊天栏出手位置是官方地名『卡车』",
+   "pyf": [
+    "kachechacheguodiangeduanyanmiaodian",
+    "kache",
+    "chache"
+   ],
+   "pyi": [
+    "kcccgdgdymd",
+    "kc",
+    "cc"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-02",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "卡车",
+   "target": [
+    "叉车"
+   ],
+   "title": "卡车叉车过点隔断烟（瞄点②）",
+   "oneline": "原地左键直投（看 -2y）",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "卡车",
+    "叉车"
+   ],
+   "tags": [
+    "过点",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-ct-smoke-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-02/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_cache/cache-ct-smoke-02/5-alt1.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "同一颗烟的另一种扔法：站着扔、准星压到 -2y，和瞄点①二选一；五张效果图是这颗烟在不同角度拍的，两种扔法通用",
+   "pyf": [
+    "kachechacheguodiangeduanyanmiaodian",
+    "kache",
+    "chache"
+   ],
+   "pyi": [
+    "kcccgdgdymd",
+    "kc",
+    "cc"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-03",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "高速路",
+   "target": [
+    "叉车"
+   ],
+   "title": "CT通道叉车隔断烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "高速路",
+    "叉车"
+   ],
+   "tags": [
+    "过点",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和叉车过点隔断烟落在同一个地方，是另一种扔法（二选一）",
+   "pyf": [
+    "cttongdaochachegeduanyan",
+    "gaolu",
+    "chache"
+   ],
+   "pyi": [
+    "cttdccgdy",
+    "gl",
+    "cc"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-04",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "高速路",
+   "target": [
+    "A厅"
+   ],
+   "title": "A小封A厅烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "高速路",
+    "A厅"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『A小』= 高速路（警家进 A 的近路，截图官方地名 Highway）；A厅 = T 出 A 的那个大厅",
+   "pyf": [
+    "axiaofengayan",
+    "gaolu",
+    "a"
+   ],
+   "pyi": [
+    "axfay",
+    "gl",
+    "a"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-05",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二层",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B二层回防瀑布烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二层",
+    "B 包点"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏出手位置是官方地名『天堂』= B二层；两种瞄点落点略有不同，按需二选一",
+   "pyf": [
+    "bercenghuifangyanmiaodian",
+    "berceng",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bechfymd",
+    "bec",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-06",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二层",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B二层回防瀑布烟（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二层",
+    "B 包点"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bercenghuifangyanmiaodian",
+    "berceng",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bechfymd",
+    "bec",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-07",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "卡车",
+   "target": [
+    "叉车二楼"
+   ],
+   "title": "白车封二楼叉车瀑布烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "卡车",
+    "叉车二楼"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-ct-smoke-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『白车』是高速路边那辆白色卡车（截图官方地名『卡车』）；站在车斗木板上",
+   "pyf": [
+    "baichefengerlouchacheyan",
+    "kache",
+    "chacheerlou"
+   ],
+   "pyi": [
+    "bcfelccy",
+    "kc",
+    "ccel"
+   ]
+  },
+  {
+   "id": "cache-ct-smoke-08",
+   "map": "de_cache",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A厅"
+   ],
+   "title": "警家口封A厅烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A厅"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-ct-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-ct-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏出手位置是官方地名『车站』（警家出生点）",
+   "pyf": [
+    "jingjiakoufengayan",
+    "jingjia",
+    "a"
+   ],
+   "pyi": [
+    "jjkfay",
+    "jj",
+    "a"
+   ]
+  },
+  {
+   "id": "cache-t-flash-01",
+   "map": "de_cache",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "四箱",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A包死点自助闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "四箱",
+    "A 包点"
+   ],
+   "tags": [
+    "不白自己",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏显示出手位置是官方地名『四合院』（四箱一带），练习方 T",
+   "pyf": [
+    "abaosidianzizhushan",
+    "xiang",
+    "abaodian"
+   ],
+   "pyi": [
+    "absdzzs",
+    "x",
+    "abd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-01",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪厅口",
+   "target": [
+    "沙袋"
+   ],
+   "title": "A厅口烧沙袋火（瞄点①）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪厅口",
+    "沙袋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A厅口封警中烟、烧沙袋火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-molotov-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "两种扔法二选一；按文件名编号配对（瞄点1 配效果图1、瞄点2 配效果图2）",
+   "pyf": [
+    "akoushaoshadaihuomiaodian",
+    "feikou",
+    "shadai"
+   ],
+   "pyi": [
+    "akssdhmd",
+    "fk",
+    "sd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-02",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪厅口",
+   "target": [
+    "沙袋"
+   ],
+   "title": "A厅口烧沙袋火（瞄点②）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪厅口",
+    "沙袋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-molotov-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "akoushaoshadaihuomiaodian",
+    "feikou",
+    "shadai"
+   ],
+   "pyi": [
+    "akssdhmd",
+    "fk",
+    "sd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-03",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B厅",
+   "target": [
+    "管房"
+   ],
+   "title": "B厅丢管房死点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B厅",
+    "管房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-molotov-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "聊天栏出手位置是官方地名『B厅』；完美平台录的",
+   "pyf": [
+    "bdiufangsidianhuo",
+    "b",
+    "fang"
+   ],
+   "pyi": [
+    "bdfsdh",
+    "b",
+    "f"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-04",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B厅",
+   "target": [
+    "管房"
+   ],
+   "title": "B厅丢管房箱子后火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B厅",
+    "管房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-molotov-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "bdiufangxiangzihouhuo",
+    "b",
+    "fang"
+   ],
+   "pyi": [
+    "bdfxzhh",
+    "b",
+    "f"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-05",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B厅",
+   "target": [
+    "管房"
+   ],
+   "title": "B厅丢管房管下火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B厅",
+    "管房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "管下在管房里（报点表『管房』的别名）",
+   "pyf": [
+    "bdiufangxiahuo",
+    "b",
+    "fang"
+   ],
+   "pyi": [
+    "bdfxh",
+    "b",
+    "f"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-06",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "凹槽",
+   "target": [
+    "中路"
+   ],
+   "title": "中路凹槽双烧火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "凹槽",
+    "中路"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "完美平台录的、没印阵营（聊天栏只有完美平台的功能提示）；站位和匪厅口是同一个院子的绿铁皮墙角",
+   "pyf": [
+    "zhonglushuangshaohuo",
+    "",
+    "zhonglu"
+   ],
+   "pyi": [
+    "zlssh",
+    "",
+    "zl"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-07",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "中路",
+   "target": [
+    "沙袋"
+   ],
+   "title": "中路管下烧沙袋火",
+   "oneline": "原地双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "沙袋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "zhongluxiashaoshadaihuo",
+    "zhonglu",
+    "shadai"
+   ],
+   "pyi": [
+    "zlxssdh",
+    "zl",
+    "sd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-08",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "阳光房",
+   "target": [
+    "B 包点"
+   ],
+   "title": "阳光房一箱、三箱双烧火",
+   "oneline": "原地右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "阳光房",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "阳光房道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-molotov-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一箱、三箱都在 B 包点上",
+   "pyf": [
+    "guangfangyixiangsanxiangshuangshaohuo",
+    "guangfang",
+    "bbaodian"
+   ],
+   "pyi": [
+    "gfyxsxssh",
+    "gf",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-09",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "阳光房",
+   "target": [
+    "B 包点"
+   ],
+   "title": "阳光房一箱、凹槽火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "阳光房",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "阳光房道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-molotov-09/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-09/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_cache/cache-t-molotov-09/5-alt1.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "这里的凹槽是 B 包点上的一个角落，不是中路那个凹槽",
+   "pyf": [
+    "guangfangyixianghuo",
+    "guangfang",
+    "bbaodian"
+   ],
+   "pyi": [
+    "gfyxh",
+    "gf",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-10",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "阳光房",
+   "target": [
+    "B 包点"
+   ],
+   "title": "阳光房三箱火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "阳光房",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "阳光房道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "guangfangsanxianghuo",
+    "guangfang",
+    "bbaodian"
+   ],
+   "pyi": [
+    "gfsxh",
+    "gf",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-11",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "阳光房",
+   "target": [
+    "B 包点"
+   ],
+   "title": "阳光房包点爆头位火（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "阳光房",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "阳光房道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种瞄点二选一，按编号配对",
+   "pyf": [
+    "guangfangbaodianbaotouweihuomiaodian",
+    "guangfang",
+    "bbaodian"
+   ],
+   "pyi": [
+    "gfbdbtwhmd",
+    "gf",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-t-molotov-12",
+   "map": "de_cache",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "阳光房",
+   "target": [
+    "B 包点"
+   ],
+   "title": "阳光房包点爆头位火（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "阳光房",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "guangfangbaodianbaotouweihuomiaodian",
+    "guangfang",
+    "bbaodian"
+   ],
+   "pyi": [
+    "gfbdbtwhmd",
+    "gf",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-01",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪厅口",
+   "target": [
+    "B 包点"
+   ],
+   "title": "A厅口封B一层烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪厅口",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-smoke-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "截图里的官方地名是『A厅外』（A 厅门外、T 家去中路的那片院子，和『匪厅口封A小烟』是同一个地方），所以起点记到『匪厅口』；B一层 = B 区地面，落点记到『B 包点』",
+   "pyf": [
+    "akoufengbyicengyan",
+    "feikou",
+    "bbaodian"
+   ],
+   "pyi": [
+    "akfbycy",
+    "fk",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-02",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪厅口",
+   "target": [
+    "警中"
+   ],
+   "title": "A厅口封警中烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪厅口",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A厅口封警中烟、烧沙袋火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-smoke-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "截图里的官方地名是『A厅外』（A 厅门外、T 家去中路的那片院子，和『匪厅口封A小烟』是同一个地方），所以起点记到『匪厅口』",
+   "pyf": [
+    "akoufengjingzhongyan",
+    "feikou",
+    "jingzhong"
+   ],
+   "pyi": [
+    "akfjzy",
+    "fk",
+    "jz"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-03",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "B连接",
+   "target": [
+    "B二层"
+   ],
+   "title": "B连封B二层烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B连接",
+    "B二层"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "截图官方地名『两厅连接』",
+   "pyf": [
+    "blianfengbercengyan",
+    "blianjie",
+    "berceng"
+   ],
+   "pyi": [
+    "blfbecy",
+    "blj",
+    "bec"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-04",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B连接",
+   "target": [
+    "叉车"
+   ],
+   "title": "B连封叉车烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B连接",
+    "叉车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B连封叉车、A包隔断烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "截图官方地名『Useless』（B连靠中路那一头）；两种瞄点二选一，按编号配对",
+   "pyf": [
+    "blianfengchacheyanmiaodian",
+    "blianjie",
+    "chache"
+   ],
+   "pyi": [
+    "blfccymd",
+    "blj",
+    "cc"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-05",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B连接",
+   "target": [
+    "叉车"
+   ],
+   "title": "B连封叉车烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B连接",
+    "叉车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "blianfengchacheyanmiaodian",
+    "blianjie",
+    "chache"
+   ],
+   "pyi": [
+    "blfccymd",
+    "blj",
+    "cc"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-06",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B连接",
+   "target": [
+    "A 包点"
+   ],
+   "title": "B连封A包隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B连接",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B连封叉车、A包隔断烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "blianfengabaogeduanyan",
+    "blianjie",
+    "abaodian"
+   ],
+   "pyi": [
+    "blfabgdy",
+    "blj",
+    "abd"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-07",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B 包点"
+   ],
+   "title": "中路山下封B一层烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "中路山下封B一层二层烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏出手位置是官方地名『中路』；B一层 = B 区地面",
+   "pyf": [
+    "zhongluxiafengbyicengyanmiaodian",
+    "feizhong",
+    "bbaodian"
+   ],
+   "pyi": [
+    "zlxfbycymd",
+    "fz",
+    "bbd"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-08",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪中",
+   "target": [
+    "B二层"
+   ],
+   "title": "中路山下封B二层烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪中",
+    "B二层"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "中路山下封B一层二层烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "zhongluxiafengbercengyanmiaodian",
+    "feizhong",
+    "berceng"
+   ],
+   "pyi": [
+    "zlxfbecymd",
+    "fz",
+    "bec"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-09",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "A 包点"
+   ],
+   "title": "中路管下封A包点侦查烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏出手位置都是官方地名『中路』",
+   "pyf": [
+    "zhongluxiafengabaodianyan",
+    "zhonglu",
+    "abaodian"
+   ],
+   "pyi": [
+    "zlxfabdy",
+    "zl",
+    "abd"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-10",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "中路",
+   "target": [
+    "警中"
+   ],
+   "title": "中路管下封VIP烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "zhongluxiafengvipyan",
+    "zhonglu",
+    "jingzhong"
+   ],
+   "pyi": [
+    "zlxfvipy",
+    "zl",
+    "jz"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-11",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "卡车"
+   ],
+   "title": "中路管下封白车烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "卡车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『白车』是高速路边那辆白色卡车（截图官方地名『卡车』）；两种瞄点二选一，按编号配对",
+   "pyf": [
+    "zhongluxiafengbaicheyanmiaodian",
+    "zhonglu",
+    "kache"
+   ],
+   "pyi": [
+    "zlxfbcymd",
+    "zl",
+    "kc"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-12",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "卡车"
+   ],
+   "title": "中路管下封白车烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "卡车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "zhongluxiafengbaicheyanmiaodian",
+    "zhonglu",
+    "kache"
+   ],
+   "pyi": [
+    "zlxfbcymd",
+    "zl",
+    "kc"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-13",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪厅口",
+   "target": [
+    "高速路"
+   ],
+   "title": "匪厅口封A小烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪厅口",
+    "高速路"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-13/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_cache/cache-t-smoke-13/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_cache/cache-t-smoke-13/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『A小』= 高速路；两组瞄点和效果图是同一颗烟拍了两遍，二选一",
+   "pyf": [
+    "feikoufengaxiaoyan",
+    "feikou",
+    "gaolu"
+   ],
+   "pyi": [
+    "fkfaxy",
+    "fk",
+    "gl"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-14",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪厅口",
+   "target": [
+    "叉车"
+   ],
+   "title": "匪厅口封叉车烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪厅口",
+    "叉车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-14/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_cache/cache-t-smoke-14/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_cache/cache-t-smoke-14/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "文件夹名里还有『A包隔断烟』，但图只有叉车烟这一颗的：三张带日期的图是同一颗烟的出手瞬间和两张效果图，A包隔断烟没有单独的瞄点图",
+   "pyf": [
+    "feikoufengchacheyan",
+    "feikou",
+    "chache"
+   ],
+   "pyi": [
+    "fkfccy",
+    "fk",
+    "cc"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-15",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "山上"
+   ],
+   "title": "匪家封山上烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "山上"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏出手位置是官方地名『T家近路』（匪家出生点一带）",
+   "pyf": [
+    "feijiafengshangyan",
+    "feijia",
+    "shang"
+   ],
+   "pyi": [
+    "fjfsy",
+    "fj",
+    "s"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-16",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "吱呀门",
+   "target": [
+    "叉车"
+   ],
+   "title": "蓝门外封叉车瀑布烟（精细版）",
+   "oneline": "W双键跳投（注意 -3y）",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "吱呀门",
+    "叉车"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-16/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_cache/cache-t-smoke-16/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_cache/cache-t-smoke-16/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "截图官方地名『A点大道』；『落点』那张是站在高处拍的落点位置",
+   "pyf": [
+    "lanmenwaifengchacheyan",
+    "men",
+    "chache"
+   ],
+   "pyi": [
+    "lmwfccy",
+    "m",
+    "cc"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-17",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "阳光房",
+   "target": [
+    "B二层"
+   ],
+   "title": "阳光房封二层烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "阳光房",
+    "B二层"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_cache/cache-t-smoke-17/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-17/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_cache/cache-t-smoke-17/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_cache/cache-t-smoke-17/5-alt2.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "guangfangfengercengyan",
+    "guangfang",
+    "berceng"
+   ],
+   "pyi": [
+    "gffecy",
+    "gf",
+    "bec"
+   ]
+  },
+  {
+   "id": "cache-t-smoke-18",
+   "map": "de_cache",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "阳光房",
+   "target": [
+    "B 包点"
+   ],
+   "title": "阳光房封一层烟",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "阳光房",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "阳光房道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_cache/cache-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_cache/cache-t-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一层 = B 区地面",
+   "pyf": [
+    "guangfangfengyicengyan",
+    "guangfang",
+    "bbaodian"
+   ],
+   "pyi": [
+    "gffycy",
+    "gf",
+    "bbd"
+   ]
+  },
+  {
+   "id": "dust2-both-molotov-01",
+   "map": "de_dust2",
+   "side": "both",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "A 包点"
+   ],
+   "title": "警家烧A包点火",
+   "oneline": "跑两步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-both-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-both-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习服站位地名印『CT起始点』",
+   "pyf": [
+    "jingjiashaoabaodianhuo",
+    "jingjia",
+    "abaodian"
+   ],
+   "pyi": [
+    "jjsabdh",
+    "jj",
+    "abd"
+   ]
+  },
   {
    "id": "dust2-ct-flash-01",
    "map": "de_dust2",
@@ -1937,6 +19452,67 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "dust2-ct-molotov-02",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "molotov",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "B 死点"
+   ],
+   "title": "狗洞外烧B包死点火",
+   "oneline": "原地右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站位在 B门（练习服印『B点大门』），文件夹的『狗洞外』指狗洞口外侧；回防时烧死点清下包的 T",
+   "pyf": [
+    "goudongwaishaobbaosidianhuo",
+    "bmen",
+    "bsidian"
+   ],
+   "pyi": [
+    "gdwsbbsdh",
+    "bm",
+    "bsd"
+   ]
+  },
+  {
    "id": "dust2-ct-molotov-03",
    "map": "de_dust2",
    "side": "CT",
@@ -1994,6 +19570,67 @@ window.PLAYBOOK = {
     "gdwdbbdsdhsydzjtt1",
     "gd",
     "bsd"
+   ]
+  },
+  {
+   "id": "dust2-ct-molotov-04",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "鹅位/狙位"
+   ],
+   "title": "警家口烧狙击位火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "鹅位/狙位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『狙击位』对应报点表『鹅位/狙位』（别名 A狙位）；练习服站位地名印『CT起始点』，火落在包点北墙角（有停止牌和蓝桶）",
+   "pyf": [
+    "jingjiakoushaojuweihuo",
+    "jingjia",
+    "eweijuwei"
+   ],
+   "pyi": [
+    "jjksjwh",
+    "jj",
+    "ewjw"
    ]
   },
   {
@@ -2055,6 +19692,67 @@ window.PLAYBOOK = {
     "sdkcbaxyydsjtt1",
     "kc",
     "kd"
+   ]
+  },
+  {
+   "id": "dust2-ct-smoke-02",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B门",
+   "target": [
+    "狗洞"
+   ],
+   "title": "B外扔狗洞回防烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "狗洞"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『B外』= B门外的 CT 走廊一侧（练习服印『B点大门』），起点记到『B门』；CT 回防时把狗洞口封住",
+   "pyf": [
+    "bwaigoudonghuifangyan",
+    "bmen",
+    "goudong"
+   ],
+   "pyi": [
+    "bwgdhfy",
+    "bm",
+    "gd"
    ]
   },
   {
@@ -2181,6 +19879,393 @@ window.PLAYBOOK = {
     "cthfbmwdzkyydzjzt1",
     "sd",
     "bm"
+   ]
+  },
+  {
+   "id": "dust2-ct-smoke-05",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "狗洞"
+   ],
+   "title": "B门外狗洞回防单向烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "狗洞"
+   ],
+   "tags": [
+    "单向",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-05/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-ct-smoke-05/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_dust2/dust2-ct-smoke-05/5-alt2.jpg"
+    },
+    {
+     "slot": "5-alt3",
+     "label": "5-alt3",
+     "path": "media/de_dust2/dust2-ct-smoke-05/5-alt3.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站位在 B门外（练习服印『B点大门』）；四张效果是同一颗烟：烟贴墙成单向、回防时外面看得到洞里、洞里看不见外面",
+   "pyf": [
+    "bmenwaigoudonghuifangxiangyan",
+    "bmen",
+    "goudong"
+   ],
+   "pyi": [
+    "bmwgdhfxy",
+    "bm",
+    "gd"
+   ]
+  },
+  {
+   "id": "dust2-ct-smoke-06",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "A小楼梯"
+   ],
+   "title": "警家出口封A小烟",
+   "oneline": "原地双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A小楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟灌满小道楼梯通道",
+   "pyf": [
+    "jingjiachukoufengaxiaoyan",
+    "jingjia",
+    "axiaolouti"
+   ],
+   "pyi": [
+    "jjckfaxy",
+    "jj",
+    "axlt"
+   ]
+  },
+  {
+   "id": "dust2-ct-smoke-07",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "警A门"
+   ],
+   "title": "警家口封A门快烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "警A门"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习服站位地名印『A点下方』",
+   "pyf": [
+    "jingjiakoufengamenkuaiyan",
+    "jingjia",
+    "jingamen"
+   ],
+   "pyi": [
+    "jjkfamky",
+    "jj",
+    "jam"
+   ]
+  },
+  {
+   "id": "dust2-ct-smoke-08",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "警A门"
+   ],
+   "title": "警家口封A门瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "警A门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瀑布版本；练习服站位地名印『A点下方』",
+   "pyf": [
+    "jingjiakoufengamenyan",
+    "jingjia",
+    "jingamen"
+   ],
+   "pyi": [
+    "jjkfamy",
+    "jj",
+    "jam"
+   ]
+  },
+  {
+   "id": "dust2-ct-smoke-09",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "A大"
+   ],
+   "title": "警家斜坡封A大隔断烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A大"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点各配一张效果，二选一；练习方印 CT、站位地名『A点下方』",
+   "pyf": [
+    "jingjiafengadageduanyanmiaodian",
+    "jingjia",
+    "ada"
+   ],
+   "pyi": [
+    "jjfadgdymd",
+    "jj",
+    "ad"
+   ]
+  },
+  {
+   "id": "dust2-ct-smoke-10",
+   "map": "de_dust2",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "A大"
+   ],
+   "title": "警家斜坡封A大隔断烟（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "A大"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-ct-smoke-10/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-ct-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-ct-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『站位2』属于瞄点②这版（图名就是站位2）",
+   "pyf": [
+    "jingjiafengadageduanyanmiaodian",
+    "jingjia",
+    "ada"
+   ],
+   "pyi": [
+    "jjfadgdymd",
+    "jj",
+    "ad"
    ]
   },
   {
@@ -2720,6 +20805,68 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "dust2-t-flash-03",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A斜坡",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A大斜坡自助瞬爆闪（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A斜坡",
+    "A 包点"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-flash-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-flash-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点按编号各配一张效果，二选一",
+   "pyf": [
+    "adazizhushunbaoshanmiaodian",
+    "a",
+    "abaodian"
+   ],
+   "pyi": [
+    "adzzsbsmd",
+    "a",
+    "abd"
+   ]
+  },
+  {
    "id": "dust2-t-flash-04",
    "map": "de_dust2",
    "side": "T",
@@ -2782,6 +20929,68 @@ window.PLAYBOOK = {
     "tczmyssdjjydsjzt1",
     "zm",
     "jj"
+   ]
+  },
+  {
+   "id": "dust2-t-flash-05",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A斜坡",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A大斜坡自助瞬爆闪（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A斜坡",
+    "A 包点"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-flash-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-flash-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "adazizhushunbaoshanmiaodian",
+    "a",
+    "abaodian"
+   ],
+   "pyi": [
+    "adzzsbsmd",
+    "a",
+    "abd"
    ]
   },
   {
@@ -3272,6 +21481,72 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "dust2-t-molotov-01",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大油桶",
+   "target": [
+    "A小"
+   ],
+   "title": "A门油桶烧A小近点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "A小"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-01/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-molotov-01/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烧小道近点（A 小靠包点这侧的入口）；『蹲下对点』是辅助瞄图；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "amenyoutongshaoaxiaojindianhuo",
+    "adayoutong",
+    "axiao"
+   ],
+   "pyi": [
+    "amytsaxjdh",
+    "adyt",
+    "ax"
+   ]
+  },
+  {
    "id": "dust2-t-molotov-02",
    "map": "de_dust2",
    "side": "T",
@@ -3329,6 +21604,897 @@ window.PLAYBOOK = {
     "apexhgsydeydqpxdmdzzjtt1",
     "btb2",
     "bc"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-03",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "A门内",
+   "target": [
+    "匪A门"
+   ],
+   "title": "A门里烧A门外可混火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A门内",
+    "匪A门"
+   ],
+   "tags": [
+    "可混",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从门洞里往门外（长道方向）烧，清前压门外的 CT；『走一小步』按 W一步 记；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "amenlishaoamenwaikehuo",
+    "amennei",
+    "feiamen"
+   ],
+   "pyi": [
+    "amlsamwkh",
+    "amn",
+    "fam"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-04",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "狗洞",
+    "B 包点"
+   ],
+   "title": "B外烧狗洞下包点满烧火（右键跳投）",
+   "oneline": "原地右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "狗洞",
+    "B 包点"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-molotov-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一张火盖住狗洞到包点下包位；『B外』站位在 B门（练习服印『B点大门』），起点记到『B门』",
+   "pyf": [
+    "bwaishaogoudongxiabaodianmanshaohuoyoujiantiaotou",
+    "bmen",
+    "goudongbbaodian"
+   ],
+   "pyi": [
+    "bwsgdxbdmshyjtt",
+    "bm",
+    "gdbbd"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-05",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B门",
+   "target": [
+    "狗洞",
+    "B 包点"
+   ],
+   "title": "B外烧狗洞下包点满烧火（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B门",
+    "狗洞",
+    "B 包点"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "第二个版本，落点和上一颗接近、二选一；『站位』图属于上一颗（右键跳投）",
+   "pyf": [
+    "bwaishaogoudongxiabaodianmanshaohuotiaotou",
+    "bmen",
+    "goudongbbaodian"
+   ],
+   "pyi": [
+    "bwsgdxbdmshtt",
+    "bm",
+    "gdbbd"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-06",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "B 死点"
+   ],
+   "title": "B洞烧B死点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞烧死点、假门火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从隧道烧包点死点；练习方印 T、站位地名『隧道上方』",
+   "pyf": [
+    "bdongshaobsidianhuo",
+    "bdong",
+    "bsidian"
+   ],
+   "pyi": [
+    "bdsbsdh",
+    "bd",
+    "bsd"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-07",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B洞",
+   "target": [
+    "假门"
+   ],
+   "title": "B洞烧假门火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "假门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞烧死点、假门火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bdongshaojiamenhuo",
+    "bdong",
+    "jiamen"
+   ],
+   "pyi": [
+    "bdsjmh",
+    "bd",
+    "jm"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-08",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "白车"
+   ],
+   "title": "B洞里烧B洞口箱子上火（版本①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "白车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-molotov-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "火盖在 B洞口白车旁的箱子上（效果图里能看到白车）；三版任选其一",
+   "pyf": [
+    "bdonglishaobdongkouxiangzishanghuo",
+    "bdong",
+    "baiche"
+   ],
+   "pyi": [
+    "bdlsbdkxzsh",
+    "bd",
+    "bc"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-09",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "白车"
+   ],
+   "title": "B洞里烧B洞口箱子上火（版本②）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "白车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-molotov-09/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "bdonglishaobdongkouxiangzishanghuo",
+    "bdong",
+    "baiche"
+   ],
+   "pyi": [
+    "bdlsbdkxzsh",
+    "bd",
+    "bc"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-10",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "白车"
+   ],
+   "title": "B洞里烧B洞口箱子上火（版本③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "白车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-molotov-10/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "这版蹲下瞄好、站起跳投（瞄图原话）",
+   "pyf": [
+    "bdonglishaobdongkouxiangzishanghuo",
+    "bdong",
+    "baiche"
+   ],
+   "pyi": [
+    "bdlsbdkxzsh",
+    "bd",
+    "bc"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-11",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "B1",
+   "target": [
+    "中路凹槽"
+   ],
+   "title": "B1层烧凹槽单向火（B1层瞄点）",
+   "oneline": "蹲下双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B1",
+    "中路凹槽"
+   ],
+   "tags": [
+    "单向",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下双键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从隧道里段（练习服印『隧道下方』）往凹槽烧的单向火",
+   "pyf": [
+    "b1cengshaoxianghuob1cengmiaodian",
+    "b1",
+    "zhonglu"
+   ],
+   "pyi": [
+    "b1csxhb1cmd",
+    "b1",
+    "zl"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-12",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "叉箱",
+   "target": [
+    "中路凹槽"
+   ],
+   "title": "Xbox烧凹槽单向火（Xbox瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "叉箱",
+    "中路凹槽"
+   ],
+   "tags": [
+    "单向",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从 Xbox 扔的版本",
+   "pyf": [
+    "xboxshaoxianghuoxboxmiaodian",
+    "chaxiang",
+    "zhonglu"
+   ],
+   "pyi": [
+    "xboxsxhxboxmd",
+    "cx",
+    "zl"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-13",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "叉箱",
+   "target": [
+    "中路凹槽"
+   ],
+   "title": "Xbox烧凹槽单向火（Xbox瞄点③）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "叉箱",
+    "中路凹槽"
+   ],
+   "tags": [
+    "单向",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点烧同一处凹槽，选一个用",
+   "pyf": [
+    "xboxshaoxianghuoxboxmiaodian",
+    "chaxiang",
+    "zhonglu"
+   ],
+   "pyi": [
+    "xboxsxhxboxmd",
+    "cx",
+    "zl"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-14",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "A 包点",
+    "二箱",
+    "L位"
+   ],
+   "title": "厕所旁烧A包点、二箱后、L点火",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "A 包点",
+    "二箱",
+    "L位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-molotov-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一张火盖住包点/二箱后/L位（文件夹原话）；『二箱后』记到『二箱』；练习方印 T、站位地名『厕所』",
+   "pyf": [
+    "cesuopangshaoabaodianerxianghouldianhuo",
+    "cesuo",
+    "abaodianerxianglwei"
+   ],
+   "pyi": [
+    "cspsabdexhldh",
+    "cs",
+    "abdexlw"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-15",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A小楼梯",
+   "target": [
+    "A 包点"
+   ],
+   "title": "小道盲丢A包、A斜坡火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A小楼梯",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-molotov-15/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "火盖在包点大箱台上（文件夹写『A包、A斜坡』，火实际落在包点这边）；『盲丢』=贴墙盲扔；练习方印 T",
+   "pyf": [
+    "xiaodaomangdiuabaoahuo",
+    "axiaolouti",
+    "abaodian"
+   ],
+   "pyi": [
+    "xdmdabah",
+    "axlt",
+    "abd"
+   ]
+  },
+  {
+   "id": "dust2-t-molotov-16",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "暗道",
+   "target": [
+    "A小楼梯下"
+   ],
+   "title": "暗道烧小道近点火",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "暗道",
+    "A小楼梯下"
+   ],
+   "tags": [
+    "可混",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『小道近点』=小道楼梯下口，先记到『A小楼梯下』；『队友可混』=火后队友能跟着混过去；『跑好几步』按 W一步 记；练习方印 T",
+   "pyf": [
+    "andaoshaoxiaodaojindianhuo",
+    "andao",
+    "axiaoloutixia"
+   ],
+   "pyi": [
+    "adsxdjdh",
+    "ad",
+    "axltx"
    ]
   },
   {
@@ -3871,6 +23037,4322 @@ window.PLAYBOOK = {
     "tczmdjjgdyydzjzt1",
     "zm",
     "jj"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-06",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "A大坑",
+   "target": [
+    "警家过点"
+   ],
+   "title": "A坑扔警家过点烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大坑",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "从 A坑（长道尽头的坑）封警家下 A 的斜坡，拦 CT 援军；练习方印 T、站位地名『A坑』",
+   "pyf": [
+    "akengjingjiaguodianyan",
+    "adakeng",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "akjjgdy",
+    "adk",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-07",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A斜坡",
+   "target": [
+    "警A门"
+   ],
+   "title": "A大斜坡补A门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A斜坡",
+    "警A门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『A门』=A 大门（长道进包点的门楼），从斜坡补烟把门洞封住；练习方印 T、站位地名『A点斜坡』",
+   "pyf": [
+    "adabuamenyan",
+    "a",
+    "jingamen"
+   ],
+   "pyi": [
+    "adbamy",
+    "a",
+    "jam"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-08",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "蓝箱",
+   "target": [
+    "A小"
+   ],
+   "title": "A大蓝箱封小道烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "蓝箱",
+    "A小"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从蓝箱封 A 小（小道），拦 CT 短道回防；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "adalanxiangfengxiaodaoyan",
+    "lanxiang",
+    "axiao"
+   ],
+   "pyi": [
+    "adlxfxdy",
+    "lx",
+    "ax"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-09",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A小",
+   "target": [
+    "B门"
+   ],
+   "title": "A小封B门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A小",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A小封B门、狗洞烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习方印 CT：CT 从短梯把门洞封住、不让长道的 T 借门 peek，属防守用法，阵营按用途记 CT",
+   "pyf": [
+    "axiaofengbmenyan",
+    "axiao",
+    "bmen"
+   ],
+   "pyi": [
+    "axfbmy",
+    "ax",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-10",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "A小",
+   "target": [
+    "警A门"
+   ],
+   "title": "A小封狗洞烟（门楼小窗）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A小",
+    "警A门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A小封B门、狗洞烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "第二颗封的是门楼上的小窗/小洞（朋友叫『狗洞』），和上一颗一起把 A 大门封死",
+   "pyf": [
+    "axiaofenggoudongyanmenlouxiao",
+    "axiao",
+    "jingamen"
+   ],
+   "pyi": [
+    "axfgdymlx",
+    "ax",
+    "jam"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-11",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A门内",
+   "target": [
+    "警家过点"
+   ],
+   "title": "A门内封警家斜坡烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A门内",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『警家斜坡』=警家下 A 的斜坡，本图统一记到『警家过点』（59 号文件夹练服站位印『A点下方』可证）；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "amenneifengjingjiayan",
+    "amennei",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "amnfjjy",
+    "amn",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-12",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪A门",
+   "target": [
+    "警家过点"
+   ],
+   "title": "A门外封警家斜坡烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪A门",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-12/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在门外（练习服印『大门外』）封警家斜坡；『警家斜坡』记到『警家过点』",
+   "pyf": [
+    "amenwaifengjingjiayan",
+    "feiamen",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "amwfjjy",
+    "fam",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-13",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪A门",
+   "target": [
+    "警家过点"
+   ],
+   "title": "A门外封警家斜坡烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪A门",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-13/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『A门外封警家斜坡烟（跳投）』落点一样，蹲下前跳投是另一个版本，二选一",
+   "pyf": [
+    "amenwaifengjingjiayan",
+    "feiamen",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "amwfjjy",
+    "fam",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-14",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大油桶",
+   "target": [
+    "警家过点"
+   ],
+   "title": "A门油桶封警家瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从 A 门外油桶一带往警家斜坡扔瀑布烟；『警家斜坡』记到『警家过点』；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "amenyoutongfengjingjiayan",
+    "adayoutong",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "amytfjjy",
+    "adyt",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-15",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大油桶",
+   "target": [
+    "B门"
+   ],
+   "title": "A门油桶封B门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "B门"
+   ],
+   "tags": [
+    "假烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A门油桶道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 A 大门旁的油桶上扔（图名『跳投上油桶』）；练习方印 T、站位地名『A点大门』；效果图里烟把门洞封死",
+   "pyf": [
+    "amenyoutongfengbmenyan",
+    "adayoutong",
+    "bmen"
+   ],
+   "pyi": [
+    "amytfbmy",
+    "adyt",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-16",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大油桶",
+   "target": [
+    "叉箱"
+   ],
+   "title": "A门油桶封Xbox烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "叉箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A门油桶道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 A 大门旁的油桶上扔（图名『跳投上油桶』）；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "amenyoutongfengxboxyan",
+    "adayoutong",
+    "chaxiang"
+   ],
+   "pyi": [
+    "amytfxboxy",
+    "adyt",
+    "cx"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-17",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大油桶",
+   "target": [
+    "中门"
+   ],
+   "title": "A门油桶封中门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A门油桶道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 A 大门旁的油桶上扔（图名『跳投上油桶』）；练习方印 T、站位地名『A点大门』；效果图里烟落在中门拱门下",
+   "pyf": [
+    "amenyoutongfengzhongmenyan",
+    "adayoutong",
+    "zhongmen"
+   ],
+   "pyi": [
+    "amytfzmy",
+    "adyt",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-18",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大油桶",
+   "target": [
+    "警家"
+   ],
+   "title": "A门油桶封警家烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A门油桶道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 A 大门旁的油桶上扔（图名『跳投上油桶』）；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "amenyoutongfengjingjiayan",
+    "adayoutong",
+    "jingjia"
+   ],
+   "pyi": [
+    "amytfjjy",
+    "adyt",
+    "jj"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-19",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大油桶",
+   "target": [
+    "A小"
+   ],
+   "title": "A门油桶封小道烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "A小"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A门油桶道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 A 大门旁的油桶上扔（图名『跳投上油桶』）；练习方印 T、站位地名『A点大门』",
+   "pyf": [
+    "amenyoutongfengxiaodaoyan",
+    "adayoutong",
+    "axiao"
+   ],
+   "pyi": [
+    "amytfxdy",
+    "adyt",
+    "ax"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-20",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "A大油桶",
+   "target": [
+    "警家过点"
+   ],
+   "title": "A门油桶封警家斜坡烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大油桶",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A门油桶道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 A 大门旁的油桶上扔（图名『跳投上油桶』）；练习方印 T、站位地名『A点大门』；跑三步跳投的长距版本，落点和上面那颗警家烟接近",
+   "pyf": [
+    "amenyoutongfengjingjiayan",
+    "adayoutong",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "amytfjjy",
+    "adyt",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-21",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A门内",
+   "target": [
+    "中门"
+   ],
+   "title": "A门补中门瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A门内",
+    "中门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-21/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-21/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-21/5-alt1.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在门洞里（练习服印『A点大门』）补中门瀑布烟；『3.鼠标不动移动到门后』是站位微调的辅助图；练习方印 T",
+   "pyf": [
+    "amenbuzhongmenyan",
+    "amennei",
+    "zhongmen"
+   ],
+   "pyi": [
+    "ambzmy",
+    "amn",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-22",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B1",
+   "target": [
+    "中门"
+   ],
+   "title": "B1层丢中门反向挂门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B1",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从 B1（隧道里段，练习服印『隧道下方』）往中门挂的『反向』挂门烟（和从 L 位挂的互为反向）；对点看门板重合",
+   "pyf": [
+    "b1cengdiuzhongmenfanxiangguamenyan",
+    "b1",
+    "zhongmen"
+   ],
+   "pyi": [
+    "b1cdzmfxgmy",
+    "b1",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-23",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "大箱",
+   "target": [
+    "B门"
+   ],
+   "title": "B区大箱补B门瀑布烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大箱",
+    "B门"
+   ],
+   "tags": [
+    "补烟",
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从 B 包点大箱补 B门 的瀑布烟；练习方印 T、站位地名『炸弹安放区 B』",
+   "pyf": [
+    "bqudaxiangbubmenyan",
+    "daxiang",
+    "bmen"
+   ],
+   "pyi": [
+    "bqdxbbmy",
+    "dx",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-24",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "B门"
+   ],
+   "title": "B洞封B门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞一点双封（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友写『一点双封』——两颗烟配着用；起点在隧道上方（练习服印『隧道上方』）",
+   "pyf": [
+    "bdongfengbmenyan",
+    "bdong",
+    "bmen"
+   ],
+   "pyi": [
+    "bdfbmy",
+    "bd",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-25",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "狗洞"
+   ],
+   "title": "B洞封狗洞烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "狗洞"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞一点双封（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bdongfenggoudongyan",
+    "bdong",
+    "goudong"
+   ],
+   "pyi": [
+    "bdfgdy",
+    "bd",
+    "gd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-26",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "后花园",
+   "target": [
+    "B门"
+   ],
+   "title": "B洞外封B门瀑布烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后花园",
+    "B门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞外封B门瀑布烟、狗洞瀑布烟（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『B洞外』=隧道外的 T 侧区域（练习服印『隧道外』），起点记到『后花园』；两颗共用一张效果图",
+   "pyf": [
+    "bdongwaifengbmenyan",
+    "houhuayuan",
+    "bmen"
+   ],
+   "pyi": [
+    "bdwfbmy",
+    "hhy",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-27",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "后花园",
+   "target": [
+    "狗洞"
+   ],
+   "title": "B洞外封狗洞瀑布烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后花园",
+    "狗洞"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞外封B门瀑布烟、狗洞瀑布烟（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和上一颗共用一张效果图（一张图里两颗烟都有）",
+   "pyf": [
+    "bdongwaifenggoudongyan",
+    "houhuayuan",
+    "goudong"
+   ],
+   "pyi": [
+    "bdwfgdy",
+    "hhy",
+    "gd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-28",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "B门"
+   ],
+   "title": "B洞封B门外烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从隧道往门洞外封的烟（拦 CT 在门外的视野）；起点练习服印『隧道上方』",
+   "pyf": [
+    "bdongfengbmenwaiyan",
+    "bdong",
+    "bmen"
+   ],
+   "pyi": [
+    "bdfbmwy",
+    "bd",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-29",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B洞",
+   "target": [
+    "B门"
+   ],
+   "title": "B洞封B门烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法落点在同一处，留一个也行；起点练习服印『隧道上方』",
+   "pyf": [
+    "bdongfengbmenyanmiaodian",
+    "bdong",
+    "bmen"
+   ],
+   "pyi": [
+    "bdfbmymd",
+    "bd",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-30",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "B门"
+   ],
+   "title": "B洞封B门烟（瞄点②）",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bdongfengbmenyanmiaodian",
+    "bdong",
+    "bmen"
+   ],
+   "pyi": [
+    "bdfbmymd",
+    "bd",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-31",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "B门"
+   ],
+   "title": "B洞左侧封B门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞左侧封B门、狗洞烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在隧道左侧的站位；练习方印 T、站位地名『隧道上方』",
+   "pyf": [
+    "bdongzuocefengbmenyan",
+    "bdong",
+    "bmen"
+   ],
+   "pyi": [
+    "bdzcfbmy",
+    "bd",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-32",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B洞",
+   "target": [
+    "狗洞"
+   ],
+   "title": "B洞左侧封狗洞烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B洞",
+    "狗洞"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B洞左侧封B门、狗洞烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bdongzuocefenggoudongyan",
+    "bdong",
+    "goudong"
+   ],
+   "pyi": [
+    "bdzcfgdy",
+    "bd",
+    "gd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-33",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "L位",
+   "target": [
+    "中门"
+   ],
+   "title": "L位丢反向挂中门烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "L位",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-33/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "蹲下对点、站起后双键跳投；聊天栏没拍到字，按用途记 T",
+   "pyf": [
+    "lweidiufanxiangguazhongmenyan",
+    "lwei",
+    "zhongmen"
+   ],
+   "pyi": [
+    "lwdfxgzmy",
+    "lw",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-34",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "叉箱",
+   "target": [
+    "中门"
+   ],
+   "title": "Xbox扔中门瀑布烟（瞄点①）",
+   "oneline": "原地双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "叉箱",
+    "中门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-34/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-34/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两张效果的练习方一张印 CT、一张印 T（两边轮流站），道具按用途记 T",
+   "pyf": [
+    "xboxzhongmenyanmiaodian",
+    "chaxiang",
+    "zhongmen"
+   ],
+   "pyi": [
+    "xboxzmymd",
+    "cx",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-35",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "叉箱",
+   "target": [
+    "中门"
+   ],
+   "title": "Xbox扔中门瀑布烟（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "叉箱",
+    "中门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-35/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-35/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "xboxzhongmenyanmiaodian",
+    "chaxiang",
+    "zhongmen"
+   ],
+   "pyi": [
+    "xboxzmymd",
+    "cx",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-36",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "叉箱",
+   "target": [
+    "警家"
+   ],
+   "title": "Xbox满封警家烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "叉箱",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-36/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-36/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从 Xbox 把警家方向整个封住；练习方印 T、站位地名『中路』",
+   "pyf": [
+    "xboxmanfengjingjiayan",
+    "chaxiang",
+    "jingjia"
+   ],
+   "pyi": [
+    "xboxmfjjy",
+    "cx",
+    "jj"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-37",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A小",
+   "target": [
+    "警A门"
+   ],
+   "title": "上小道箱子封A门快烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A小",
+    "警A门"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-37/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-37/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在小道箱子上快封 A 大门（拦长道 CT 支援）；练习方印 T、站位地名『A点下方』",
+   "pyf": [
+    "shangxiaodaoxiangzifengamenkuaiyan",
+    "axiao",
+    "jingamen"
+   ],
+   "pyi": [
+    "sxdxzfamky",
+    "ax",
+    "jam"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-38",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "中远",
+   "target": [
+    "警家过点"
+   ],
+   "title": "中远封警家斜坡烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中远",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-38/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-38/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『警家斜坡』记到『警家过点』；练习方印 T、站位地名『中路上方』",
+   "pyf": [
+    "zhongyuanfengjingjiayan",
+    "zhongyuan",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "zyfjjy",
+    "zy",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-39",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "中远",
+   "target": [
+    "警家过点"
+   ],
+   "title": "中远封警家斜坡过点烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中远",
+    "警家过点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-39/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-39/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『中远封警家斜坡烟』落点一样、前跳投版本，二选一",
+   "pyf": [
+    "zhongyuanfengjingjiaguodianyan",
+    "zhongyuan",
+    "jingjiaguodian"
+   ],
+   "pyi": [
+    "zyfjjgdy",
+    "zy",
+    "jjgd"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-40",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A门内",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A门内",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-40/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-40/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-40/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_dust2/dust2-t-smoke-40/5-alt2.jpg"
+    },
+    {
+     "slot": "5-alt3",
+     "label": "5-alt3",
+     "path": "media/de_dust2/dust2-t-smoke-40/5-alt3.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "图上有手写字幕：站位抓着箱子和门框对尖角，连跳到门后位置重复扔；1-1 是站位",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "amennei",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "amn",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-41",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-41/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-41/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-41/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_dust2/dust2-t-smoke-41/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "字幕：脚下对点、3 秒内扔，2-3 秒爆开",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-42",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-42/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-42/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-42/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "字幕：站门后跳出按点扔（这组只有两张图）",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-43",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本④）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-43/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-43/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-43/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_dust2/dust2-t-smoke-43/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "字幕：对点后转身即可扔；4.4 秒爆开",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-44",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本⑤）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-44/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-44/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-44/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_dust2/dust2-t-smoke-44/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "字幕：站起跳投、容错一般",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-45",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本⑥）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-45/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-45/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-45/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_dust2/dust2-t-smoke-45/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-46",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本⑦）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-46/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-46/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-46/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "字幕：5-6 秒爆开（后手补的时机）",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-47",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（版本⑧）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-47/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-47/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-47/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_dust2/dust2-t-smoke-47/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "字幕：对点；4.4 秒爆开",
+   "pyf": [
+    "feijiafengzhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-48",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "后花园",
+   "target": [
+    "警家"
+   ],
+   "title": "B洞外封警家瀑布烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后花园",
+    "警家"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-48/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-48/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "起点练习服印『隧道外』，记到『后花园』",
+   "pyf": [
+    "bdongwaifengjingjiayan",
+    "houhuayuan",
+    "jingjia"
+   ],
+   "pyi": [
+    "bdwfjjy",
+    "hhy",
+    "jj"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-49",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B门"
+   ],
+   "title": "匪家出生位快速封B门烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B门"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-49/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-49/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-49/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "从 T 出生位超远扔到 B门 的快速烟：效果图里烟落在 B门门口（站位地名印『B点大门』）、弹道从 T 方向飞来；练习方印 T",
+   "pyf": [
+    "feijiachushengweikuaifengbmenyan",
+    "feijia",
+    "bmen"
+   ],
+   "pyi": [
+    "fjcswkfbmy",
+    "fj",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-50",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "后花园",
+   "target": [
+    "B门"
+   ],
+   "title": "后花园封B门烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后花园",
+    "B门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-50/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-50/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从后花园把烟顺着隧道口甩到 B门（练习方印 T、站位地名『T起始点』）",
+   "pyf": [
+    "houhuayuanfengbmenyan",
+    "houhuayuan",
+    "bmen"
+   ],
+   "pyi": [
+    "hhyfbmy",
+    "hhy",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-51",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "后花园",
+   "target": [
+    "警家"
+   ],
+   "title": "后花园封警家瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后花园",
+    "警家"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-51/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-51/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『匪家B洞外封警家瀑布烟』名字相同、只差跳投/前跳投，可能是同一颗的两个版本，留一个也行",
+   "pyf": [
+    "houhuayuanfengjingjiayan",
+    "houhuayuan",
+    "jingjia"
+   ],
+   "pyi": [
+    "hhyfjjy",
+    "hhy",
+    "jj"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-52",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B门"
+   ],
+   "title": "匪家封B门瀑布烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-52/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-52/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从匪家甩到 B门 的瀑布烟（和『匪家后花园封B门烟』落点相同、站位不同）",
+   "pyf": [
+    "feijiafengbmenyan",
+    "feijia",
+    "bmen"
+   ],
+   "pyi": [
+    "fjfbmy",
+    "fj",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-53",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "挂门烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-53/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-53/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-53/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习服显示飞行 4.46 秒、反弹 1 次",
+   "pyf": [
+    "feijiafengzhongmenguamenyanmiaodian",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmymd",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-54",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门挂门烟（瞄点②）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-54/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-54/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-54/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习服显示飞行 4.29 秒、反弹 1 次",
+   "pyf": [
+    "feijiafengzhongmenguamenyanmiaodian",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmgmymd",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-55",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家封中门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-55/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-55/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习方印 T、站位地名『T起始点』",
+   "pyf": [
+    "feijiafengzhongmenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjfzmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-56",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "B门"
+   ],
+   "title": "匪家封快速B门烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "B门"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-56/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-56/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『匪家出生位快速封B门烟』同类：从匪家跑两步甩到 B门 的快烟",
+   "pyf": [
+    "feijiafengkuaibmenyan",
+    "feijia",
+    "bmen"
+   ],
+   "pyi": [
+    "fjfkbmy",
+    "fj",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-57",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家快速中门挂门烟（版本①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "挂门烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-57/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-57/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "七版都是同一颗挂门烟的不同瞄点，任选一个",
+   "pyf": [
+    "feijiakuaizhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjkzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-58",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家快速中门挂门烟（版本②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-58/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-58/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiakuaizhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjkzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-59",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家快速中门挂门烟（版本③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-59/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-59/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiakuaizhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjkzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-60",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家快速中门挂门烟（版本④）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-60/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-60/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_dust2/dust2-t-smoke-60/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "对点注意 -2y 在黑点上",
+   "pyf": [
+    "feijiakuaizhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjkzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-61",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家快速中门挂门烟（版本⑤）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-61/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-61/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiakuaizhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjkzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-62",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家快速中门挂门烟（版本⑥）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-62/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-62/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiakuaizhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjkzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-63",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中门"
+   ],
+   "title": "匪家快速中门挂门烟（版本⑦）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-63/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-63/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "UI 线略高门楣",
+   "pyf": [
+    "feijiakuaizhongmenguamenyan",
+    "feijia",
+    "zhongmen"
+   ],
+   "pyi": [
+    "fjkzmgmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-64",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "A大"
+   ],
+   "title": "匪家扔A大保护烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "A大"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-64/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-64/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-64/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "落在 A大街中段保护前压（练习服显示飞行 9.7 秒、反弹 8 次）；两版二选一",
+   "pyf": [
+    "feijiaadabaohuyanmiaodian",
+    "feijia",
+    "ada"
+   ],
+   "pyi": [
+    "fjadbhymd",
+    "fj",
+    "ad"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-65",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "A大"
+   ],
+   "title": "匪家扔A大保护烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "A大"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-65/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-65/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feijiaadabaohuyanmiaodian",
+    "feijia",
+    "ada"
+   ],
+   "pyi": [
+    "fjadbhymd",
+    "fj",
+    "ad"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-66",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "后花园",
+   "target": [
+    "警家"
+   ],
+   "title": "后花园B洞口丢警家烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后花园",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-66/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-66/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-66/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『后花园封中门瀑布烟』落点接近，可能是同一颗烟的两种记录，留一个也行；起点练习服印『隧道外』",
+   "pyf": [
+    "houhuayuanbdongkoudiujingjiayan",
+    "houhuayuan",
+    "jingjia"
+   ],
+   "pyi": [
+    "hhybdkdjjy",
+    "hhy",
+    "jj"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-67",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "后花园",
+   "target": [
+    "中门"
+   ],
+   "title": "后花园封中门瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "后花园",
+    "中门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-67/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-67/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "对点注意 -2x；练习方印 T、站位地名『T起始点』",
+   "pyf": [
+    "houhuayuanfengzhongmenyan",
+    "houhuayuan",
+    "zhongmen"
+   ],
+   "pyi": [
+    "hhyfzmy",
+    "hhy",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-68",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A小",
+   "target": [
+    "中门"
+   ],
+   "title": "小道假门封警家箱子上烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A小",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-68/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-68/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-68/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "练习方印 T",
+   "pyf": [
+    "xiaodaojiamenfengjingjiaxiangzishangyan",
+    "axiao",
+    "zhongmen"
+   ],
+   "pyi": [
+    "xdjmfjjxzsy",
+    "ax",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-69",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "暗道",
+   "target": [
+    "中门"
+   ],
+   "title": "暗道封中门挂门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "暗道",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-69/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-69/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "对点注意 -1y；练习方印 T、站位地名『中路上方』",
+   "pyf": [
+    "andaofengzhongmenguamenyan",
+    "andao",
+    "zhongmen"
+   ],
+   "pyi": [
+    "adfzmgmy",
+    "ad",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-70",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "暗道",
+   "target": [
+    "中门"
+   ],
+   "title": "暗道封中门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "暗道",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-70/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-70/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "练习方印 T、站位地名『中路上方』",
+   "pyf": [
+    "andaofengzhongmenyan",
+    "andao",
+    "zhongmen"
+   ],
+   "pyi": [
+    "adfzmy",
+    "ad",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-71",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "狗洞",
+   "target": [
+    "B门"
+   ],
+   "title": "狗洞补封B门外烟",
+   "oneline": "原地双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "狗洞",
+    "B门"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-71/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-71/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在包点狗洞边（练习服印『炸弹安放区 B』）补一颗烟把 B门门洞封死，拦 CT 从走廊回防；练习方印 T",
+   "pyf": [
+    "goudongbufengbmenwaiyan",
+    "goudong",
+    "bmen"
+   ],
+   "pyi": [
+    "gdbfbmwy",
+    "gd",
+    "bm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-72",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "rmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "黄车",
+   "target": [
+    "中门"
+   ],
+   "title": "黄车后封中门挂门烟（瞄点①）",
+   "oneline": "蹲下右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黄车",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·右键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-72/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-72/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 A门外/黄车一带（练习服印『大门外』），烟挂在门楣上；练习服显示飞行 4.62 秒、反弹 1 次",
+   "pyf": [
+    "huangchehoufengzhongmenguamenyanmiaodian",
+    "huangche",
+    "zhongmen"
+   ],
+   "pyi": [
+    "hchfzmgmymd",
+    "hc",
+    "zm"
+   ]
+  },
+  {
+   "id": "dust2-t-smoke-73",
+   "map": "de_dust2",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "黄车",
+   "target": [
+    "中门"
+   ],
+   "title": "黄车后封中门挂门烟（瞄点②）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黄车",
+    "中门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_dust2/dust2-t-smoke-73/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_dust2/dust2-t-smoke-73/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_dust2/dust2-t-smoke-73/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "对点注意 -3y；『站位2』属于瞄点②这版；练习服显示飞行 4.61 秒、反弹 1 次",
+   "pyf": [
+    "huangchehoufengzhongmenguamenyanmiaodian",
+    "huangche",
+    "zhongmen"
+   ],
+   "pyi": [
+    "hchfzmgmymd",
+    "hc",
+    "zm"
    ]
   },
   {
@@ -4497,6 +27979,200 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-both-molotov-01",
+   "map": "de_inferno",
+   "side": "both",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "A二楼",
+    "阳台小坑"
+   ],
+   "title": "连接信箱旁烧二楼阳台、二楼下小坑火（瞄点①·跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A二楼",
+    "阳台小坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-both-molotov-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-both-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-both-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『站位』图整文件夹共用一张",
+   "pyf": [
+    "lianjiexiangpangshaoerloutaierlouxiaxiaokenghuomiaodiantiaotou",
+    "lianjie",
+    "aerloutaixiaokeng"
+   ],
+   "pyi": [
+    "ljxpseltelxxkhmdtt",
+    "lj",
+    "aeltxk"
+   ]
+  },
+  {
+   "id": "inferno-both-molotov-02",
+   "map": "de_inferno",
+   "side": "both",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱烧大坑火（瞄点①·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-both-molotov-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-both-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-both-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "lianjiexiangshaodakenghuomiaodianqiantiaotou",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxsdkhmdqtt",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-both-molotov-03",
+   "map": "de_inferno",
+   "side": "both",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "A 包点"
+   ],
+   "title": "连接烧包点（瞄点①）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-both-molotov-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-both-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-both-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "两个瞄点几选一",
+   "pyf": [
+    "lianjieshaobaodianmiaodian",
+    "lianjie",
+    "abaodian"
+   ],
+   "pyi": [
+    "ljsbdmd",
+    "lj",
+    "abd"
+   ]
+  },
+  {
    "id": "inferno-ct-flash-01",
    "map": "de_inferno",
    "side": "CT",
@@ -4906,6 +28582,69 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-ct-flash-08",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家长廊",
+   "target": [
+    "棺材"
+   ],
+   "title": "警家B口外回防不白棺材瞬爆闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "棺材"
+   ],
+   "tags": [
+    "瞬爆",
+    "不白自己",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-flash-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-flash-08/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "4-result"
+   ],
+   "notes": "没有效果图；瞄点是 3 倍放大对法（文件名标了 X轴3x），闪棺材且不白自己",
+   "pyf": [
+    "jingjiabkouwaihuifangbubaicaishunbaoshan",
+    "jingjia",
+    "cai"
+   ],
+   "pyi": [
+    "jjbkwhfbbcsbs",
+    "jj",
+    "c"
+   ]
+  },
+  {
    "id": "inferno-ct-he-01",
    "map": "de_inferno",
    "side": "CT",
@@ -5026,6 +28765,274 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-ct-he-03",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "he",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "二箱",
+   "target": [
+    "石板"
+   ],
+   "title": "二箱上炸石板雷",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二箱",
+    "石板"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-he-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-he-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-he-03/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_inferno/inferno-ct-he-03/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_inferno/inferno-ct-he-03/5-alt2.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在二箱上炸石板（拦从石板/中路方向回来的 CT）",
+   "pyf": [
+    "erxiangshangbanlei",
+    "erxiang",
+    "ban"
+   ],
+   "pyi": [
+    "exsbl",
+    "ex",
+    "b"
+   ]
+  },
+  {
+   "id": "inferno-ct-he-04",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "he",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "棺材",
+   "target": [
+    "石板"
+   ],
+   "title": "棺材炸石板雷",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "棺材",
+    "石板"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-he-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-he-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-he-04/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_inferno/inferno-ct-he-04/5-alt1.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在棺材炸石板（拦 T 从石板/中路方向过来），两张效果图是同一颗先后拍的",
+   "pyf": [
+    "caibanlei",
+    "cai",
+    "ban"
+   ],
+   "pyi": [
+    "cbl",
+    "c",
+    "b"
+   ]
+  },
+  {
+   "id": "inferno-ct-he-05",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "he",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "警家长廊",
+   "target": [
+    "石板"
+   ],
+   "title": "B区扔石板雷",
+   "oneline": "跑一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "石板"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-he-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-he-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-he-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站位/瞄点都在 B 区街里拍的",
+   "pyf": [
+    "bqubanlei",
+    "jingjia",
+    "ban"
+   ],
+   "pyi": [
+    "bqbl",
+    "jj",
+    "b"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-01",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "B 包点",
+   "target": [
+    "B 死点"
+   ],
+   "title": "B区死点烧死点BUG火（瞄点②·蹲下双键跳投）",
+   "oneline": "蹲下双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧死点BUG火（瞄点①·跑一步扔）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bqusidianshaosidianbughuomiaodiandunxiashuangjiantiaotou",
+    "bbaodian",
+    "bsidian"
+   ],
+   "pyi": [
+    "bqsdssdbughmddxsjtt",
+    "bbd",
+    "bsd"
+   ]
+  },
+  {
    "id": "inferno-ct-molotov-02",
    "map": "de_inferno",
    "side": "CT",
@@ -5084,6 +29091,1077 @@ window.PLAYBOOK = {
     "nikoth",
     "",
     "bcw"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-03",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 包点",
+   "target": [
+    "B 死点"
+   ],
+   "title": "B区死点烧死点BUG火（瞄点③·双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧死点BUG火（瞄点①·跑一步扔）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bqusidianshaosidianbughuomiaodianshuangjiantiaotou",
+    "bbaodian",
+    "bsidian"
+   ],
+   "pyi": [
+    "bqsdssdbughmdsjtt",
+    "bbd",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-04",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "喷泉",
+   "target": [
+    "木板/车位"
+   ],
+   "title": "B喷泉烧木板火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "喷泉",
+    "木板/车位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B喷泉封石板瀑布烟、烧草车火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从喷泉烧香蕉道出口的木板/车位，拦 T 从香蕉道探头",
+   "pyf": [
+    "bshaobanhuo",
+    "",
+    "banchewei"
+   ],
+   "pyi": [
+    "bsbh",
+    "",
+    "bcw"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-05",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家长廊",
+   "target": [
+    "一箱",
+    "二箱"
+   ],
+   "title": "警家B口外烧一箱后、二箱上、二箱后火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "一箱",
+    "二箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "回防B区道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一颗火烧一箱后/二箱上/二箱后三个藏人位",
+   "pyf": [
+    "jingjiabkouwaishaoyixianghouerxiangshangerxianghouhuo",
+    "jingjia",
+    "yixiangerxiang"
+   ],
+   "pyi": [
+    "jjbkwsyxhexsexhh",
+    "jj",
+    "yxex"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-06",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "警家长廊",
+   "target": [
+    "三箱"
+   ],
+   "title": "警家B口外烧三箱火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "三箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "回防B区道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiabkouwaishaosanxianghuo",
+    "jingjia",
+    "sanxiang"
+   ],
+   "pyi": [
+    "jjbkwssxh",
+    "jj",
+    "sx"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-07",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "教堂",
+   "target": [
+    "B 死点"
+   ],
+   "title": "教堂口烧死点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友原话『站立扔或走一步扔』两种都行，表里先记站立扔",
+   "pyf": [
+    "jiaokoushaosidianhuo",
+    "jiao",
+    "bsidian"
+   ],
+   "pyi": [
+    "jkssdh",
+    "j",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-08",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "棺材",
+   "target": [
+    "石板"
+   ],
+   "title": "棺材烧石板后火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "棺材",
+    "石板"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "火落在石板后面",
+   "pyf": [
+    "caishaobanhouhuo",
+    "cai",
+    "ban"
+   ],
+   "pyi": [
+    "csbhh",
+    "c",
+    "b"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-09",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "B 死点"
+   ],
+   "title": "警家回防烧死点火",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏同屏印了烟雾弹和燃烧瓶两条（截图时附近还丢过一颗烟）",
+   "pyf": [
+    "jingjiahuifangshaosidianhuo",
+    "jingjia",
+    "bsidian"
+   ],
+   "pyi": [
+    "jjhfssdh",
+    "jj",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-10",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家长廊",
+   "target": [
+    "一箱",
+    "二箱"
+   ],
+   "title": "警家B口外烧一二箱火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "一箱",
+    "二箱"
+   ],
+   "tags": [
+    "回防火",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家烧一二三箱火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 B 字墙外往一箱/二箱灌火（瞄点图文件名就是『一二箱火（站立扔）』）",
+   "pyf": [
+    "jingjiabkouwaishaoyierxianghuo",
+    "jingjia",
+    "yixiangerxiang"
+   ],
+   "pyi": [
+    "jjbkwsyexh",
+    "jj",
+    "yxex"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-11",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "连接",
+   "target": [
+    "A1"
+   ],
+   "title": "连接信箱上烧A1包位",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A1"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-molotov-11/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在连接的信箱上烧 A1 一带（回防前清 A1 藏的 T）",
+   "pyf": [
+    "lianjiexiangshangshaoa1baowei",
+    "lianjie",
+    "a1"
+   ],
+   "pyi": [
+    "ljxssa1bw",
+    "lj",
+    "a1"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-12",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "A二楼",
+    "阳台小坑"
+   ],
+   "title": "连接信箱旁烧二楼阳台、二楼下小坑火（瞄点②·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A二楼",
+    "阳台小坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "lianjiexiangpangshaoerloutaierlouxiaxiaokenghuomiaodianqiantiaotou",
+    "lianjie",
+    "aerloutaixiaokeng"
+   ],
+   "pyi": [
+    "ljxpseltelxxkhmdqtt",
+    "lj",
+    "aeltxk"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-13",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱烧大坑火（瞄点②·静音走一步跳投）",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-molotov-13/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "lianjiexiangshaodakenghuomiaodianzouyibutiaotou",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxsdkhmdzybtt",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-14",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱烧大坑火（瞄点③·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-molotov-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "四个瞄点几选一",
+   "pyf": [
+    "lianjiexiangshaodakenghuomiaodianqiantiaotou",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxsdkhmdqtt",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-15",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱烧大坑火（瞄点④·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-molotov-15/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "lianjiexiangshaodakenghuomiaodianqiantiaotou",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxsdkhmdqtt",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-16",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "连接",
+   "target": [
+    "A 死点"
+   ],
+   "title": "连接回防烧A包死点火（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A 死点"
+   ],
+   "tags": [
+    "回防火",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-molotov-16/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "三个瞄点几选一",
+   "pyf": [
+    "lianjiehuifangshaoabaosidianhuomiaodian",
+    "lianjie",
+    "asidian"
+   ],
+   "pyi": [
+    "ljhfsabsdhmd",
+    "lj",
+    "asd"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-17",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "连接",
+   "target": [
+    "A 死点"
+   ],
+   "title": "连接回防烧A包死点火（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "lianjiehuifangshaoabaosidianhuomiaodian",
+    "lianjie",
+    "asidian"
+   ],
+   "pyi": [
+    "ljhfsabsdhmd",
+    "lj",
+    "asd"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-18",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "连接",
+   "target": [
+    "A 死点"
+   ],
+   "title": "连接回防烧A包死点火（瞄点③）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点③标了『建议匪火』= 朋友建议用 T 侧那颗匪火，这颗备选",
+   "pyf": [
+    "lianjiehuifangshaoabaosidianhuomiaodian",
+    "lianjie",
+    "asidian"
+   ],
+   "pyi": [
+    "ljhfsabsdhmd",
+    "lj",
+    "asd"
+   ]
+  },
+  {
+   "id": "inferno-ct-molotov-19",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "A 包点"
+   ],
+   "title": "连接烧包点（瞄点②）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-molotov-19/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-molotov-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-molotov-19/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "瞄点②标了『建议匪火』= 朋友建议用 T 侧那颗匪火，这颗备选",
+   "pyf": [
+    "lianjieshaobaodianmiaodian",
+    "lianjie",
+    "abaodian"
+   ],
+   "pyi": [
+    "ljsbdmd",
+    "lj",
+    "abd"
    ]
   },
   {
@@ -5796,6 +30874,1289 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-ct-smoke-13",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 包点",
+   "target": [
+    "黄墙"
+   ],
+   "title": "A包点箱子补黄墙烟（A包点箱子）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "黄墙"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A区补黄墙烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "A 区回防/防守时补的黄墙隔断烟，和你库里『黄墙回防隔断烟』是同一路",
+   "pyf": [
+    "abaodianxiangzibuhuangqiangyanabaodianxiangzi",
+    "abaodian",
+    "huangqiang"
+   ],
+   "pyi": [
+    "abdxzbhqyabdxz",
+    "abd",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-14",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "大坑",
+   "target": [
+    "黄墙"
+   ],
+   "title": "大坑补黄墙烟（大坑）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大坑",
+    "黄墙"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『补黄墙烟（A包点箱子）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "dakengbuhuangqiangyandakeng",
+    "dakeng",
+    "huangqiang"
+   ],
+   "pyi": [
+    "dkbhqydk",
+    "dk",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-15",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "黄墙"
+   ],
+   "title": "连接小坑补黄墙烟（连接小坑）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "黄墙"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『连接小坑』报点表里没有单独的名字，起点记到『连接』；和『补黄墙烟（A包点箱子）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "lianjiexiaokengbuhuangqiangyanlianjiexiaokeng",
+    "lianjie",
+    "huangqiang"
+   ],
+   "pyi": [
+    "ljxkbhqyljxk",
+    "lj",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-16",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "黄墙"
+   ],
+   "title": "连接摩托车补黄墙烟（连接摩托车）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "黄墙"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在连接角摩托旁边丢；和『补黄墙烟（A包点箱子）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "lianjiechebuhuangqiangyanlianjieche",
+    "lianjie",
+    "huangqiang"
+   ],
+   "pyi": [
+    "ljcbhqyljc",
+    "lj",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-17",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "黄墙"
+   ],
+   "title": "连接补黄墙烟（连接）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "黄墙"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "五个出生/站位各一颗，都是同一个黄墙烟，按自己站位选对应的；和『补黄墙烟（A包点箱子）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "lianjiebuhuangqiangyanlianjie",
+    "lianjie",
+    "huangqiang"
+   ],
+   "pyi": [
+    "ljbhqylj",
+    "lj",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-18",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 包点",
+   "target": [
+    "香蕉道",
+    "匪口"
+   ],
+   "title": "B包点封香蕉道匪口烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "香蕉道",
+    "匪口"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 B 包点把香蕉道口/匪口一带封住（拦 T 从香蕉道进 B）",
+   "pyf": [
+    "bbaodianfengdaofeikouyan",
+    "bbaodian",
+    "daofeikou"
+   ],
+   "pyi": [
+    "bbdfdfky",
+    "bbd",
+    "dfk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-19",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "喷泉",
+   "target": [
+    "石板"
+   ],
+   "title": "B喷泉封石板瀑布烟（瞄点①·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "喷泉",
+    "石板"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B喷泉封石板瀑布烟、烧草车火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-19/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『站位』图整文件夹共用一张",
+   "pyf": [
+    "bfengbanyanmiaodianqiantiaotou",
+    "",
+    "ban"
+   ],
+   "pyi": [
+    "bfbymdqtt",
+    "",
+    "b"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-20",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "喷泉",
+   "target": [
+    "石板"
+   ],
+   "title": "B喷泉封石板瀑布烟（瞄点②·跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "喷泉",
+    "石板"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法几选一；和『封石板瀑布烟（瞄点①·前跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bfengbanyanmiaodiantiaotou",
+    "",
+    "ban"
+   ],
+   "pyi": [
+    "bfbymdtt",
+    "",
+    "b"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-21",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "一箱",
+   "target": [
+    "黄墙"
+   ],
+   "title": "一箱后封烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "一箱",
+    "黄墙"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在一箱后让烟飞过木板，落在香蕉道出口的木板/车位一带，拦 T 从香蕉道探头",
+   "pyf": [
+    "yixianghoufengyan",
+    "yixiang",
+    "huangqiang"
+   ],
+   "pyi": [
+    "yxhfy",
+    "yx",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-22",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家长廊",
+   "target": [
+    "黄墙"
+   ],
+   "title": "警家B口外封B通烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "黄墙"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "回防B区道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "回防 B 时先封香蕉道（拦 T 后续进点）",
+   "pyf": [
+    "jingjiabkouwaifengbtongyan",
+    "jingjia",
+    "huangqiang"
+   ],
+   "pyi": [
+    "jjbkwfbty",
+    "jj",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-23",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "大坑",
+   "target": [
+    "中路"
+   ],
+   "title": "大坑补中路烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大坑",
+    "中路"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "官方雷达把大坑叫『A坑』；回防时从大坑补中路烟，拦 T 从中路跟进来",
+   "pyf": [
+    "dakengbuzhongluyan",
+    "dakeng",
+    "zhonglu"
+   ],
+   "pyi": [
+    "dkbzly",
+    "dk",
+    "zl"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-24",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "大坑",
+   "target": [
+    "连接"
+   ],
+   "title": "大坑补摩托车隔断烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大坑",
+    "连接"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "dakengbuchegeduanyan",
+    "dakeng",
+    "lianjie"
+   ],
+   "pyi": [
+    "dkbcgdy",
+    "dk",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-25",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": [
+    "黄墙"
+   ],
+   "title": "教堂封B口烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "黄墙"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从教堂里往外丢，守包时封住 B 字口",
+   "pyf": [
+    "jiaofengbkouyan",
+    "jiao",
+    "huangqiang"
+   ],
+   "pyi": [
+    "jfbky",
+    "j",
+    "hq"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-26",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "中路"
+   ],
+   "title": "警家出生位快速封FAZE隔断烟（精细版）",
+   "oneline": "原地左键跳投或W跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "中路"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_inferno/inferno-ct-smoke-26/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_inferno/inferno-ct-smoke-26/5-alt2.jpg"
+    },
+    {
+     "slot": "5-alt3",
+     "label": "5-alt3",
+     "path": "media/de_inferno/inferno-ct-smoke-26/5-alt3.jpg"
+    },
+    {
+     "slot": "5-alt4",
+     "label": "5-alt4",
+     "path": "media/de_inferno/inferno-ct-smoke-26/5-alt4.jpg"
+    },
+    {
+     "slot": "5-alt5",
+     "label": "5-alt5",
+     "path": "media/de_inferno/inferno-ct-smoke-26/5-alt5.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiachushengweikuaifengfazegeduanyan",
+    "jingjia",
+    "zhonglu"
+   ],
+   "pyi": [
+    "jjcswkffazegdy",
+    "jj",
+    "zl"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-27",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "匪口",
+    "香蕉道"
+   ],
+   "title": "警家封匪口及香蕉道口烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "匪口",
+    "香蕉道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "没有聊天行（多半是完美平台录的、没印阵营），按用途记 CT；一颗烟封住匪口/香蕉道口",
+   "pyf": [
+    "jingjiafengfeikoudaokouyan",
+    "jingjia",
+    "feikoudao"
+   ],
+   "pyi": [
+    "jjffkdky",
+    "jj",
+    "fkd"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-28",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱大坑隔断烟（瞄点②·双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "回防烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "连接信箱大坑隔断烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-28/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "瞄点②~⑥是同一颗隔断烟的五种扔法，几选一；站位图按编号合在两张里（1、2、4、5 一张，3、6 一张）",
+   "pyf": [
+    "lianjiexiangdakenggeduanyanmiaodianshuangjiantiaotou",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxdkgdymdsjtt",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-29",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱大坑隔断烟（瞄点③·站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-29/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-29/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『大坑隔断烟（瞄点②·双键跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "lianjiexiangdakenggeduanyanmiaodianzhanli",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxdkgdymdzl",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-30",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱大坑隔断烟（瞄点④·双键跳投最快爆开）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-30/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "朋友标了『最快爆开』；和『大坑隔断烟（瞄点②·双键跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "lianjiexiangdakenggeduanyanmiaodianshuangjiantiaotoukuaibaokai",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxdkgdymdsjttkbk",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-31",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱大坑隔断烟（瞄点⑤·双键前跳投）",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-31/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『大坑隔断烟（瞄点②·双键跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "lianjiexiangdakenggeduanyanmiaodianshuangjianqiantiaotou",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxdkgdymdsjqtt",
+    "lj",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-ct-smoke-32",
+   "map": "de_inferno",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接",
+   "target": [
+    "大坑"
+   ],
+   "title": "连接信箱大坑隔断烟（瞄点⑥·双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-ct-smoke-32/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-ct-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-ct-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『大坑隔断烟（瞄点②·双键跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "lianjiexiangdakenggeduanyanmiaodianshuangjiantiaotou",
+    "lianjie",
+    "dakeng"
+   ],
+   "pyi": [
+    "ljxdkgdymdsjtt",
+    "lj",
+    "dk"
+   ]
+  },
+  {
    "id": "inferno-t-flash-01",
    "map": "de_inferno",
    "side": "T",
@@ -5979,6 +32340,69 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-t-flash-04",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "A二楼",
+   "target": [
+    "A二楼"
+   ],
+   "title": "A二楼烟囱闪",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-flash-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-flash-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-flash-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在公寓阳台（官方雷达叫『公寓群』）从烟囱顶上把闪送过去",
+   "pyf": [
+    "aerlouyanshan",
+    "aerlou",
+    "aerlou"
+   ],
+   "pyi": [
+    "aelys",
+    "ael",
+    "ael"
+   ]
+  },
+  {
    "id": "inferno-t-flash-05",
    "map": "de_inferno",
    "side": "T",
@@ -6158,6 +32582,374 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-t-flash-08",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "香蕉道"
+   ],
+   "title": "中路瞬爆闪（秒点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "香蕉道"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-flash-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-flash-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从台阶上把瞬爆闪送进香蕉道",
+   "pyf": [
+    "zhonglushunbaoshandian",
+    "feikou",
+    "dao"
+   ],
+   "pyi": [
+    "zlsbsd",
+    "fk",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-t-flash-09",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "香蕉道",
+   "target": [
+    "香蕉道"
+   ],
+   "title": "香蕉道瞬爆闪（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "香蕉道"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-flash-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-flash-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "在香蕉道里点瞬爆闪，闪香蕉道出口的 CT",
+   "pyf": [
+    "daoshunbaoshanmiaodian",
+    "dao",
+    "dao"
+   ],
+   "pyi": [
+    "dsbsmd",
+    "d",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-t-flash-10",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "香蕉道",
+   "target": [
+    "香蕉道"
+   ],
+   "title": "香蕉道瞬爆闪（瞄点③）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "香蕉道"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-flash-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-flash-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个站立扔瞄点几选一",
+   "pyf": [
+    "daoshunbaoshanmiaodian",
+    "dao",
+    "dao"
+   ],
+   "pyi": [
+    "dsbsmd",
+    "d",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-t-flash-11",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "石板",
+   "target": [
+    "石板"
+   ],
+   "title": "香蕉道石板上瞬爆闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-flash-11/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-flash-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-flash-11/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "闪在石板上方爆开，闪香蕉道出口位的 CT",
+   "pyf": [
+    "daobanshangshunbaoshan",
+    "ban",
+    "ban"
+   ],
+   "pyi": [
+    "dbssbs",
+    "b",
+    "b"
+   ]
+  },
+  {
+   "id": "inferno-t-he-01",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "he",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板上炸警家雷",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板上扔警家、棺材、死点烟火雷"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-he-01/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "这颗没拍效果图",
+   "pyf": [
+    "banshangjingjialei",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bsjjl",
+    "b",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-he-02",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "he",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板后扔警家雷",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-he-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-he-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点文件名标了『注意1x』（注意倍镜倍数）",
+   "pyf": [
+    "banhoujingjialei",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bhjjl",
+    "b",
+    "jj"
+   ]
+  },
+  {
    "id": "inferno-t-molotov-01",
    "map": "de_inferno",
    "side": "T",
@@ -6280,6 +33072,67 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-t-molotov-03",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A1",
+   "target": [
+    "大坑"
+   ],
+   "title": "A1不漏身位烧大坑火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A1",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后/守 A1 时从 A1 烧大坑（拦从坑里摸回来的 CT），不漏身位",
+   "pyf": [
+    "a1buweishaodakenghuozhanli",
+    "a1",
+    "dakeng"
+   ],
+   "pyi": [
+    "a1bwsdkhzl",
+    "a1",
+    "dk"
+   ]
+  },
+  {
    "id": "inferno-t-molotov-04",
    "map": "de_inferno",
    "side": "T",
@@ -6398,6 +33251,2296 @@ window.PLAYBOOK = {
     "cwdsxh",
     "bcw",
     "sx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-06",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "A1",
+   "target": [
+    "大坑"
+   ],
+   "title": "A1不漏身位烧大坑火（跑两步扔）",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A1",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和上一颗同一个坑，两种扔法几选一",
+   "pyf": [
+    "a1buweishaodakenghuopaoliangbu",
+    "a1",
+    "dakeng"
+   ],
+   "pyi": [
+    "a1bwsdkhplb",
+    "a1",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-07",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "下水道",
+   "target": [
+    "B 树位",
+    "凹槽"
+   ],
+   "title": "下水道上扔香蕉道树位、凹槽满烧火（瞄好蹲下扔）",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "B 树位",
+    "凹槽"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一颗火盖住香蕉道树位和凹槽两个位，满烧",
+   "pyf": [
+    "xiashuidaoshangdaoweimanshaohuomiaodunxia",
+    "xiashuidao",
+    "bwei"
+   ],
+   "pyi": [
+    "xsdsdwmshmdx",
+    "xsd",
+    "bw"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-08",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "下水道",
+   "target": [
+    "B 树位",
+    "凹槽"
+   ],
+   "title": "下水道上扔香蕉道树位、凹槽满烧火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "B 树位",
+    "凹槽"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法几选一",
+   "pyf": [
+    "xiashuidaoshangdaoweimanshaohuozhanli",
+    "xiashuidao",
+    "bwei"
+   ],
+   "pyi": [
+    "xsdsdwmshzl",
+    "xsd",
+    "bw"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-09",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "A二楼",
+    "阳台小坑"
+   ],
+   "title": "中路烧二楼阳台、二楼下小坑火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "A二楼",
+    "阳台小坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-09/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一张火烧二楼阳台（公寓楼阳台，官方雷达叫『公寓群』）并流到楼下的小坑（阳台小坑）",
+   "pyf": [
+    "zhonglushaoerloutaierlouxiaxiaokenghuo",
+    "zhonglu",
+    "aerloutaixiaokeng"
+   ],
+   "pyi": [
+    "zlseltelxxkh",
+    "zl",
+    "aeltxk"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-10",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "中路",
+   "target": [
+    "马棚"
+   ],
+   "title": "中路烧马棚上火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "马棚"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "中路烧马棚上、马棚火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-10/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-10/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_inferno/inferno-t-molotov-10/5-alt1.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烧马棚上面的位（马棚屋顶/高处）",
+   "pyf": [
+    "zhonglushaopengshanghuo",
+    "zhonglu",
+    "peng"
+   ],
+   "pyi": [
+    "zlspsh",
+    "zl",
+    "p"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-11",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "马棚"
+   ],
+   "title": "中路烧马棚火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "马棚"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "中路烧马棚上、马棚火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "原话『蹲下前跳投』：蹲着 W 跳投，表里 move 记成 W",
+   "pyf": [
+    "zhonglushaopenghuo",
+    "zhonglu",
+    "peng"
+   ],
+   "pyi": [
+    "zlsph",
+    "zl",
+    "p"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-12",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A二楼",
+   "target": [
+    "大坑"
+   ],
+   "title": "二楼烧大坑火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A二楼",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "二楼烧大坑火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-12/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在二楼（公寓楼，官方雷达叫『公寓群』）往楼下的坑里灌火；站位1 配瞄点1",
+   "pyf": [
+    "erloushaodakenghuozhanli",
+    "aerlou",
+    "dakeng"
+   ],
+   "pyi": [
+    "elsdkhzl",
+    "ael",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-13",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "A二楼",
+   "target": [
+    "大坑"
+   ],
+   "title": "二楼烧大坑火（过门跳投）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A二楼",
+    "大坑"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-13/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『过门跳投』= 过了那扇门再跳投，站位2 配这颗；和『烧大坑火（站立扔）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "erloushaodakenghuoguomentiaotou",
+    "aerlou",
+    "dakeng"
+   ],
+   "pyi": [
+    "elsdkhgmtt",
+    "ael",
+    "dk"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-14",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口",
+   "target": [
+    "B 树位",
+    "凹槽"
+   ],
+   "title": "匪家口烧香蕉道近点数位、凹槽位",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "B 树位",
+    "凹槽"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『数位』=『树位』（香蕉道里的树位）；站在匪家口烧香蕉道近点两个位",
+   "pyf": [
+    "feijiakoushaodaojindianweiwei",
+    "feikou",
+    "bwei"
+   ],
+   "pyi": [
+    "fjksdjdww",
+    "fk",
+    "bw"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-15",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": [
+    "一箱"
+   ],
+   "title": "教堂烧一箱包火（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "一箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "教堂守包火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-15/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "官方雷达把教堂一带叫『遗迹』；T 下包后从教堂烧一箱的包位（守包火，烧 CT 回防要站的位）",
+   "pyf": [
+    "jiaoshaoyixiangbaohuomiaodian",
+    "jiao",
+    "yixiang"
+   ],
+   "pyi": [
+    "jsyxbhmd",
+    "j",
+    "yx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-16",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": [
+    "一箱"
+   ],
+   "title": "教堂烧一箱包火（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "一箱"
+   ],
+   "tags": [
+    "守包",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-16/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "两颗都是烧一箱的包位，几选一；和『烧一箱包火（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "jiaoshaoyixiangbaohuomiaodian",
+    "jiao",
+    "yixiang"
+   ],
+   "pyi": [
+    "jsyxbhmd",
+    "j",
+    "yx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-17",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": [
+    "棺材"
+   ],
+   "title": "教堂烧棺材包火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "教堂守包火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-17/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-17/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烧棺材的包位（守包火）",
+   "pyf": [
+    "jiaoshaocaibaohuo",
+    "jiao",
+    "cai"
+   ],
+   "pyi": [
+    "jscbh",
+    "j",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-18",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": [
+    "B 包点"
+   ],
+   "title": "教堂烧包点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "教堂新道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "官方雷达把教堂一带叫『遗迹』",
+   "pyf": [
+    "jiaoshaobaodianhuo",
+    "jiao",
+    "bbaodian"
+   ],
+   "pyi": [
+    "jsbdh",
+    "j",
+    "bbd"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-19",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": [
+    "B 死点"
+   ],
+   "title": "教堂烧死点箱子",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "教堂新道具"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烧死点的箱子（效果图文件名叫『烧死点箱子瞄点效果图』）",
+   "pyf": [
+    "jiaoshaosidianxiangzi",
+    "jiao",
+    "bsidian"
+   ],
+   "pyi": [
+    "jssdxz",
+    "j",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-20",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "教堂",
+   "target": [
+    "B 包点",
+    "台下"
+   ],
+   "title": "教堂烧包点、台下火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "教堂",
+    "B 包点",
+    "台下"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-20/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-20/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "官方雷达把教堂一带叫『遗迹』；守包火：一颗火烧包点和台下",
+   "pyf": [
+    "jiaoshaobaodiantaixiahuo",
+    "jiao",
+    "bbaodiantaixia"
+   ],
+   "pyi": [
+    "jsbdtxh",
+    "j",
+    "bbdtx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-21",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "木板/车位",
+   "target": [
+    "一箱"
+   ],
+   "title": "木板烧一箱上、一箱后火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "一箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "木板烧一箱后、二箱上、二箱后火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一颗火烧一箱上/一箱后两个位（打 B 前清点位）",
+   "pyf": [
+    "banshaoyixiangshangyixianghouhuo",
+    "banchewei",
+    "yixiang"
+   ],
+   "pyi": [
+    "bsyxsyxhh",
+    "bcw",
+    "yx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-22",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "木板/车位",
+   "target": [
+    "一箱",
+    "二箱"
+   ],
+   "title": "木板烧一箱后、二箱上、二箱后火（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "一箱",
+    "二箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "木板烧一箱后、二箱上、二箱后火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一颗火烧一箱后/二箱上/二箱后；三个瞄点几选一",
+   "pyf": [
+    "banshaoyixianghouerxiangshangerxianghouhuomiaodian",
+    "banchewei",
+    "yixiangerxiang"
+   ],
+   "pyi": [
+    "bsyxhexsexhhmd",
+    "bcw",
+    "yxex"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-23",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "木板/车位",
+   "target": [
+    "一箱",
+    "二箱"
+   ],
+   "title": "木板烧一箱后、二箱上、二箱后火（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "一箱",
+    "二箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧一箱后、二箱上、二箱后火（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "banshaoyixianghouerxiangshangerxianghouhuomiaodian",
+    "banchewei",
+    "yixiangerxiang"
+   ],
+   "pyi": [
+    "bsyxhexsexhhmd",
+    "bcw",
+    "yxex"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-24",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "木板/车位",
+   "target": [
+    "一箱",
+    "二箱"
+   ],
+   "title": "木板烧一箱后、二箱上、二箱后火（瞄点③）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "一箱",
+    "二箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧一箱后、二箱上、二箱后火（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "banshaoyixianghouerxiangshangerxianghouhuomiaodian",
+    "banchewei",
+    "yixiangerxiang"
+   ],
+   "pyi": [
+    "bsyxhexsexhhmd",
+    "bcw",
+    "yxex"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-25",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "木板/车位",
+   "target": [
+    "三箱"
+   ],
+   "title": "木板烧三箱火（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "三箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点几选一",
+   "pyf": [
+    "banshaosanxianghuomiaodian",
+    "banchewei",
+    "sanxiang"
+   ],
+   "pyi": [
+    "bssxhmd",
+    "bcw",
+    "sx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-26",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "木板/车位",
+   "target": [
+    "三箱"
+   ],
+   "title": "木板烧三箱火（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "三箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banshaosanxianghuomiaodian",
+    "banchewei",
+    "sanxiang"
+   ],
+   "pyi": [
+    "bssxhmd",
+    "bcw",
+    "sx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-27",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "木板/车位",
+   "target": [
+    "三箱"
+   ],
+   "title": "木板烧三箱火（瞄点③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "三箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-molotov-27/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-27/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "banshaosanxianghuomiaodian",
+    "banchewei",
+    "sanxiang"
+   ],
+   "pyi": [
+    "bssxhmd",
+    "bcw",
+    "sx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-28",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板上烧棺材火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板上扔警家、棺材、死点烟火雷"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banshangshaocaihuo",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bssch",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-29",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "B 死点"
+   ],
+   "title": "石板上烧死点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板上扔警家、棺材、死点烟火雷"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banshangshaosidianhuo",
+    "ban",
+    "bsidian"
+   ],
+   "pyi": [
+    "bsssdh",
+    "b",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-30",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板上烧警家火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板上扔警家、棺材、死点烟火雷"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-30/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banshangshaojingjiahuo",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bssjjh",
+    "b",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-31",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板前烧棺材火（石板前）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-31/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banqianshaocaihuobanqian",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bqschbq",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-32",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板后烧棺材火（石板后）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-32/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "石板前/石板后两个站位，二选一",
+   "pyf": [
+    "banhoushaocaihuobanhou",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bhschbh",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-33",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "B 死点"
+   ],
+   "title": "石板前烧死点火（石板前）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-33/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banqianshaosidianhuobanqian",
+    "ban",
+    "bsidian"
+   ],
+   "pyi": [
+    "bqssdhbq",
+    "b",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-34",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "B 死点"
+   ],
+   "title": "石板后烧死点火（石板后）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "B 死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-34/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-34/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "石板前/石板后两个站位，二选一",
+   "pyf": [
+    "banhoushaosidianhuobanhou",
+    "ban",
+    "bsidian"
+   ],
+   "pyi": [
+    "bhssdhbh",
+    "b",
+    "bsd"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-35",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "B 包点"
+   ],
+   "title": "石板后烧B包点火",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-35/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-35/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从石板后烧 B 包点（从中路绕 B 时先烧点位）",
+   "pyf": [
+    "banhoushaobbaodianhuo",
+    "ban",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bhsbbdh",
+    "b",
+    "bbd"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-36",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板后烧棺材火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板后烧棺材、警家火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-36/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-36/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banhoushaocaihuo",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bhsch",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-37",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板后烧警家火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板后烧棺材、警家火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-37/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-37/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "效果图文件名是『警家火瞄效果图』",
+   "pyf": [
+    "banhoushaojingjiahuo",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bhsjjh",
+    "b",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-38",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "木板/车位",
+   "target": [
+    "一箱",
+    "二箱"
+   ],
+   "title": "香蕉道红墙烧草车火（一火四烧）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "一箱",
+    "二箱"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-38/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-38/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_inferno/inferno-t-molotov-38/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『一火四烧』= 一颗火顺着木板墙烧开，盖住草车一带四个位",
+   "pyf": [
+    "daohongqiangshaochehuoyihuoshao",
+    "banchewei",
+    "yixiangerxiang"
+   ],
+   "pyi": [
+    "dhqschyhs",
+    "bcw",
+    "yxex"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-39",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家长廊",
+   "target": [
+    "B 包点",
+    "台下"
+   ],
+   "title": "警家B口外烧B包点、台下火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "B 包点",
+    "台下"
+   ],
+   "tags": [
+    "守包",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-39/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-39/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "官方雷达把教堂一带叫『遗迹』；从 B 字墙外往包点和台下灌火",
+   "pyf": [
+    "jingjiabkouwaishaobbaodiantaixiahuo",
+    "jingjia",
+    "bbaodiantaixia"
+   ],
+   "pyi": [
+    "jjbkwsbbdtxh",
+    "jj",
+    "bbdtx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-40",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "警家长廊",
+   "target": [
+    "三箱"
+   ],
+   "title": "警家B口外烧三箱火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家长廊",
+    "三箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "警家烧一二三箱火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-40/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-40/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiabkouwaishaosanxianghuo",
+    "jingjia",
+    "sanxiang"
+   ],
+   "pyi": [
+    "jjbkwssxh",
+    "jj",
+    "sx"
+   ]
+  },
+  {
+   "id": "inferno-t-molotov-41",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "锅炉房",
+   "target": [
+    "A二楼"
+   ],
+   "title": "锅炉房烧二楼上火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "锅炉房",
+    "A二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-molotov-41/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-molotov-41/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从锅炉房烧二楼（公寓楼）上面的位",
+   "pyf": [
+    "fangshaoerloushanghuo",
+    "fang",
+    "aerlou"
+   ],
+   "pyi": [
+    "fselsh",
+    "f",
+    "ael"
    ]
   },
   {
@@ -7014,6 +36157,67 @@ window.PLAYBOOK = {
    ]
   },
   {
+   "id": "inferno-t-smoke-11",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A1",
+   "target": [
+    "连接"
+   ],
+   "title": "A1封摩托车隔断烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A1",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照；从 A1 丢，隔断连接方向，护住 A 区侧翼",
+   "pyf": [
+    "a1fengchegeduanyan",
+    "a1",
+    "lianjie"
+   ],
+   "pyi": [
+    "a1fcgdy",
+    "a1",
+    "lj"
+   ]
+  },
+  {
    "id": "inferno-t-smoke-12",
    "map": "de_inferno",
    "side": "T",
@@ -7072,6 +36276,3012 @@ window.PLAYBOOK = {
     "jjljy",
     "d",
     "sj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-13",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "VIP",
+   "target": [
+    "书房"
+   ],
+   "title": "VIP下封书房烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "书房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "VIP下一点五封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-13/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『VIP下』= VIP 楼下一带（官方雷达显示站位在第二中路/侧道）；『站位』图整文件夹共用一张",
+   "pyf": [
+    "vipxiafengfangyan",
+    "vip",
+    "fang"
+   ],
+   "pyi": [
+    "vipxffy",
+    "vip",
+    "f"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-14",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "VIP",
+   "target": [
+    "拱门"
+   ],
+   "title": "VIP下封拱门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "拱门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "VIP下一点五封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "vipxiafenggongmenyan",
+    "vip",
+    "gongmen"
+   ],
+   "pyi": [
+    "vipxfgmy",
+    "vip",
+    "gm"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-15",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "VIP",
+   "target": [
+    "连接"
+   ],
+   "title": "VIP下封摩托车隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "VIP下一点五封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "vipxiafengchegeduanyan",
+    "vip",
+    "lianjie"
+   ],
+   "pyi": [
+    "vipxfcgdy",
+    "vip",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-16",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "VIP",
+   "target": [
+    "连接"
+   ],
+   "title": "VIP下封连接烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "VIP下一点五封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "vipxiafenglianjieyan",
+    "vip",
+    "lianjie"
+   ],
+   "pyi": [
+    "vipxfljy",
+    "vip",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-17",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "VIP",
+   "target": [
+    "连接"
+   ],
+   "title": "VIP下封连接隔断烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "VIP下一点五封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "连接烟和连接隔断烟都是封连接的，一颗深一颗隔断口，按局面用",
+   "pyf": [
+    "vipxiafenglianjiegeduanyanmiaodian",
+    "vip",
+    "lianjie"
+   ],
+   "pyi": [
+    "vipxfljgdymd",
+    "vip",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-18",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "VIP",
+   "target": [
+    "连接"
+   ],
+   "title": "VIP下封连接隔断烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点几选一；和『封连接隔断烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "vipxiafenglianjiegeduanyanmiaodian",
+    "vip",
+    "lianjie"
+   ],
+   "pyi": [
+    "vipxfljgdymd",
+    "vip",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-19",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "VIP",
+   "target": [
+    "连接"
+   ],
+   "title": "VIP下封连接瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "连接"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『VIP下一点五封烟』里的连接烟是同一路，这颗标了瀑布（烟从高往下灌）",
+   "pyf": [
+    "vipxiafenglianjieyan",
+    "vip",
+    "lianjie"
+   ],
+   "pyi": [
+    "vipxfljy",
+    "vip",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-20",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "VIP",
+   "target": [
+    "马棚"
+   ],
+   "title": "VIP下封马棚瀑布烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "VIP",
+    "马棚"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-20/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "封马棚（A1 楼下 stable 一带）的瀑布烟",
+   "pyf": [
+    "vipxiafengpengyan",
+    "vip",
+    "peng"
+   ],
+   "pyi": [
+    "vipxfpy",
+    "vip",
+    "p"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-21",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下水道",
+   "target": [
+    "A1"
+   ],
+   "title": "下水道上封A1烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "A1"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "下水道上一点六封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-21/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『下水道上』= 中路 T 侧一头（官方雷达显示在中路）；『站位』图整文件夹共用一张",
+   "pyf": [
+    "xiashuidaoshangfenga1yan",
+    "xiashuidao",
+    "a1"
+   ],
+   "pyi": [
+    "xsdsfa1y",
+    "xsd",
+    "a1"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-22",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下水道",
+   "target": [
+    "书房"
+   ],
+   "title": "下水道上封书房烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "书房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "下水道上一点六封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "xiashuidaoshangfengfangyan",
+    "xiashuidao",
+    "fang"
+   ],
+   "pyi": [
+    "xsdsffy",
+    "xsd",
+    "f"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-23",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下水道",
+   "target": [
+    "连接"
+   ],
+   "title": "下水道上封夹B烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "下水道上一点六封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『夹B烟』= 封连接、夹断 CT 回防 B 的路；和你库里 Blitz-连接夹B烟 是同一路",
+   "pyf": [
+    "xiashuidaoshangfengbyan",
+    "xiashuidao",
+    "lianjie"
+   ],
+   "pyi": [
+    "xsdsfby",
+    "xsd",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-24",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下水道",
+   "target": [
+    "拱门"
+   ],
+   "title": "下水道上封拱门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "拱门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "下水道上一点六封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "xiashuidaoshangfenggongmenyan",
+    "xiashuidao",
+    "gongmen"
+   ],
+   "pyi": [
+    "xsdsfgmy",
+    "xsd",
+    "gm"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-25",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "下水道",
+   "target": [
+    "连接"
+   ],
+   "title": "下水道上封摩托车隔断烟（蹲下跳投）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "下水道上一点六封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "xiashuidaoshangfengchegeduanyandunxiatiaotou",
+    "xiashuidao",
+    "lianjie"
+   ],
+   "pyi": [
+    "xsdsfcgdydxtt",
+    "xsd",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-26",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下水道",
+   "target": [
+    "连接"
+   ],
+   "title": "下水道上封连接烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "下水道上一点六封烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "xiashuidaoshangfenglianjieyan",
+    "xiashuidao",
+    "lianjie"
+   ],
+   "pyi": [
+    "xsdsfljy",
+    "xsd",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-27",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下水道",
+   "target": [
+    "连接"
+   ],
+   "title": "下水道封摩托车隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "xiashuidaofengchegeduanyan",
+    "xiashuidao",
+    "lianjie"
+   ],
+   "pyi": [
+    "xsdfcgdy",
+    "xsd",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-28",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "拱门"
+   ],
+   "title": "中路封拱门烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "拱门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-28/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "从 T 侧封拱门，拦拱门方向的 CT 架枪",
+   "pyf": [
+    "zhonglufenggongmenyan",
+    "zhonglu",
+    "gongmen"
+   ],
+   "pyi": [
+    "zlfgmy",
+    "zl",
+    "gm"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-29",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "连接"
+   ],
+   "title": "中路封摩托车隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "zhonglufengchegeduanyan",
+    "zhonglu",
+    "lianjie"
+   ],
+   "pyi": [
+    "zlfcgdy",
+    "zl",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-30",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "连接"
+   ],
+   "title": "中路封连接隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-30/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "zhonglufenglianjiegeduanyan",
+    "zhonglu",
+    "lianjie"
+   ],
+   "pyi": [
+    "zlfljgdy",
+    "zl",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-31",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "侧道",
+   "target": [
+    "连接"
+   ],
+   "title": "侧道封摩托车隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "侧道",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "cedaofengchegeduanyan",
+    "cedao",
+    "lianjie"
+   ],
+   "pyi": [
+    "cdfcgdy",
+    "cd",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-32",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "侧道",
+   "target": [
+    "草车"
+   ],
+   "title": "侧道封草车烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "侧道",
+    "草车"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在侧道往草车方向封烟（隔断草车位的视野）",
+   "pyf": [
+    "cedaofengcheyan",
+    "cedao",
+    "che"
+   ],
+   "pyi": [
+    "cdfcy",
+    "cd",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-33",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "侧道",
+   "target": [
+    "警家"
+   ],
+   "title": "侧道封警家烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "侧道",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-33/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "封警家，拦 CT 从警家看中路",
+   "pyf": [
+    "cedaofengjingjiayan",
+    "cedao",
+    "jingjia"
+   ],
+   "pyi": [
+    "cdfjjy",
+    "cd",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-34",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "连接"
+   ],
+   "title": "匪口封连接瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "连接"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-34/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-34/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "这张效果图里聊天栏被别的红字占了，没印练习服那一行（阵营按用途记 T）",
+   "pyf": [
+    "feikoufenglianjieyan",
+    "feikou",
+    "lianjie"
+   ],
+   "pyi": [
+    "fkfljy",
+    "fk",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-35",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "中路"
+   ],
+   "title": "匪家出口封中路快烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "中路"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-35/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-35/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪家出口』是匪家往中路出来的口（聊天栏显示 T起始点），起点记到『匪家』",
+   "pyf": [
+    "feijiachukoufengzhonglukuaiyan",
+    "feijia",
+    "zhonglu"
+   ],
+   "pyi": [
+    "fjckfzlky",
+    "fj",
+    "zl"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-36",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "木板/车位",
+   "target": [
+    "棺材"
+   ],
+   "title": "木板封棺材烟（瞄点①·跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "木板封棺材烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-36/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-36/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banfengcaiyanmiaodiantiaotou",
+    "banchewei",
+    "cai"
+   ],
+   "pyi": [
+    "bfcymdtt",
+    "bcw",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-37",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "木板/车位",
+   "target": [
+    "棺材"
+   ],
+   "title": "木板封棺材烟（瞄点②·双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-37/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-37/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法几选一；和『封棺材烟（瞄点①·跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "banfengcaiyanmiaodianshuangjiantiaotou",
+    "banchewei",
+    "cai"
+   ],
+   "pyi": [
+    "bfcymdsjtt",
+    "bcw",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-38",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "木板/车位",
+   "target": [
+    "警家"
+   ],
+   "title": "木板封警家瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "警家"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-38/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-38/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点是『烟雾弹头对点』的对法（拿烟头对准点位）",
+   "pyf": [
+    "banfengjingjiayan",
+    "banchewei",
+    "jingjia"
+   ],
+   "pyi": [
+    "bfjjy",
+    "bcw",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-39",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "木板/车位",
+   "target": [
+    "香蕉道"
+   ],
+   "title": "木板封香蕉道修脚烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "木板/车位",
+    "香蕉道"
+   ],
+   "tags": [
+    "修脚",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-39/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-39/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "进 B 后回身把香蕉道封矮烟（修脚烟，烟只到腿的高度，CT 看不见人但过不来）",
+   "pyf": [
+    "banfengdaoxiujiaoyan",
+    "banchewei",
+    "dao"
+   ],
+   "pyi": [
+    "bfdxjy",
+    "bcw",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-40",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板上封棺材烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板上扔警家、棺材、死点烟火雷"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-40/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-40/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banshangfengcaiyan",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bsfcy",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-41",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板上封警家瀑布烟（瞄点①·跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板上扔警家、棺材、死点烟火雷"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-41/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-41/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banshangfengjingjiayanmiaodiantiaotou",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bsfjjymdtt",
+    "b",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-42",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板上封警家瀑布烟（瞄点②·双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-42/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-42/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点几选一；和『封警家瀑布烟（瞄点①·跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "banshangfengjingjiayanmiaodianshuangjiantiaotou",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bsfjjymdsjtt",
+    "b",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-43",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板前封棺材烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-43/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-43/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点几选一",
+   "pyf": [
+    "banqianfengcaiyanmiaodian",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bqfcymd",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-44",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板前封棺材烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-44/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-44/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banqianfengcaiyanmiaodian",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bqfcymd",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-45",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板后封棺材烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板后封警家烟、棺材烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-45/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-45/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banhoufengcaiyanmiaodian",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bhfcymd",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-46",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板后封棺材烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-46/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-46/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "棺材烟三个瞄点几选一；和『封棺材烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "banhoufengcaiyanmiaodian",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bhfcymd",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-47",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "棺材"
+   ],
+   "title": "石板后封棺材烟（瞄点③）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-47/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-47/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封棺材烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "banhoufengcaiyanmiaodian",
+    "ban",
+    "cai"
+   ],
+   "pyi": [
+    "bhfcymd",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-48",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板后封警家烟（瞄点①·双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "石板后封警家烟、棺材烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-48/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-48/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banhoufengjingjiayanmiaodianshuangjiantiaotou",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bhfjjymdsjtt",
+    "b",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-49",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "石板",
+   "target": [
+    "警家"
+   ],
+   "title": "石板后封警家烟（瞄点②·前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "警家"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-49/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-49/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "警家烟两个瞄点几选一；和『封警家烟（瞄点①·双键跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "banhoufengjingjiayanmiaodianqiantiaotou",
+    "ban",
+    "jingjia"
+   ],
+   "pyi": [
+    "bhfjjymdqtt",
+    "b",
+    "jj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-50",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "石板",
+   "target": [
+    "香蕉道"
+   ],
+   "title": "石板封香蕉道瀑布烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "香蕉道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-50/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-50/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一颗烟三个瞄点几选一；进 B 后回身封香蕉道",
+   "pyf": [
+    "banfengdaoyanmiaodian",
+    "ban",
+    "dao"
+   ],
+   "pyi": [
+    "bfdymd",
+    "b",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-51",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "石板",
+   "target": [
+    "香蕉道"
+   ],
+   "title": "石板封香蕉道瀑布烟（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "香蕉道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-51/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-51/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "banfengdaoyanmiaodian",
+    "ban",
+    "dao"
+   ],
+   "pyi": [
+    "bfdymd",
+    "b",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-52",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "石板",
+   "target": [
+    "香蕉道"
+   ],
+   "title": "石板封香蕉道瀑布烟（瞄点③）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "石板",
+    "香蕉道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-52/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-52/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-52/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "banfengdaoyanmiaodian",
+    "ban",
+    "dao"
+   ],
+   "pyi": [
+    "bfdymd",
+    "b",
+    "d"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-53",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接凹槽",
+   "target": [
+    "拱门"
+   ],
+   "title": "连接封拱门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接凹槽",
+    "拱门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "连接封拱门烟、连接隔断烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-53/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-53/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "lianjiefenggongmenyan",
+    "lianjie",
+    "gongmen"
+   ],
+   "pyi": [
+    "ljfgmy",
+    "lj",
+    "gm"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-54",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "连接凹槽",
+   "target": [
+    "连接"
+   ],
+   "title": "连接封连接隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "连接凹槽",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "连接封拱门烟、连接隔断烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-54/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-54/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "lianjiefenglianjiegeduanyan",
+    "lianjie",
+    "lianjie"
+   ],
+   "pyi": [
+    "ljfljgdy",
+    "lj",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-55",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "锅炉房",
+   "target": [
+    "连接"
+   ],
+   "title": "锅炉房口封摩托车隔断烟（瞄点①·站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "锅炉房",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-55/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-55/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-55/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『摩托车隔断烟』封的是连接角的摩托（隔断中路与拱门方向的视线）；你库里 Niko-摩托烟 记的落点是 A 凹槽，可能是同一片，核对时可对照",
+   "pyf": [
+    "fangkoufengchegeduanyanmiaodianzhanli",
+    "fang",
+    "lianjie"
+   ],
+   "pyi": [
+    "fkfcgdymdzl",
+    "f",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-56",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "锅炉房",
+   "target": [
+    "连接"
+   ],
+   "title": "锅炉房口封摩托车隔断烟（瞄点②·双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "锅炉房",
+    "连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-56/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-56/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-56/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "两个站位/扔法几选一；站位②的截图雷达在公寓群一带，起点按朋友标题『锅炉房口』记",
+   "pyf": [
+    "fangkoufengchegeduanyanmiaodianshuangjiantiaotou",
+    "fang",
+    "lianjie"
+   ],
+   "pyi": [
+    "fkfcgdymdsjtt",
+    "f",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-57",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "香蕉道",
+   "target": [
+    "棺材"
+   ],
+   "title": "香蕉道封棺材烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "香蕉道",
+    "棺材"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_inferno/inferno-t-smoke-57/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-57/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-57/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和你库里已有的『棺材烟』是同一路（扔法不同）",
+   "pyf": [
+    "daofengcaiyan",
+    "dao",
+    "cai"
+   ],
+   "pyi": [
+    "dfcy",
+    "d",
+    "c"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-58",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 树位",
+   "target": [
+    "连接"
+   ],
+   "title": "香蕉道树位封夹B烟（fake）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 树位",
+    "连接"
+   ],
+   "tags": [
+    "假烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "香蕉道树位fake封连接烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-58/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-58/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在香蕉道树位把中路的连接烟丢出来当假动作（假装打中路）",
+   "pyf": [
+    "daoweifengbyanfake",
+    "bwei",
+    "lianjie"
+   ],
+   "pyi": [
+    "dwfbyfake",
+    "bw",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-59",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B 树位",
+   "target": [
+    "连接"
+   ],
+   "title": "香蕉道树位封隔断烟（fake）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 树位",
+    "连接"
+   ],
+   "tags": [
+    "假烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "香蕉道树位fake封连接烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-59/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-59/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "daoweifenggeduanyanfake",
+    "bwei",
+    "lianjie"
+   ],
+   "pyi": [
+    "dwfgdyfake",
+    "bw",
+    "lj"
+   ]
+  },
+  {
+   "id": "inferno-t-smoke-60",
+   "map": "de_inferno",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黄墙",
+   "target": [
+    "警家"
+   ],
+   "title": "黄墙封警家瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黄墙",
+    "警家"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_inferno/inferno-t-smoke-60/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_inferno/inferno-t-smoke-60/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "huangqiangfengjingjiayan",
+    "huangqiang",
+    "jingjia"
+   ],
+   "pyi": [
+    "hqfjjy",
+    "hq",
+    "jj"
    ]
   },
   {
@@ -10147,6 +42357,17001 @@ window.PLAYBOOK = {
     "tbelwdbljy1ymbdbzydxzjtt",
     "bel",
     "blj"
+   ]
+  },
+  {
+   "id": "nuke-both-molotov-01",
+   "map": "de_nuke",
+   "side": "both",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "K1 大厅",
+   "target": [
+    "死点"
+   ],
+   "title": "K1玻璃窗烧死点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "K1 大厅",
+    "死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-both-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-both-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "官方地名「观察室」就是K1大厅这间带玻璃窗俯瞰B区的房；火从窗户灌进去烧死点（T 下包后常躲的角）",
+   "pyf": [
+    "k1shaosidianhuo",
+    "k1da",
+    "sidian"
+   ],
+   "pyi": [
+    "k1ssdh",
+    "k1d",
+    "sd"
+   ]
+  },
+  {
+   "id": "nuke-ct-flash-01",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "K1走廊",
+   "target": [
+    "K1 大厅"
+   ],
+   "title": "K1瞬爆闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "K1走廊",
+    "K1 大厅"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-ct-flash-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "官方地名「隧道」=K1走廊；闪爆在走廊尽头的K1大厅一带，反清从B往K1推的T",
+   "pyf": [
+    "k1shunbaoshan",
+    "k1zou",
+    "k1da"
+   ],
+   "pyi": [
+    "k1sbs",
+    "k1z",
+    "k1d"
+   ]
+  },
+  {
+   "id": "nuke-ct-flash-02",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B斜坡",
+   "target": [
+    "陈列室"
+   ],
+   "title": "铁板反清B通瞬爆闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B斜坡",
+    "陈列室"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-ct-flash-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在斜坡上方的铁板走道，往陈列室通下来的通道（朋友叫B通）扔瞬爆闪，反清从陈列室方向推的T；闪爆在陈列室一侧，落点记到『陈列室』；5E平台录的，没印阵营（闪光 1.52 秒、反弹 0 次），按用途记 CT；投法图里看不准按键，先按站立扔记",
+   "pyf": [
+    "banfanqingbtongshunbaoshan",
+    "b",
+    ""
+   ],
+   "pyi": [
+    "bfqbtsbs",
+    "b",
+    ""
+   ]
+  },
+  {
+   "id": "nuke-ct-molotov-01",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "外场",
+   "target": [
+    "三箱"
+   ],
+   "title": "外场烧外场火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "三箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "火烧外场靠A侧的蓝箱堆那一角（朋友叫小蓝箱，报点表记『三箱』），拦T从前顶到这一角",
+   "pyf": [
+    "waichangshaowaichanghuo",
+    "waichang",
+    "sanxiang"
+   ],
+   "pyi": [
+    "wcswch",
+    "wc",
+    "sx"
+   ]
+  },
+  {
+   "id": "nuke-ct-molotov-02",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "三楼",
+   "target": [
+    "铁门"
+   ],
+   "title": "三楼烧铁门内火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "三楼",
+    "铁门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烧铁门里侧，拦T从铁门进包点",
+   "pyf": [
+    "sanloushaomenneihuo",
+    "sanlou",
+    "men"
+   ],
+   "pyi": [
+    "slsmnh",
+    "sl",
+    "m"
+   ]
+  },
+  {
+   "id": "nuke-ct-molotov-03",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "二层",
+   "target": [
+    "死点"
+   ],
+   "title": "铁板烧死点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二层",
+    "死点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『铁板』=B区包点上空的铁板走道（报点表『二层』，聊天栏在炸弹安放区B）；烧包点死点（T 下包后常躲的角）",
+   "pyf": [
+    "banshaosidianhuo",
+    "erceng",
+    "sidian"
+   ],
+   "pyi": [
+    "bssdh",
+    "ec",
+    "sd"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-01",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "铁门"
+   ],
+   "title": "A包点补封铁门烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "铁门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在包点往铁门补烟，拦T从铁门进点；瞄点①③都是站立扔，瞄点略有差别",
+   "pyf": [
+    "abaodianbufengmenyanmiaodian",
+    "abaodian",
+    "men"
+   ],
+   "pyi": [
+    "abdbfmymd",
+    "abd",
+    "m"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-02",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 包点",
+   "target": [
+    "铁门"
+   ],
+   "title": "A包点补封铁门烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "铁门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "abaodianbufengmenyanmiaodian",
+    "abaodian",
+    "men"
+   ],
+   "pyi": [
+    "abdbfmymd",
+    "abd",
+    "m"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-03",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "铁门"
+   ],
+   "title": "A包点补封铁门烟（瞄点③）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "铁门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "abaodianbufengmenyanmiaodian",
+    "abaodian",
+    "men"
+   ],
+   "pyi": [
+    "abdbfmymd",
+    "abd",
+    "m"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-04",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "三楼",
+   "target": [
+    "铁门"
+   ],
+   "title": "三楼补封铁门烟（瞄点④）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "三楼",
+    "铁门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从三楼往包点的铁门方向补烟",
+   "pyf": [
+    "sanloubufengmenyanmiaodian",
+    "sanlou",
+    "men"
+   ],
+   "pyi": [
+    "slbfmymd",
+    "sl",
+    "m"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-05",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "正门"
+   ],
+   "title": "A包点封正门瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "正门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "CT 守包点，用瀑布烟封住正门，拦T从正门进点",
+   "pyf": [
+    "abaodianfengzhengmenyan",
+    "abaodian",
+    "zhengmen"
+   ],
+   "pyi": [
+    "abdfzmy",
+    "abd",
+    "zm"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-06",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "三楼",
+   "target": [
+    "A 包点"
+   ],
+   "title": "三楼封A包点瀑布烟",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "三楼",
+    "A 包点"
+   ],
+   "tags": [
+    "瀑布",
+    "回防烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-ct-smoke-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "sanloufengabaodianyan",
+    "sanlou",
+    "abaodian"
+   ],
+   "pyi": [
+    "slfabdy",
+    "sl",
+    "abd"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-07",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "三楼",
+   "target": [
+    "黄房"
+   ],
+   "title": "三楼封黄房烟",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "三楼",
+    "黄房"
+   ],
+   "tags": [
+    "回防烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-ct-smoke-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "sanloufenghuangfangyan",
+    "sanlou",
+    "huangfang"
+   ],
+   "pyi": [
+    "slfhfy",
+    "sl",
+    "hf"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-08",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "死管",
+   "target": [
+    "正门"
+   ],
+   "title": "死管补正门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "死管",
+    "正门"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "CT 守包点时从死管补正门烟，拦T从正门进",
+   "pyf": [
+    "sibuzhengmenyan",
+    "si",
+    "zhengmen"
+   ],
+   "pyi": [
+    "sbzmy",
+    "s",
+    "zm"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-09",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "山上/水箱",
+   "target": [
+    "正门"
+   ],
+   "title": "油罐封正门瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "正门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "CT 丢外场后从水箱上往正门下瀑布烟，拦T顺着正门进点",
+   "pyf": [
+    "youfengzhengmenyan",
+    "shangshuixiang",
+    "zhengmen"
+   ],
+   "pyi": [
+    "yfzmy",
+    "ssx",
+    "zm"
+   ]
+  },
+  {
+   "id": "nuke-ct-smoke-10",
+   "map": "de_nuke",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黄房",
+   "target": [
+    "铁门"
+   ],
+   "title": "黄房上横梁补铁门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黄房",
+    "铁门"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-ct-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-ct-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏/雷达地名「起重机」=包点上空行车吊那块，就是黄房顶上横梁处；烟从上往下灌进铁门",
+   "pyf": [
+    "huangfangshangbumenyan",
+    "huangfang",
+    "men"
+   ],
+   "pyi": [
+    "hfsbmy",
+    "hf",
+    "m"
+   ]
+  },
+  {
+   "id": "nuke-t-flash-01",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "三楼",
+   "target": [
+    "A 包点"
+   ],
+   "title": "三楼烧正门包",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "三楼",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『正门包』=A包点靠正门那侧的下包位，记到『A 包点』；下包后烧包防拆",
+   "pyf": [
+    "sanloushaozhengmenbao",
+    "sanlou",
+    "abaodian"
+   ],
+   "pyi": [
+    "slszmb",
+    "sl",
+    "abd"
+   ]
+  },
+  {
+   "id": "nuke-t-flash-02",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "A 包点"
+   ],
+   "title": "匪楼烧A包点后点",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪楼』=匪家楼上的屋顶；后点=包点靠警家侧的后半块，记到『A 包点』",
+   "pyf": [
+    "feiloushaoabaodianhoudian",
+    "feijia",
+    "abaodian"
+   ],
+   "pyi": [
+    "flsabdhd",
+    "fj",
+    "abd"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-01",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "黄房"
+   ],
+   "title": "匪家楼上快速满烧黄房上火",
+   "oneline": "跑左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "黄房"
+   ],
+   "tags": [
+    "满烧",
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪家楼上』=匪家楼上的屋顶（官方地名「屋顶」）；黄房上=黄房顶上",
+   "pyf": [
+    "feijialoushangkuaimanshaohuangfangshanghuo",
+    "feijia",
+    "huangfang"
+   ],
+   "pyi": [
+    "fjlskmshfsh",
+    "fj",
+    "hf"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-02",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "黄房"
+   ],
+   "title": "匪家楼上烧黄房上横梁火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "黄房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-molotov-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『匪家楼上』=匪家楼上的屋顶（官方地名「屋顶」）；横梁=黄房顶上的钢梁",
+   "pyf": [
+    "feijialoushangshaohuangfangshanghuo",
+    "feijia",
+    "huangfang"
+   ],
+   "pyi": [
+    "fjlsshfsh",
+    "fj",
+    "hf"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-03",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "A 包点"
+   ],
+   "title": "匪楼烧A包点柱子、包点后火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一张火盖住包点柱子和包点后两块；柱子报点表没单列，记到『A 包点』",
+   "pyf": [
+    "feiloushaoabaodianzibaodianhouhuo",
+    "feijia",
+    "abaodian"
+   ],
+   "pyi": [
+    "flsabdzbdhh",
+    "fj",
+    "abd"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-04",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "匪家",
+   "target": [
+    "黄房"
+   ],
+   "title": "匪楼烧黄房上火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "黄房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-04/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_nuke/nuke-t-molotov-04/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪楼』=匪家楼上的屋顶；黄房上=黄房顶上；『对点』=对照落点的参考图",
+   "pyf": [
+    "feiloushaohuangfangshanghuo",
+    "feijia",
+    "huangfang"
+   ],
+   "pyi": [
+    "flshfsh",
+    "fj",
+    "hf"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-05",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "死管",
+   "target": [
+    "三楼"
+   ],
+   "title": "死管烧三楼火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "死管",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "死管封三楼烟、烧三楼火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烧三楼顶上的CT",
+   "pyf": [
+    "sishaosanlouhuo",
+    "si",
+    "sanlou"
+   ],
+   "pyi": [
+    "ssslh",
+    "s",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-06",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "山上/水箱",
+   "target": [
+    "黄房"
+   ],
+   "title": "水塔烧黄房上、横梁火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "黄房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-molotov-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "聊天栏地名「核燃料储存仓」=水箱（山上）；一张火烧黄房顶和横梁两块",
+   "pyf": [
+    "shuishaohuangfangshanghuo",
+    "shangshuixiang",
+    "huangfang"
+   ],
+   "pyi": [
+    "sshfsh",
+    "ssx",
+    "hf"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-07",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "山上/水箱",
+   "target": [
+    "三楼"
+   ],
+   "title": "油罐烧三楼火（前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友原话「提前破窗」：火朝三楼的窗砸，先砸破玻璃再烧里面，具体时机看图",
+   "pyf": [
+    "youshaosanlouhuoqiantiaotou",
+    "shangshuixiang",
+    "sanlou"
+   ],
+   "pyi": [
+    "ysslhqtt",
+    "ssx",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-08",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "山上/水箱",
+   "target": [
+    "黄房"
+   ],
+   "title": "油罐烧赏太位、黄房上火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "黄房"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "youshaoweihuangfangshanghuo",
+    "shangshuixiang",
+    "huangfang"
+   ],
+   "pyi": [
+    "yswhfsh",
+    "ssx",
+    "hf"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-09",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "红箱",
+   "target": [
+    "K1"
+   ],
+   "title": "红箱满烧K1火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红箱",
+    "K1"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『K1』=外场通B的那条走廊（雷达地名「秘密地点」），红箱（红色集装箱）就在这条走廊里，满烧整条",
+   "pyf": [
+    "hongxiangmanshaok1huo",
+    "hongxiang",
+    "k1"
+   ],
+   "pyi": [
+    "hxmsk1h",
+    "hx",
+    "k1"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-10",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "二层",
+   "target": [
+    "B 包点"
+   ],
+   "title": "铁板烧右下下包位火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二层",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『右下下包位』=B包点靠右下的下包位，记到『B 包点』；训练平台录的，聊天栏没印阵营，按用途记 T（下包后烧包防拆）",
+   "pyf": [
+    "banshaoyouxiaxiabaoweihuo",
+    "erceng",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bsyxxbwh",
+    "ec",
+    "bbd"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-11",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "二层",
+   "target": [
+    "B 包点"
+   ],
+   "title": "铁板烧铁板死点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "二层",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『铁板死点』=铁板走道正下方贴墙的死角，记到『B 包点』（也可能更靠『活门』）；5E平台录的，没印阵营（燃烧弹 1.80 秒、反弹 2 次），按用途记 CT",
+   "pyf": [
+    "banshaobansidianhuo",
+    "erceng",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bsbsdh",
+    "ec",
+    "bbd"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-12",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "外场",
+   "target": [
+    "红箱"
+   ],
+   "title": "外场防红箱前顶火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "红箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "截图里没有聊天栏；站外场西侧高处（集装箱顶）往下烧红箱，拦CT从包点方向前顶外场——按用途记 T",
+   "pyf": [
+    "waichangfanghongxiangqiandinghuo",
+    "waichang",
+    "hongxiang"
+   ],
+   "pyi": [
+    "wcfhxqdh",
+    "wc",
+    "hx"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-13",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "A 包点"
+   ],
+   "title": "匪二楼烧A包点前点火",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪二楼』=匪家楼上的屋顶；前点=包点靠正门/外场一侧的前半块",
+   "pyf": [
+    "feierloushaoabaodianqiandianhuo",
+    "feijia",
+    "abaodian"
+   ],
+   "pyi": [
+    "felsabdqdh",
+    "fj",
+    "abd"
+   ]
+  },
+  {
+   "id": "nuke-t-molotov-14",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪二楼烧三楼空调机火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-molotov-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『匪二楼』=匪家楼上的屋顶；空调机=三楼外沿的空调外机，火烧三楼顶上的人",
+   "pyf": [
+    "feierloushaosanloukongdiaojihuo",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "felsslkdjh",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-01",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "三楼"
+   ],
+   "title": "A包点封三楼瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "三楼"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瀑布烟贴着三楼墙挂下来，挡住三楼窗户/檐口看包点的视线",
+   "pyf": [
+    "abaodianfengsanlouyan",
+    "abaodian",
+    "sanlou"
+   ],
+   "pyi": [
+    "abdfsly",
+    "abd",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-02",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "外场",
+   "target": [
+    "管道"
+   ],
+   "title": "外场下管烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "管道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下管=从管道口跳下去直通B区；这颗烟罩住管口做掩护",
+   "pyf": [
+    "waichangxiayan",
+    "waichang",
+    "dao"
+   ],
+   "pyi": [
+    "wcxy",
+    "wc",
+    "d"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-03",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪厅",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪口封三楼外瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪厅",
+    "三楼"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪口』=匪厅出口（双门里侧），记到『匪厅』；和下两条是同一种烟的三个起脚点；5E平台录的，没印阵营（只印了飞行 6.78 秒、反弹 6 次），按用途记 T",
+   "pyf": [
+    "feikoufengsanlouwaiyan",
+    "fei",
+    "sanlou"
+   ],
+   "pyi": [
+    "fkfslwy",
+    "f",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-04",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪家出口封三楼外瀑布烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出口封三楼外瀑布烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两张瞄点各配一张效果图，落点差不多，留一个也行",
+   "pyf": [
+    "feijiachukoufengsanlouwaiyanmiaodian",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "fjckfslwymd",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-05",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪家出口封三楼外瀑布烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封三楼外瀑布烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiachukoufengsanlouwaiyanmiaodian",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "fjckfslwymd",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-06",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "外场",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪家口封三楼外瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "三楼"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏在外场——从匪家口跑出来到外场才扔；和上两条是同一种烟的三个起脚点",
+   "pyf": [
+    "feijiakoufengsanlouwaiyan",
+    "waichang",
+    "sanlou"
+   ],
+   "pyi": [
+    "fjkfslwy",
+    "wc",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-07",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪家快速封三楼烟（出生点瞄点）",
+   "oneline": "跑左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家快速封三楼烟（跑跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_nuke/nuke-t-smoke-07/5-alt1.jpg"
+    },
+    {
+     "slot": "5-alt2",
+     "label": "5-alt2",
+     "path": "media/de_nuke/nuke-t-smoke-07/5-alt2.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "同一颗快速三楼烟的三种打法，几选一即可；三张出生点瞄点按自己出生位置选一张，共用（没拍效果图）",
+   "pyf": [
+    "feijiakuaifengsanlouyanchushengdianmiaodian",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "fjkfslycsdmd",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-08",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪家快速封三楼烟（跑至此处跳投）",
+   "oneline": "跑左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-08/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_nuke/nuke-t-smoke-08/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一颗快速三楼烟的三种打法，几选一即可；跑到此处跳投的路线，图里标了起跳点；和『快速封三楼烟（出生点瞄点）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "feijiakuaifengsanlouyanpaotiaotou",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "fjkfslyptt",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-09",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪家快速封三楼烟（跑至墙前跳投）",
+   "oneline": "跑左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-09/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_nuke/nuke-t-smoke-09/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一颗快速三楼烟的三种打法，几选一即可；一路跑到墙前跳投的路线，图里标了起跳点",
+   "pyf": [
+    "feijiakuaifengsanlouyanpaoqiangqiantiaotou",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "fjkfslypqqtt",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-10",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "更衣室"
+   ],
+   "title": "匪家货车封三楼下换衣间烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "更衣室"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏在T起始点，起点记『匪家』；『三楼下换衣间』=三楼下那头的更衣室，记到『更衣室』，烟封那排窗/门",
+   "pyf": [
+    "feijiachefengsanlouxiahuanjianyan",
+    "feijia",
+    ""
+   ],
+   "pyi": [
+    "fjcfslxhjy",
+    "fj",
+    ""
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-11",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "正门"
+   ],
+   "title": "匪家货车封正门瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "正门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏在T起始点，起点记『匪家』；『货车』=匪家旁的卡车（报点表『卡车』）",
+   "pyf": [
+    "feijiachefengzhengmenyan",
+    "feijia",
+    "zhengmen"
+   ],
+   "pyi": [
+    "fjcfzmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-12",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪楼封三楼烟",
+   "oneline": "跑几步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-12/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_nuke/nuke-t-smoke-12/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪楼』=匪家楼上的屋顶（官方地名「屋顶」）；两种瞄点/丢法二选一",
+   "pyf": [
+    "feiloufengsanlouyan",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "flfsly",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-13",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "外场",
+   "target": [
+    "红房/大仓"
+   ],
+   "title": "外场封大仓瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "红房/大仓"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『大仓』官方地名「车库」",
+   "pyf": [
+    "waichangfengdayan",
+    "waichang",
+    "hongfangda"
+   ],
+   "pyi": [
+    "wcfdy",
+    "wc",
+    "hfd"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-14",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "外场",
+   "target": [
+    "三箱"
+   ],
+   "title": "外场封小蓝箱烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "三箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『小蓝箱』=外场靠A侧的蓝色集装箱堆，记到『三箱』；5E平台录的，没印阵营（飞行 3.41 秒、反弹 5 次），按用途记 T",
+   "pyf": [
+    "waichangfengxiaolanxiangyan",
+    "waichang",
+    "sanxiang"
+   ],
+   "pyi": [
+    "wcfxlxy",
+    "wc",
+    "sx"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-15",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "外场",
+   "target": [
+    "正门"
+   ],
+   "title": "外场封正门瀑布烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "正门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "外场封正门瀑布烟（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三种瞄点各配一张效果图，落点前后略有差别，选一个用",
+   "pyf": [
+    "waichangfengzhengmenyanmiaodian",
+    "waichang",
+    "zhengmen"
+   ],
+   "pyi": [
+    "wcfzmymd",
+    "wc",
+    "zm"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-16",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "外场",
+   "target": [
+    "正门"
+   ],
+   "title": "外场封正门瀑布烟（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "正门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封正门瀑布烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "waichangfengzhengmenyanmiaodian",
+    "waichang",
+    "zhengmen"
+   ],
+   "pyi": [
+    "wcfzmymd",
+    "wc",
+    "zm"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-17",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "外场",
+   "target": [
+    "正门"
+   ],
+   "title": "外场封正门瀑布烟（瞄点③）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "正门"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点③标注「看UI」=照着HUD/UI的位置对；和『封正门瀑布烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "waichangfengzhengmenyanmiaodian",
+    "waichang",
+    "zhengmen"
+   ],
+   "pyi": [
+    "wcfzmymd",
+    "wc",
+    "zm"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-18",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "红箱",
+   "target": [
+    "红房/大仓"
+   ],
+   "title": "红箱一线烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红箱",
+    "红房/大仓"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_nuke/nuke-t-smoke-18/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "两张都是瞄点（前点/后点两种落点），没拍效果图；一线烟=沿大仓方向拉一条烟挡视线（红房狙位一带）",
+   "pyf": [
+    "hongxiangyixianyan",
+    "hongxiang",
+    "hongfangda"
+   ],
+   "pyi": [
+    "hxyxy",
+    "hx",
+    "hfd"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-19",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "死管",
+   "target": [
+    "三楼"
+   ],
+   "title": "死管封三楼烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "死管",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "死管封三楼烟、烧三楼火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『死管』=正门边上的废管口（聊天栏在炸弹安放区A）；T 进点后从死管往三楼封烟",
+   "pyf": [
+    "sifengsanlouyan",
+    "si",
+    "sanlou"
+   ],
+   "pyi": [
+    "sfsly",
+    "s",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-20",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "山上/水箱",
+   "target": [
+    "三楼下"
+   ],
+   "title": "油罐封三楼下窗户瀑布烟",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "三楼下"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-smoke-20/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "聊天栏地名「核燃料储存仓」=水箱（山上）；『三楼下窗户』=三楼下（地狱层）朝外场开的窗，烟把窗户封住",
+   "pyf": [
+    "youfengsanlouxiahuyan",
+    "shangshuixiang",
+    "sanlouxia"
+   ],
+   "pyi": [
+    "yfslxhy",
+    "ssx",
+    "slx"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-21",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "山上/水箱",
+   "target": [
+    "三楼"
+   ],
+   "title": "油罐封三楼外烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-smoke-21/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『三楼外』=天堂外侧的屋顶平台；文件名都带1，实际就这一套",
+   "pyf": [
+    "youfengsanlouwaiyan",
+    "shangshuixiang",
+    "sanlou"
+   ],
+   "pyi": [
+    "yfslwy",
+    "ssx",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-22",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "山上/水箱",
+   "target": [
+    "三楼"
+   ],
+   "title": "油罐封三楼烟（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-smoke-22/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "youfengsanlouyanmiaodian",
+    "shangshuixiang",
+    "sanlou"
+   ],
+   "pyi": [
+    "yfslymd",
+    "ssx",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-23",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "山上/水箱",
+   "target": [
+    "三楼"
+   ],
+   "title": "油罐封三楼烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封三楼烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "youfengsanlouyanmiaodian",
+    "shangshuixiang",
+    "sanlou"
+   ],
+   "pyi": [
+    "yfslymd",
+    "ssx",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-24",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "山上/水箱",
+   "target": [
+    "三楼"
+   ],
+   "title": "油罐封三楼外空调外机烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "油罐封三楼烟、烧三楼火（提前破窗）、三楼外、空调外机烟、烧赏太位、黄房上火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-24/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_nuke/nuke-t-smoke-24/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『三楼外』=天堂外侧屋顶平台，空调外机在那条沿上；两张效果图是两次投放，落点一样",
+   "pyf": [
+    "youfengsanlouwaikongdiaowaijiyan",
+    "shangshuixiang",
+    "sanlou"
+   ],
+   "pyi": [
+    "yfslwkdwjy",
+    "ssx",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-25",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "山上/水箱",
+   "target": [
+    "三楼"
+   ],
+   "title": "油罐封三楼烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "山上/水箱",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『油罐封三楼烟、烧三楼火…』里的三楼烟（瞄点①·站立扔）落点接近，几选一即可；5E平台录的，没印阵营（飞行 4.09/4.11 秒），按用途记 T",
+   "pyf": [
+    "youfengsanlouyan",
+    "shangshuixiang",
+    "sanlou"
+   ],
+   "pyi": [
+    "yfsly",
+    "ssx",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-26",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "管道",
+   "target": [
+    "三楼"
+   ],
+   "title": "活管封三楼烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "管道",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『活管』=通着的管道口（对照『死管』），报点表记『管道』，官方地名「小屋屋顶」一带",
+   "pyf": [
+    "fengsanlouyan",
+    "dao",
+    "sanlou"
+   ],
+   "pyi": [
+    "fsly",
+    "d",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-27",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "管道",
+   "target": [
+    "三楼"
+   ],
+   "title": "贴管道扔三楼烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "管道",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "官方地名「小屋屋顶」=管道房顶；贴着管道口往三楼封烟",
+   "pyf": [
+    "tiedaosanlouyan",
+    "dao",
+    "sanlou"
+   ],
+   "pyi": [
+    "tdsly",
+    "d",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-28",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "外场",
+   "target": [
+    "红房/大仓"
+   ],
+   "title": "铁栅栏大仓烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "红房/大仓"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『铁栅栏』=外场中间的铁丝网围栏一带；烟停在车库（大仓）门口，封CT出大仓看外场",
+   "pyf": [
+    "dayan",
+    "waichang",
+    "hongfangda"
+   ],
+   "pyi": [
+    "dy",
+    "wc",
+    "hfd"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-29",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "外场",
+   "target": [
+    "红房/大仓"
+   ],
+   "title": "铁栅栏封大仓满烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "外场",
+    "红房/大仓"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟飞进车库里头把整间填满（上一条停在门口，这条灌进去，二选一或配合用）",
+   "pyf": [
+    "fengdamanyan",
+    "waichang",
+    "hongfangda"
+   ],
+   "pyi": [
+    "fdmy",
+    "wc",
+    "hfd"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-30",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黄房",
+   "target": [
+    "三楼"
+   ],
+   "title": "黄房封三楼烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黄房",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟灌进三楼的入口",
+   "pyf": [
+    "huangfangfengsanlouyan",
+    "huangfang",
+    "sanlou"
+   ],
+   "pyi": [
+    "hffsly",
+    "hf",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-31",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "黄房",
+   "target": [
+    "三楼"
+   ],
+   "title": "黄房箱子封三楼烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "黄房",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在黄房边的箱子上往三楼入口封烟",
+   "pyf": [
+    "huangfangxiangzifengsanlouyan",
+    "huangfang",
+    "sanlou"
+   ],
+   "pyi": [
+    "hfxzfsly",
+    "hf",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-32",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "三楼"
+   ],
+   "title": "匪二楼封三楼烟",
+   "oneline": "跑几步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "三楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪二楼封正门烟、三楼烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-smoke-32/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『匪二楼』=匪家楼上的屋顶（官方地名「屋顶」）",
+   "pyf": [
+    "feierloufengsanlouyan",
+    "feijia",
+    "sanlou"
+   ],
+   "pyi": [
+    "felfsly",
+    "fj",
+    "sl"
+   ]
+  },
+  {
+   "id": "nuke-t-smoke-33",
+   "map": "de_nuke",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "正门"
+   ],
+   "title": "匪二楼封正门烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "正门"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪二楼封正门烟、三楼烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_nuke/nuke-t-smoke-33/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_nuke/nuke-t-smoke-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_nuke/nuke-t-smoke-33/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "feierloufengzhengmenyan",
+    "feijia",
+    "zhengmen"
+   ],
+   "pyi": [
+    "felfzmy",
+    "fj",
+    "zm"
+   ]
+  },
+  {
+   "id": "overpass-ct-flash-01",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "flash",
+   "click": "rmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "下水道",
+   "target": [
+    "下水道"
+   ],
+   "title": "下水道扔瞬爆闪（右键）",
+   "oneline": "原地右键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键轻抛",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "右键/左键按文件名记；跳不跳投看不出来，先按直投记",
+   "pyf": [
+    "xiashuidaoshunbaoshanyoujian",
+    "xiashuidao",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "xsdsbsyj",
+    "xsd",
+    "xsd"
+   ]
+  },
+  {
+   "id": "overpass-ct-flash-02",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "下水道",
+   "target": [
+    "下水道"
+   ],
+   "title": "下水道扔下水道窗口闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从下水道上方的窗口往里扔闪（聊天栏官方名『连接通道』）",
+   "pyf": [
+    "xiashuidaoxiashuidaokoushan",
+    "xiashuidao",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "xsdxsdks",
+    "xsd",
+    "xsd"
+   ]
+  },
+  {
+   "id": "overpass-ct-flash-03",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "沙袋",
+   "target": [
+    "下水道"
+   ],
+   "title": "沙包扔下水道瞬爆闪",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "下水道"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-flash-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-flash-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-flash-03/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "从工地沙袋往下水道方向扔的瞬爆闪（聊天栏官方名『建设工地』）",
+   "pyf": [
+    "shabaoxiashuidaoshunbaoshan",
+    "shadai",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "sbxsdsbs",
+    "sd",
+    "xsd"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-01",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "ABC墓地",
+   "target": [
+    "工地"
+   ],
+   "title": "ABC烧工地凹槽火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "ABC墓地",
+    "工地"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『工地凹槽』=工地里的凹槽位，落点记到『工地』；起点官方名『走廊』——ABC墓地边上的过廊",
+   "pyf": [
+    "abcshaodihuo",
+    "abcdi",
+    "di"
+   ],
+   "pyi": [
+    "abcsdh",
+    "abcd",
+    "d"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-02",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "石头"
+   ],
+   "title": "A大树位烧石头火（版本①）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "石头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A大树位、石头火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "adaweishaotouhuo",
+    "ada",
+    "tou"
+   ],
+   "pyi": [
+    "adwsth",
+    "ad",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-03",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "树位"
+   ],
+   "title": "A大树位烧树位火（版本②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "树位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-molotov-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "版本②站位2在公园上层（聊天栏印『公园上层』）；和『烧树位火（版本①·瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "adaweishaoweihuo",
+    "ada",
+    "wei"
+   ],
+   "pyi": [
+    "adwswh",
+    "ad",
+    "w"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-04",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大",
+   "target": [
+    "石头"
+   ],
+   "title": "A大树位烧石头火（版本②）",
+   "oneline": "原地双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "石头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-molotov-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『烧石头火（版本①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "adaweishaotouhuo",
+    "ada",
+    "tou"
+   ],
+   "pyi": [
+    "adwsth",
+    "ad",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-05",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "桥",
+   "target": [
+    "卡车头"
+   ],
+   "title": "B包桥烧A车头火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "桥",
+    "卡车头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-molotov-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『A车头』=A包点边的卡车头；从B边的桥上烧过去",
+   "pyf": [
+    "bbaoshaoachetouhuo",
+    "",
+    "kachetou"
+   ],
+   "pyi": [
+    "bbsacth",
+    "",
+    "kct"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-06",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "B 包点",
+   "target": [
+    "A 包点"
+   ],
+   "title": "B包点烧A包点火",
+   "oneline": "左键W+跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "A 包点"
+   ],
+   "tags": [
+    "阻碍下包火",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bbaodianshaoabaodianhuo",
+    "bbaodian",
+    "abaodian"
+   ],
+   "pyi": [
+    "bbdsabdh",
+    "bbd",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-07",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B外/长廊",
+   "target": [
+    "长管"
+   ],
+   "title": "B外烧长管贴墙火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B外/长廊",
+    "长管"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-molotov-07/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『长管贴墙』=管子贴墙的一侧；『豆豆火』是朋友给这颗火起的外号",
+   "pyf": [
+    "bwaishaotieqianghuo",
+    "bwai",
+    ""
+   ],
+   "pyi": [
+    "bwstqh",
+    "bw",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-08",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B1",
+   "target": [
+    "A 包点"
+   ],
+   "title": "一层烧下包火",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B1",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "一层回防烟火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『下包火』=烧A包点里下包的位置；『一层』=A点下面的地下层（官方名『走廊』/『A 点下方』），记到『B1』",
+   "pyf": [
+    "yicengshaoxiabaohuo",
+    "b1",
+    "abaodian"
+   ],
+   "pyi": [
+    "ycsxbh",
+    "b1",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-09",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "垃圾桶",
+   "target": [
+    "A 包点"
+   ],
+   "title": "垃圾桶下烧A包点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "垃圾桶",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-molotov-09/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "tongxiashaoabaodianhuo",
+    "tong",
+    "abaodian"
+   ],
+   "pyi": [
+    "txsabdh",
+    "t",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-ct-molotov-10",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "B外/长廊",
+   "target": [
+    "B外/长廊"
+   ],
+   "title": "栅栏烧双架木板火（瞄点②）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B外/长廊"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『秒点2』应是『瞄点2』的笔误；『跑到阴影跳投』按W一步记",
+   "pyf": [
+    "shaoshuangjiabanhuomiaodian",
+    "bwai",
+    "bwai"
+   ],
+   "pyi": [
+    "ssjbhmd",
+    "bw",
+    "bw"
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-01",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 包点",
+   "target": [
+    "长管"
+   ],
+   "title": "A包点补长管烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "长管"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A包点补长管和工地沙包烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从A包点补出去盖长管的远烟",
+   "pyf": [
+    "abaodianbuyan",
+    "abaodian",
+    ""
+   ],
+   "pyi": [
+    "abdby",
+    "abd",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-02",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点",
+   "target": [
+    "沙袋"
+   ],
+   "title": "A包点补工地沙包烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点",
+    "沙袋"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A包点补长管和工地沙包烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "abaodianbudishabaoyan",
+    "abaodian",
+    "shadai"
+   ],
+   "pyi": [
+    "abdbdsby",
+    "abd",
+    "sd"
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-03",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B1",
+   "target": [
+    "A 包点"
+   ],
+   "title": "一层封工地沙包烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B1",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "一层回防烟火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『工地沙包』的解释同『A包点补长管和工地沙包烟』那条",
+   "pyf": [
+    "yicengfengdishabaoyan",
+    "b1",
+    "abaodian"
+   ],
+   "pyi": [
+    "ycfdsby",
+    "b1",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-04",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B1",
+   "target": [
+    "长管"
+   ],
+   "title": "一层封长管烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B1",
+    "长管"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "一层回防烟火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "yicengfengyan",
+    "b1",
+    ""
+   ],
+   "pyi": [
+    "ycfy",
+    "b1",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-05",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "厕所口",
+   "target": [
+    "长管"
+   ],
+   "title": "厕所口垃圾桶封长管烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所口",
+    "长管"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-smoke-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "站在厕所口的垃圾桶旁扔",
+   "pyf": [
+    "cesuokoutongfengyan",
+    "cesuokou",
+    ""
+   ],
+   "pyi": [
+    "csktfy",
+    "csk",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-06",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "垃圾桶",
+   "target": [
+    "A大"
+   ],
+   "title": "垃圾桶下封A大烟（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "垃圾桶",
+    "A大"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "垃圾桶下封A大（站立扔）、A大厕所门（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『垃圾桶下』=A包点边垃圾桶旁（聊天栏官方名『A 点后方』）",
+   "pyf": [
+    "tongxiafengadayanzhanli",
+    "tong",
+    "ada"
+   ],
+   "pyi": [
+    "txfadyzl",
+    "t",
+    "ad"
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-07",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "垃圾桶",
+   "target": [
+    "A大厕所"
+   ],
+   "title": "垃圾桶下封A大厕所门烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "垃圾桶",
+    "A大厕所"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "垃圾桶下封A大（站立扔）、A大厕所门（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『门』=A大厕所的门",
+   "pyf": [
+    "tongxiafengadacesuomenyantiaotou",
+    "tong",
+    "adacesuo"
+   ],
+   "pyi": [
+    "txfadcsmytt",
+    "t",
+    "adcs"
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-08",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "包点阳面",
+   "target": [
+    "长管"
+   ],
+   "title": "广告牌封长管烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "包点阳面",
+    "长管"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "fengyan",
+    "baodianmian",
+    ""
+   ],
+   "pyi": [
+    "fy",
+    "bdm",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-09",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "匪口"
+   ],
+   "title": "警家口封匪口深烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "匪口"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『警家口』=警家往中路方向的口（聊天栏官方名『公园下层』）；『深烟』=一直压到匪口出口的深烟",
+   "pyf": [
+    "jingjiakoufengfeikouyan",
+    "jingjia",
+    "feikou"
+   ],
+   "pyi": [
+    "jjkffky",
+    "jj",
+    "fk"
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-10",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "游乐园"
+   ],
+   "title": "警家封游乐园匪口烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "游乐园"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『游乐园匪口』=游乐园靠匪口方向的院子，烟就落在那儿（效果图里能看到喷泉）——从警家方向跑两步跳投的远烟",
+   "pyf": [
+    "jingjiafengyuanfeikouyan",
+    "jingjia",
+    "yuan"
+   ],
+   "pyi": [
+    "jjfyfky",
+    "jj",
+    "y"
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-11",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "长管"
+   ],
+   "title": "警家封长管烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "长管"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏官方名『A 点后方』=警家一带",
+   "pyf": [
+    "jingjiafengyan",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjfy",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-12",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "长管"
+   ],
+   "title": "警家快速封长管烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "长管"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一个快烟拍了五套瞄点/效果，几选一即可；聊天栏官方名『炸弹安放区 A』=警家方向；练习服显示飞行6.3-7.0秒、反弹6-7次",
+   "pyf": [
+    "jingjiakuaifengyanmiaodian",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjkfymd",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-13",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "长管"
+   ],
+   "title": "警家快速封长管烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "长管"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiakuaifengyanmiaodian",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjkfymd",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-14",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "长管"
+   ],
+   "title": "警家快速封长管烟（瞄点③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "长管"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiakuaifengyanmiaodian",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjkfymd",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-15",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "长管"
+   ],
+   "title": "警家快速封长管烟（瞄点④）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "长管"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiakuaifengyanmiaodian",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjkfymd",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-16",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "长管"
+   ],
+   "title": "警家快速封长管烟（瞄点⑤）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "长管"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "jingjiakuaifengyanmiaodian",
+    "jingjia",
+    ""
+   ],
+   "pyi": [
+    "jjkfymd",
+    "jj",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-ct-smoke-17",
+   "map": "de_overpass",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "长管外",
+   "target": [
+    "B二楼"
+   ],
+   "title": "长管外封二楼烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长管外",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-ct-smoke-17/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-ct-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-ct-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『二楼』=B二楼",
+   "pyf": [
+    "waifengerlouyan",
+    "wai",
+    "berlou"
+   ],
+   "pyi": [
+    "wfely",
+    "w",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-flash-01",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B外/长廊",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B长廊扔瞬爆闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B外/长廊",
+    "B 包点"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "走廊里扔出去空中就爆，落点记到B包点方向",
+   "pyf": [
+    "bshunbaoshan",
+    "bwai",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bsbs",
+    "bw",
+    "bbd"
+   ]
+  },
+  {
+   "id": "overpass-t-flash-02",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "下水道",
+   "target": [
+    "下水道"
+   ],
+   "title": "下水道扔瞬爆闪（左键）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-flash-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-flash-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "xiashuidaoshunbaoshanzuojian",
+    "xiashuidao",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "xsdsbszj",
+    "xsd",
+    "xsd"
+   ]
+  },
+  {
+   "id": "overpass-t-flash-03",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "下水道",
+   "target": [
+    "下水道"
+   ],
+   "title": "下水道扔瞬爆闪（死点左键）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-flash-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-flash-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『死点』=下水道里的死角位",
+   "pyf": [
+    "xiashuidaoshunbaoshansidianzuojian",
+    "xiashuidao",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "xsdsbssdzj",
+    "xsd",
+    "xsd"
+   ]
+  },
+  {
+   "id": "overpass-t-flash-04",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B外/长廊",
+   "target": [
+    "长管"
+   ],
+   "title": "长廊扔长管瞬闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B外/长廊",
+    "长管"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-flash-04/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "只有瞄点一张图，没拍效果图；扔法看不出来，先按原地左键直投记；没印阵营，按用途（T推长廊时闪长管口）记T",
+   "pyf": [
+    "shunshan",
+    "bwai",
+    ""
+   ],
+   "pyi": [
+    "ss",
+    "bw",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-01",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A大拐角满烧包点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "A 包点"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "完美平台录的、没印阵营；『满烧』=一张火盖住包点大半",
+   "pyf": [
+    "adajiaomanshaobaodianhuo",
+    "ada",
+    "abaodian"
+   ],
+   "pyi": [
+    "adjmsbdh",
+    "ad",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-02",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大",
+   "target": [
+    "包点阳面"
+   ],
+   "title": "A大拐角烧广告牌火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "包点阳面"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "adajiaoshaohuozhanli",
+    "ada",
+    "baodianmian"
+   ],
+   "pyi": [
+    "adjshzl",
+    "ad",
+    "bdm"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-03",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A大拐角烧广告牌火（双键前跳投）",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两种扔法各一张瞄点/效果图",
+   "pyf": [
+    "adajiaoshaohuoshuangjianqiantiaotou",
+    "ada",
+    "abaodian"
+   ],
+   "pyi": [
+    "adjshsjqtt",
+    "ad",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-04",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "卡车头"
+   ],
+   "title": "A大拐角烧车头火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "卡车头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-molotov-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『车头』=A包点边的卡车头",
+   "pyf": [
+    "adajiaoshaochetouhuo",
+    "ada",
+    "kachetou"
+   ],
+   "pyi": [
+    "adjscth",
+    "ad",
+    "kct"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-05",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "游乐园",
+   "target": [
+    "树位"
+   ],
+   "title": "A大树位烧树位火（版本①·瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "游乐园",
+    "树位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A大树位、石头火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『瞄点1』一张图管两颗火（跳投=树位火、双键跳投=石头火）；两个版本几选一即可",
+   "pyf": [
+    "adaweishaoweihuomiaodian",
+    "yuan",
+    "wei"
+   ],
+   "pyi": [
+    "adwswhmd",
+    "y",
+    "w"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-06",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A大烧广告牌火",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『广告牌』的解释同『A大拐角烧广告牌』那条",
+   "pyf": [
+    "adashaohuo",
+    "ada",
+    "abaodian"
+   ],
+   "pyi": [
+    "adsh",
+    "ad",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-07",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大",
+   "target": [
+    "卡车头"
+   ],
+   "title": "A大近点烧车头火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "卡车头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A大近点封垃圾桶烟、烧车头火（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『车头』=A包点边的卡车头",
+   "pyf": [
+    "adajindianshaochetouhuo",
+    "ada",
+    "kachetou"
+   ],
+   "pyi": [
+    "adjdscth",
+    "ad",
+    "kct"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-08",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "A小",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A小烧广告牌火",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A小",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『广告牌』的解释同『A大拐角烧广告牌』那条",
+   "pyf": [
+    "axiaoshaohuo",
+    "axiao",
+    "abaodian"
+   ],
+   "pyi": [
+    "axsh",
+    "ax",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-09",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 包点",
+   "target": [
+    "工地"
+   ],
+   "title": "B区烧工地火",
+   "oneline": "原地双键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "工地"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B区守包火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从B区烧工地、长管外，拦CT回防（本文件夹两条都这样）",
+   "pyf": [
+    "bqushaodihuo",
+    "bbaodian",
+    "di"
+   ],
+   "pyi": [
+    "bqsdh",
+    "bbd",
+    "d"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-10",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B 包点",
+   "target": [
+    "长管外"
+   ],
+   "title": "B区烧长管外火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B 包点",
+    "长管外"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B区守包火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "bqushaowaihuo",
+    "bbaodian",
+    "wai"
+   ],
+   "pyi": [
+    "bqswh",
+    "bbd",
+    "w"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-11",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "卡车头"
+   ],
+   "title": "厕所长椅烧车头火（瞄点①）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "卡车头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所长椅扔垃圾桶烟、烧车头火（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "cesuoshaochetouhuomiaodian",
+    "cesuo",
+    "kachetou"
+   ],
+   "pyi": [
+    "csscthmd",
+    "cs",
+    "kct"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-12",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "卡车头"
+   ],
+   "title": "厕所长椅烧车头火（瞄点②）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "卡车头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『烧车头火（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "cesuoshaochetouhuomiaodian",
+    "cesuo",
+    "kachetou"
+   ],
+   "pyi": [
+    "csscthmd",
+    "cs",
+    "kct"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-13",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "卡车尾"
+   ],
+   "title": "厕所门烧车头后火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "卡车尾"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所门扔垃圾桶烟、烧车头后火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『车头后』=卡车头后面（卡车尾一带）",
+   "pyf": [
+    "cesuomenshaochetouhouhuo",
+    "cesuo",
+    "kache"
+   ],
+   "pyi": [
+    "csmscthh",
+    "cs",
+    "kc"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-14",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪凹槽",
+   "target": [
+    "ABC墓地"
+   ],
+   "title": "栅栏烧双架木板火（瞄点①）",
+   "oneline": "跑两步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪凹槽",
+    "ABC墓地"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-molotov-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "瞄点/效果按扩展名配对（jpg配jpg、png配png）",
+   "pyf": [
+    "shaoshuangjiabanhuomiaodian",
+    "fei",
+    "abcdi"
+   ],
+   "pyi": [
+    "ssjbhmd",
+    "f",
+    "abcd"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-15",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "B外/长廊",
+   "target": [
+    "石柱"
+   ],
+   "title": "栅栏烧长管木板火",
+   "oneline": "跑几步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B外/长廊",
+    "石柱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『长管木板』=长管上的木板",
+   "pyf": [
+    "shaobanhuo",
+    "bwai",
+    ""
+   ],
+   "pyi": [
+    "sbh",
+    "bw",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-16",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "长管外",
+   "target": [
+    "油桶"
+   ],
+   "title": "长管外烧油桶火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长管外",
+    "油桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "waishaoyoutonghuo",
+    "wai",
+    "youtong"
+   ],
+   "pyi": [
+    "wsyth",
+    "w",
+    "yt"
+   ]
+  },
+  {
+   "id": "overpass-t-molotov-17",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "长管",
+   "target": [
+    "沙袋"
+   ],
+   "title": "长管烧沙袋火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长管",
+    "沙袋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "长管封沙袋烟、烧沙袋火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-molotov-17/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-molotov-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-molotov-17/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "shaoshadaihuo",
+    "",
+    "shadai"
+   ],
+   "pyi": [
+    "ssdh",
+    "",
+    "sd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-01",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "台下",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "台下封垃圾桶烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "台下",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "三个瞄点按编号各配一张效果图，同一个烟的三个版本，几选一即可",
+   "pyf": [
+    "taixiafengtongyanmiaodian",
+    "taixia",
+    "tong"
+   ],
+   "pyi": [
+    "txftymd",
+    "tx",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-02",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "台下",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "台下封垃圾桶烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "台下",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "5E录的、只印了飞行时间（5.05秒、反弹6次）",
+   "pyf": [
+    "taixiafengtongyanmiaodian",
+    "taixia",
+    "tong"
+   ],
+   "pyi": [
+    "txftymd",
+    "tx",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-03",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "台下",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "台下封垃圾桶烟（瞄点③）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "台下",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "taixiafengtongyanmiaodian",
+    "taixia",
+    "tong"
+   ],
+   "pyi": [
+    "txftymd",
+    "tx",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-04",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "A大封垃圾桶烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两张瞄点按编号（jpg配jpg、png配png）各配一张效果图，落点一样，留一个也行",
+   "pyf": [
+    "adafengtongyanmiaodian",
+    "ada",
+    "tong"
+   ],
+   "pyi": [
+    "adftymd",
+    "ad",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-05",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A大",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "A大封垃圾桶烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "adafengtongyanmiaodian",
+    "ada",
+    "tong"
+   ],
+   "pyi": [
+    "adftymd",
+    "ad",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-06",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大",
+   "target": [
+    "银行"
+   ],
+   "title": "A大封银行烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "银行"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "adafengxingyan",
+    "ada",
+    "xing"
+   ],
+   "pyi": [
+    "adfxy",
+    "ad",
+    "x"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-07",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大",
+   "target": [
+    "银行"
+   ],
+   "title": "A大拐角封银行烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "银行"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A大拐角封银行、垃圾桶烟（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两张瞄点共用一张效果图",
+   "pyf": [
+    "adajiaofengxingyan",
+    "ada",
+    "xing"
+   ],
+   "pyi": [
+    "adjfxy",
+    "ad",
+    "x"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-08",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "A大拐角封垃圾桶烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A大拐角封银行、垃圾桶烟（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "adajiaofengtongyan",
+    "ada",
+    "tong"
+   ],
+   "pyi": [
+    "adjfty",
+    "ad",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-09",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A大",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "A大近点封垃圾桶烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A大",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A大近点封垃圾桶烟、烧车头火（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-09/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烟和火一起练的：『效果图』两张共用、站位共用",
+   "pyf": [
+    "adajindianfengtongyan",
+    "ada",
+    "tong"
+   ],
+   "pyi": [
+    "adjdfty",
+    "ad",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-10",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下水道口",
+   "target": [
+    "B二楼"
+   ],
+   "title": "下水道口封B二楼烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下水道口",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "xiashuidaokoufengberlouyan",
+    "xiashuidaokou",
+    "berlou"
+   ],
+   "pyi": [
+    "xsdkfbely",
+    "xsdk",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-11",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "下水道"
+   ],
+   "title": "匪家封下水道门烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "下水道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-11/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "聊天栏官方名『T起始点』",
+   "pyf": [
+    "feijiafengxiashuidaomenyan",
+    "feijia",
+    "xiashuidao"
+   ],
+   "pyi": [
+    "fjfxsdmy",
+    "fj",
+    "xsd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-12",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "ABC墓地"
+   ],
+   "title": "匪口封ABC烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "ABC墓地"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feikoufengabcyan",
+    "feikou",
+    "abcdi"
+   ],
+   "pyi": [
+    "fkfabcy",
+    "fk",
+    "abcd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-13",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "下水道口"
+   ],
+   "title": "匪口封下水道上口烟",
+   "oneline": "跑两步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "下水道口"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-13/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "文件夹写『跑一步』、瞄点写『跑两步』——都按W一步记；『上口』=下水道靠中段的上口",
+   "pyf": [
+    "feikoufengxiashuidaoshangkouyan",
+    "feikou",
+    "xiashuidaokou"
+   ],
+   "pyi": [
+    "fkfxsdsky",
+    "fk",
+    "xsdk"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-14",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪楼梯",
+   "target": [
+    "下水道口"
+   ],
+   "title": "匪口封下水道上瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪楼梯",
+    "下水道口"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『瀑布烟』=烟从上口灌进下水道",
+   "pyf": [
+    "feikoufengxiashuidaoshangyan",
+    "feilouti",
+    "xiashuidaokou"
+   ],
+   "pyi": [
+    "fkfxsdsy",
+    "flt",
+    "xsdk"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-15",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "厕所"
+   ],
+   "title": "匪口封气球厕所门烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "厕所"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『气球厕所门』=公园下层售票亭/厕所那扇门（同『楼梯封气球厕所门烟』那条的说明）",
+   "pyf": [
+    "feikoufengcesuomenyan",
+    "feikou",
+    "cesuo"
+   ],
+   "pyi": [
+    "fkfcsmy",
+    "fk",
+    "cs"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-16",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "B二楼"
+   ],
+   "title": "匪口快速封B二楼烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "B二楼"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "5E录的、没印阵营（飞行4.7-4.9秒、反弹6-7次）",
+   "pyf": [
+    "feikoukuaifengberlouyan",
+    "feikou",
+    "berlou"
+   ],
+   "pyi": [
+    "fkkfbely",
+    "fk",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-17",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪口",
+   "target": [
+    "ABC墓地"
+   ],
+   "title": "匪口扔快速ABC一层烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口",
+    "ABC墓地"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『ABC一楼』=ABC楼的一楼，记到『ABC墓地』；完美平台录的、没印阵营",
+   "pyf": [
+    "feikoukuaiabcyicengyan",
+    "feikou",
+    "abcdi"
+   ],
+   "pyi": [
+    "fkkabcycy",
+    "fk",
+    "abcd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-18",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "长管"
+   ],
+   "title": "匪家封长管展开烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "长管"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『展开烟』=在长管上空展开盖住的烟；聊天栏官方名『T起始点』",
+   "pyf": [
+    "feijiafengzhankaiyan",
+    "feijia",
+    ""
+   ],
+   "pyi": [
+    "fjfzky",
+    "fj",
+    ""
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-19",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "A 包点"
+   ],
+   "title": "厕所外封包点A大烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所外封A包一线烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-19/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "四颗烟一起扔成一线：『效果图』是四颗齐爆的样子，站位共用；『包点A大烟』=盖住包点靠A大一侧",
+   "pyf": [
+    "cesuowaifengbaodianadayantiaotou",
+    "cesuo",
+    "abaodian"
+   ],
+   "pyi": [
+    "cswfbdadytt",
+    "cs",
+    "abd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-20",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "厕所外封垃圾桶烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所外封A包一线烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "cesuowaifengtongyantiaotou",
+    "cesuo",
+    "tong"
+   ],
+   "pyi": [
+    "cswftytt",
+    "cs",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-21",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "厕所",
+   "target": [
+    "卡车头"
+   ],
+   "title": "厕所外封车头包点烟（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "卡车头"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所外封A包一线烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『车头包点烟』=盖卡车头到包点一片",
+   "pyf": [
+    "cesuowaifengchetoubaodianyanzhanli",
+    "cesuo",
+    "kachetou"
+   ],
+   "pyi": [
+    "cswfctbdyzl",
+    "cs",
+    "kct"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-22",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "银行"
+   ],
+   "title": "厕所外封银行烟（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "银行"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所外封A包一线烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "cesuowaifengxingyantiaotou",
+    "cesuo",
+    "xing"
+   ],
+   "pyi": [
+    "cswfxytt",
+    "cs",
+    "x"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-23",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "厕所长椅封垃圾桶烟（瞄点①）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所长椅扔垃圾桶烟、烧车头火（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-23/4-result.jpg"
+    },
+    {
+     "slot": "5-alt1",
+     "label": "5-alt1",
+     "path": "media/de_overpass/overpass-t-smoke-23/5-alt1.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "两个瞄点共用一张效果图，几选一即可；『效果图』是烟和火一起拍的那张",
+   "pyf": [
+    "cesuofengtongyanmiaodian",
+    "cesuo",
+    "tong"
+   ],
+   "pyi": [
+    "csftymd",
+    "cs",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-24",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "厕所长椅封垃圾桶烟（瞄点②）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『封垃圾桶烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "cesuofengtongyanmiaodian",
+    "cesuo",
+    "tong"
+   ],
+   "pyi": [
+    "csftymd",
+    "cs",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-25",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "厕所长椅垃圾箱放混烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所长椅扔垃圾桶烟、烧车头火（蹲下跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『垃圾箱』=垃圾桶；往桶上再补一颗混在一起的烟",
+   "pyf": [
+    "cesuoxiangyan",
+    "cesuo",
+    "tong"
+   ],
+   "pyi": [
+    "csxy",
+    "cs",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-26",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "厕所",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "厕所门封垃圾桶烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "厕所",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "厕所门扔垃圾桶烟、烧车头后火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "cesuomenfengtongyan",
+    "cesuo",
+    "tong"
+   ],
+   "pyi": [
+    "csmfty",
+    "cs",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-27",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "工地",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "工地封垃圾桶烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "工地",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "工地封垃圾桶、银行烟（无声跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "瞄点写『前跳投后踩上栏杆』——跳投后落到栏杆上出手，先按W+跳投记；文件夹名叫『无声跳投』",
+   "pyf": [
+    "difengtongyan",
+    "di",
+    "tong"
+   ],
+   "pyi": [
+    "dfty",
+    "d",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-28",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "rmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "工地",
+   "target": [
+    "银行"
+   ],
+   "title": "工地封银行烟",
+   "oneline": "原地右键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "工地",
+    "银行"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "工地封垃圾桶、银行烟（无声跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "右键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "difengxingyan",
+    "di",
+    "xing"
+   ],
+   "pyi": [
+    "dfxy",
+    "d",
+    "x"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-29",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "工地",
+   "target": [
+    "ABC墓地"
+   ],
+   "title": "工地水下封ABC一楼烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "工地",
+    "ABC墓地"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『ABC一楼』=ABC楼的一楼，记到『ABC墓地』；完美平台录的、没印阵营",
+   "pyf": [
+    "dishuixiafengabcyilouyan",
+    "di",
+    "abcdi"
+   ],
+   "pyi": [
+    "dsxfabcyly",
+    "d",
+    "abcd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-30",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "工地",
+   "target": [
+    "B二楼"
+   ],
+   "title": "工地水下封二楼烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "工地",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『二楼』=B二楼",
+   "pyf": [
+    "dishuixiafengerlouyan",
+    "di",
+    "berlou"
+   ],
+   "pyi": [
+    "dsxfely",
+    "d",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-31",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "工地",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "工地水下封垃圾桶烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "工地",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "dishuixiafengtongyan",
+    "di",
+    "tong"
+   ],
+   "pyi": [
+    "dsxfty",
+    "d",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-32",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "B外/长廊",
+   "target": [
+    "B二楼"
+   ],
+   "title": "栅栏封B二楼烟",
+   "oneline": "跑两步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B外/长廊",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "fengberlouyan",
+    "bwai",
+    "berlou"
+   ],
+   "pyi": [
+    "fbely",
+    "bw",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-33",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "气球",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "树位封垃圾桶烟（瞄点①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "气球",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "树位、气球封垃圾桶、银行烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-33/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "weifengtongyanmiaodian",
+    "",
+    "tong"
+   ],
+   "pyi": [
+    "wftymd",
+    "",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-34",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "气球",
+   "target": [
+    "垃圾桶"
+   ],
+   "title": "气球封垃圾桶烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "气球",
+    "垃圾桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-34/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-34/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-34/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『封垃圾桶烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "fengtongyanmiaodian",
+    "",
+    "tong"
+   ],
+   "pyi": [
+    "ftymd",
+    "",
+    "t"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-35",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "树位",
+   "target": [
+    "银行"
+   ],
+   "title": "树位封银行烟（瞄点①）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "树位",
+    "银行"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "树位、气球封垃圾桶、银行烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-35/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-35/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "weifengxingyanmiaodian",
+    "wei",
+    "xing"
+   ],
+   "pyi": [
+    "wfxymd",
+    "w",
+    "x"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-36",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "气球",
+   "target": [
+    "银行"
+   ],
+   "title": "气球封银行烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "气球",
+    "银行"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-36/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-36/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-36/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和『封银行烟（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "fengxingyanmiaodian",
+    "",
+    "xing"
+   ],
+   "pyi": [
+    "fxymd",
+    "",
+    "x"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-37",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "气球",
+   "target": [
+    "A大"
+   ],
+   "title": "树位封A大侦查烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "气球",
+    "A大"
+   ],
+   "tags": [
+    "防侦查",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-37/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-37/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-37/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『侦查烟』=让T能安全探头看A大的烟",
+   "pyf": [
+    "weifengadayan",
+    "",
+    "ada"
+   ],
+   "pyi": [
+    "wfady",
+    "",
+    "ad"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-38",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪楼梯",
+   "target": [
+    "厕所"
+   ],
+   "title": "楼梯封气球厕所门烟（瞄点①）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪楼梯",
+    "厕所"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-38/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-38/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-38/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "loutifengcesuomenyanmiaodian",
+    "feilouti",
+    "cesuo"
+   ],
+   "pyi": [
+    "ltfcsmymd",
+    "flt",
+    "cs"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-39",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "游乐园",
+   "target": [
+    "厕所"
+   ],
+   "title": "楼梯封气球厕所门烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "游乐园",
+    "厕所"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-39/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-39/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "loutifengcesuomenyanmiaodian",
+    "yuan",
+    "cesuo"
+   ],
+   "pyi": [
+    "ltfcsmymd",
+    "y",
+    "cs"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-40",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "沙袋",
+   "target": [
+    "B二楼"
+   ],
+   "title": "沙包封B二楼烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-40/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-40/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『沙包』=工地边的沙袋（聊天栏官方名『建设工地』），记到『沙袋』；5E录的、没印阵营（飞行3.5秒、反弹5次）",
+   "pyf": [
+    "shabaofengberlouyan",
+    "shadai",
+    "berlou"
+   ],
+   "pyi": [
+    "sbfbely",
+    "sd",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-41",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "短管",
+   "target": [
+    "B二楼"
+   ],
+   "title": "短管外封B二楼烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "短管",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-41/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-41/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『短管外』=短管外侧，记到『短管』",
+   "pyf": [
+    "waifengberlouyan",
+    "",
+    "berlou"
+   ],
+   "pyi": [
+    "wfbely",
+    "",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-42",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "短管",
+   "target": [
+    "ABC墓地"
+   ],
+   "title": "短管封ABC一楼烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "短管",
+    "ABC墓地"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-42/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-42/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『ABC一楼』的解释同『匪口封ABC烟』那条；完美平台录的、没印阵营",
+   "pyf": [
+    "fengabcyilouyan",
+    "",
+    "abcdi"
+   ],
+   "pyi": [
+    "fabcyly",
+    "",
+    "abcd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-43",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "短管",
+   "target": [
+    "B二楼"
+   ],
+   "title": "短管封二楼烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "短管",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-43/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-43/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『二楼』=B二楼",
+   "pyf": [
+    "fengerlouyan",
+    "",
+    "berlou"
+   ],
+   "pyi": [
+    "fely",
+    "",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-44",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "长管忍者位",
+   "target": [
+    "B二楼"
+   ],
+   "title": "蜘蛛侠位封B二楼烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长管忍者位",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-44/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-44/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-44/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "weifengberlouyan",
+    "zhewei",
+    "berlou"
+   ],
+   "pyi": [
+    "wfbely",
+    "zw",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-45",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "长管外",
+   "target": [
+    "油桶"
+   ],
+   "title": "长管外封油桶烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长管外",
+    "油桶"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_overpass/overpass-t-smoke-45/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-45/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-45/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "waifengyoutongyan",
+    "wai",
+    "youtong"
+   ],
+   "pyi": [
+    "wfyty",
+    "w",
+    "yt"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-46",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "长管",
+   "target": [
+    "B二楼"
+   ],
+   "title": "长管封二楼烟",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长管",
+    "B二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-46/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-46/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『二楼』=B二楼；5E录的（飞行3.8-4.0秒、反弹6次）",
+   "pyf": [
+    "fengerlouyan",
+    "",
+    "berlou"
+   ],
+   "pyi": [
+    "fely",
+    "",
+    "bel"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-47",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "长管",
+   "target": [
+    "沙袋"
+   ],
+   "title": "长管封沙袋烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长管",
+    "沙袋"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "长管封沙袋烟、烧沙袋火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-47/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-47/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "fengshadaiyan",
+    "",
+    "shadai"
+   ],
+   "pyi": [
+    "fsdy",
+    "",
+    "sd"
+   ]
+  },
+  {
+   "id": "overpass-t-smoke-48",
+   "map": "de_overpass",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪楼梯",
+   "target": [
+    "长管"
+   ],
+   "title": "水下封长管展开烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪楼梯",
+    "长管"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_overpass/overpass-t-smoke-48/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_overpass/overpass-t-smoke-48/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和『匪家封长管展开烟』同名但站位不同；5E录的、没印阵营（飞行4.72秒）",
+   "pyf": [
+    "shuixiafengzhankaiyan",
+    "feilouti",
+    ""
+   ],
+   "pyi": [
+    "sxfzky",
+    "flt",
+    ""
+   ]
+  },
+  {
+   "id": "train-ct-molotov-01",
+   "map": "de_train",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "A 包点（外场）",
+   "target": [
+    "匪二楼"
+   ],
+   "title": "A包点烧匪二楼火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点（外场）",
+    "匪二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从A包点烧匪二楼的窗口位（聊天栏练习方是 CT，扔的时候雷达印『炸弹安放区 A』）",
+   "pyf": [
+    "abaodianshaofeierlouhuo",
+    "abaodianwaichang",
+    "feierlou"
+   ],
+   "pyi": [
+    "abdsfelh",
+    "abdwc",
+    "fel"
+   ]
+  },
+  {
+   "id": "train-ct-molotov-02",
+   "map": "de_train",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警中",
+   "target": [
+    "匪二楼"
+   ],
+   "title": "警中里烧匪二楼火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警中",
+    "匪二楼"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从警中烧匪二楼的边缘/窗口；游戏雷达印『连接通道』；聊天栏练习方是 T",
+   "pyf": [
+    "jingzhonglishaofeierlouhuo",
+    "jingzhong",
+    "feierlou"
+   ],
+   "pyi": [
+    "jzlsfelh",
+    "jz",
+    "fel"
+   ]
+  },
+  {
+   "id": "train-ct-molotov-03",
+   "map": "de_train",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "B 包点（内场）"
+   ],
+   "title": "警家回防烧B包点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "回防时往包点上烧火，防T守包；聊天栏练习方是 T（游戏雷达印『炸弹安放区 B』）",
+   "pyf": [
+    "jingjiahuifangshaobbaodianhuo",
+    "jingjia",
+    "bbaodianneichang"
+   ],
+   "pyi": [
+    "jjhfsbbdh",
+    "jj",
+    "bbdnc"
+   ]
+  },
+  {
+   "id": "train-ct-molotov-04",
+   "map": "de_train",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "三道"
+   ],
+   "title": "警家回防烧三道火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "三道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "回防时烧三道，拦T在三道的架枪；聊天栏练习方是 T（游戏雷达印『入口处』）",
+   "pyf": [
+    "jingjiahuifangshaosandaohuo",
+    "jingjia",
+    "sandao"
+   ],
+   "pyi": [
+    "jjhfssdh",
+    "jj",
+    "sd"
+   ]
+  },
+  {
+   "id": "train-ct-smoke-01",
+   "map": "de_train",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A 包点（外场）",
+   "target": [
+    "匪口白箱"
+   ],
+   "title": "A包后点封匪中烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A 包点（外场）",
+    "匪口白箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；站在A包点后点封住匪中方向的入口，聊天栏练习方是 CT，和用途一致",
+   "pyf": [
+    "abaohoudianfengfeizhongyan",
+    "abaodianwaichang",
+    "feikoubaixiang"
+   ],
+   "pyi": [
+    "abhdffzy",
+    "abdwc",
+    "fkbx"
+   ]
+  },
+  {
+   "id": "train-ct-smoke-02",
+   "map": "de_train",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警中",
+   "target": [
+    "中红楼梯"
+   ],
+   "title": "警中封低台红楼梯烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警中",
+    "中红楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『低台红楼梯』=警中下方的红楼梯低台，记到『中红楼梯』；游戏雷达印『连接通道/B点后方』；聊天栏练习方是 T",
+   "pyf": [
+    "jingzhongfengtaihongloutiyan",
+    "jingzhong",
+    "zhonghonglouti"
+   ],
+   "pyi": [
+    "jzfthlty",
+    "jz",
+    "zhlt"
+   ]
+  },
+  {
+   "id": "train-ct-smoke-03",
+   "map": "de_train",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "警中",
+   "target": [
+    "匪口白箱"
+   ],
+   "title": "警中封匪口深烟",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警中",
+    "匪口白箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『匪口』=中路入口（游戏雷达印『T主入口』），记到『匪口白箱』；深烟=烟一直盖到匪口里侧；完美平台录的、没印阵营（练习服显示飞行 8.4 秒、反弹 6 次），按用途记 CT",
+   "pyf": [
+    "jingzhongfengfeikouyan",
+    "jingzhong",
+    "feikoubaixiang"
+   ],
+   "pyi": [
+    "jzffky",
+    "jz",
+    "fkbx"
+   ]
+  },
+  {
+   "id": "train-ct-smoke-04",
+   "map": "de_train",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "匪口白箱"
+   ],
+   "title": "警家封匪中烟",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "匪口白箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-ct-smoke-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『匪中』=中路入口，记到『匪口白箱』；聊天栏练习方是 T（游戏雷达印『CT起始点』）",
+   "pyf": [
+    "jingjiafengfeizhongyan",
+    "jingjia",
+    "feikoubaixiang"
+   ],
+   "pyi": [
+    "jjffzy",
+    "jj",
+    "fkbx"
+   ]
+  },
+  {
+   "id": "train-t-flash-01",
+   "map": "de_train",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "B 包点（内场）"
+   ],
+   "title": "B二楼扔瞬爆闪（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-flash-01/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "",
+   "pyf": [
+    "berloushunbaoshanmiaodian",
+    "berlou",
+    "bbaodianneichang"
+   ],
+   "pyi": [
+    "belsbsmd",
+    "bel",
+    "bbdnc"
+   ]
+  },
+  {
+   "id": "train-t-flash-02",
+   "map": "de_train",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "B 包点（内场）"
+   ],
+   "title": "B二楼扔瞬爆闪（瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-flash-02/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "和『扔瞬爆闪（瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "berloushunbaoshanmiaodian",
+    "berlou",
+    "bbaodianneichang"
+   ],
+   "pyi": [
+    "belsbsmd",
+    "bel",
+    "bbdnc"
+   ]
+  },
+  {
+   "id": "train-t-flash-03",
+   "map": "de_train",
+   "side": "T",
+   "type": "flash",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "红楼梯",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "红楼梯瞬爆闪（出红楼梯）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-flash-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-flash-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "出楼梯时往楼梯口外的A区方向弹的瞬爆闪；游戏雷达把这个位置印作『楼梯间』；完美平台录的、没印阵营（聊天栏一行都没有），按用途记 T",
+   "pyf": [
+    "hongloutishunbaoshanchuhonglouti",
+    "honglouti",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "hltsbschlt",
+    "hlt",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-flash-04",
+   "map": "de_train",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "匪中瞬爆闪",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-flash-04/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "顺着轨道往A方向弹的瞬爆闪（瞄点是画着A箭头的集装箱）；没有效果图；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T（游戏雷达印『T主入口』）",
+   "pyf": [
+    "feizhongshunbaoshan",
+    "feikoubaixiang",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "fzsbs",
+    "fkbx",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-flash-05",
+   "map": "de_train",
+   "side": "T",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "红楼梯",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "红楼梯反清瞬爆闪",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "瞬爆",
+    "反清",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-flash-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-flash-05/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从红楼梯往楼梯口外的A区方向反清（闪持有路口的CT）；游戏雷达印『楼梯间』；聊天栏练习方是 T",
+   "pyf": [
+    "hongloutifanqingshunbaoshan",
+    "honglouti",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "hltfqsbs",
+    "hlt",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-01",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "B 包点（内场）"
+   ],
+   "title": "B二楼守包火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-molotov-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "下包后从B二楼往包点上烧火，防CT拆包；完美平台录的、没印阵营（聊天栏一行都没有），按用途记 T",
+   "pyf": [
+    "berloushoubaohuo",
+    "berlou",
+    "bbaodianneichang"
+   ],
+   "pyi": [
+    "belsbh",
+    "bel",
+    "bbdnc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-02",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "后三道"
+   ],
+   "title": "主播版烧三道后火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "后三道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）/主播版"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-molotov-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『三道后』=『后三道』",
+   "pyf": [
+    "zhushaosandaohouhuo",
+    "berlou",
+    "housandao"
+   ],
+   "pyi": [
+    "zssdhh",
+    "bel",
+    "hsd"
+   ]
+  },
+  {
+   "id": "train-t-molotov-03",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B二楼",
+   "target": [
+    "B 包点（内场）"
+   ],
+   "title": "B二楼烧B包点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从B二楼往包点上烧火，防CT拆包",
+   "pyf": [
+    "berloushaobbaodianhuo",
+    "berlou",
+    "bbaodianneichang"
+   ],
+   "pyi": [
+    "belsbbdh",
+    "bel",
+    "bbdnc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-04",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "二道",
+    "后三道"
+   ],
+   "title": "B二楼烧二道、三道后火（瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "二道",
+    "后三道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B二楼烧二道、三道后火和二道中火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一把火盖住二道和后三道；效果图是这颗火",
+   "pyf": [
+    "berloushaoerdaosandaohouhuomiaodian",
+    "berlou",
+    "erdaohousandao"
+   ],
+   "pyi": [
+    "belsedsdhhmd",
+    "bel",
+    "edhsd"
+   ]
+  },
+  {
+   "id": "train-t-molotov-05",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "both",
+   "move": "w",
+   "action": "jump",
+   "origin": "B二楼",
+   "target": [
+    "二道"
+   ],
+   "title": "B二楼烧二道中火（瞄点②）",
+   "oneline": "W双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B二楼烧二道、三道后火和二道中火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·双键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-05/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "『二道中』=二道中段，记到『二道』；这颗没有单独效果图",
+   "pyf": [
+    "berloushaoerdaozhonghuomiaodian",
+    "berlou",
+    "erdao"
+   ],
+   "pyi": [
+    "belsedzhmd",
+    "bel",
+    "ed"
+   ]
+  },
+  {
+   "id": "train-t-molotov-06",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "警中"
+   ],
+   "title": "B二楼烧警中低台远点火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『低台』=警中旁边的低台（警中大箱一带），落点记到『警中』；聊天栏练习方是 T",
+   "pyf": [
+    "berloushaojingzhongtaiyuandianhuo",
+    "berlou",
+    "jingzhong"
+   ],
+   "pyi": [
+    "belsjztydh",
+    "bel",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-molotov-07",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "五道",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "五道门烧A包点车头火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "五道",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五道门』=五道的门洞，起点记到『五道』；『车头』=包点车厢的车头端（报点表只有『包车尾』），落点记到『A 包点』；游戏雷达把这个位置印作『隧道』；聊天栏练习方是 T",
+   "pyf": [
+    "daomenshaoabaodianchetouhuo",
+    "dao",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "dmsabdcth",
+    "d",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-08",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "五道",
+   "target": [
+    "包车尾"
+   ],
+   "title": "五道门里烧A包点车尾凹槽火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "五道",
+    "包车尾"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-molotov-08/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-08/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "从门里往车尾凹槽烧，凹槽和车尾记到『包车尾』；游戏雷达印『隧道』，聊天栏练习方是 T",
+   "pyf": [
+    "daomenlishaoabaodianchehuo",
+    "dao",
+    "baoche"
+   ],
+   "pyi": [
+    "dmlsabdch",
+    "d",
+    "bc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-09",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "老三楼下"
+   ],
+   "title": "匪中烧包点三楼下火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "老三楼下"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪中封警中烟（左右键跳投）、烧包点三楼下火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『包点三楼下』=A包点边的『老三楼下』；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T",
+   "pyf": [
+    "feizhongshaobaodiansanlouxiahuo",
+    "feikoubaixiang",
+    "laosanlouxia"
+   ],
+   "pyi": [
+    "fzsbdslxh",
+    "fkbx",
+    "lslx"
+   ]
+  },
+  {
+   "id": "train-t-molotov-10",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "奥拉夫位"
+   ],
+   "title": "匪中烧奥拉夫位火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "奥拉夫位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 1.84/1.85 秒、反弹 1 次）",
+   "pyf": [
+    "feizhongshaoweihuo",
+    "feikoubaixiang",
+    "wei"
+   ],
+   "pyi": [
+    "fzswh",
+    "fkbx",
+    "w"
+   ]
+  },
+  {
+   "id": "train-t-molotov-11",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "电箱"
+   ],
+   "title": "匪中烧电箱火（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "电箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；和下面跳投那颗是同一颗火，两种扔法二选一即可",
+   "pyf": [
+    "feizhongshaodianxianghuozhanli",
+    "feikoubaixiang",
+    "dianxiang"
+   ],
+   "pyi": [
+    "fzsdxhzl",
+    "fkbx",
+    "dx"
+   ]
+  },
+  {
+   "id": "train-t-molotov-12",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "电箱"
+   ],
+   "title": "匪中烧电箱火（跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "电箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T",
+   "pyf": [
+    "feizhongshaodianxianghuotiaotou",
+    "feikoubaixiang",
+    "dianxiang"
+   ],
+   "pyi": [
+    "fzsdxhtt",
+    "fkbx",
+    "dx"
+   ]
+  },
+  {
+   "id": "train-t-molotov-13",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "中红楼梯"
+   ],
+   "title": "匪中烧红楼梯口火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "中红楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-molotov-13/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-13/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『红楼梯口』=中红楼梯的口，记到『中红楼梯』；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T",
+   "pyf": [
+    "feizhongshaohongloutikouhuo",
+    "feikoubaixiang",
+    "zhonghonglouti"
+   ],
+   "pyi": [
+    "fzshltkh",
+    "fkbx",
+    "zhlt"
+   ]
+  },
+  {
+   "id": "train-t-molotov-14",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "中红楼梯",
+    "电箱"
+   ],
+   "title": "匪中烧红楼梯电箱过点火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "中红楼梯",
+    "电箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-molotov-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-14/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一把火盖住电箱到红楼梯口的过点；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T",
+   "pyf": [
+    "feizhongshaohongloutidianxiangguodianhuo",
+    "feikoubaixiang",
+    "zhonghongloutidianxiang"
+   ],
+   "pyi": [
+    "fzshltdxgdh",
+    "fkbx",
+    "zhltdx"
+   ]
+  },
+  {
+   "id": "train-t-molotov-15",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "警中"
+   ],
+   "title": "匪中烧警中火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-15/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T",
+   "pyf": [
+    "feizhongshaojingzhonghuo",
+    "feikoubaixiang",
+    "jingzhong"
+   ],
+   "pyi": [
+    "fzsjzh",
+    "fkbx",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-molotov-16",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "匪口烧A包点车头火",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『车头』=包点车厢的车头端，落点记到『A 包点』；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T（游戏雷达印『T主入口』）",
+   "pyf": [
+    "feikoushaoabaodianchetouhuo",
+    "feikoubaixiang",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "fksabdcth",
+    "fkbx",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-17",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "红楼梯",
+   "target": [
+    "包车尾"
+   ],
+   "title": "红楼梯出口烧A包车尾及凹槽火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "包车尾"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-17/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『凹槽』=车尾旁的凹槽，和车尾一把火烧到，记到『包车尾』；游戏雷达把红楼梯印作『楼梯间』；聊天栏练习方是 T",
+   "pyf": [
+    "hongloutichukoushaoabaochehuo",
+    "honglouti",
+    "baoche"
+   ],
+   "pyi": [
+    "hltcksabch",
+    "hlt",
+    "bc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-18",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "jump",
+   "origin": "红楼梯",
+   "target": [
+    "五道"
+   ],
+   "title": "红楼梯烧新箱火（蹲下跳投）",
+   "oneline": "蹲下左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "红楼梯封五道门烟、烧新箱火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-molotov-18/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-18/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『新箱』=五道门边的新箱子，报点表没有这个名字，落点先记到『五道』——请看图确认",
+   "pyf": [
+    "hongloutishaoxianghuodunxiatiaotou",
+    "honglouti",
+    "dao"
+   ],
+   "pyi": [
+    "hltsxhdxtt",
+    "hlt",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-molotov-19",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "老三楼下",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "老三楼下烧包车侧火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "老三楼下",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "老三楼下守包火（前跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从老三楼下烧包车一带，防CT躲在车边拆包；『车侧』=包车的侧面，落点记到『A 包点』；聊天栏练习方是 T",
+   "pyf": [
+    "laosanlouxiashaobaochecehuo",
+    "laosanlouxia",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "lslxsbcch",
+    "lslx",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-20",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "老三楼下",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "老三楼下烧包车头火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "老三楼下",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "老三楼下守包火（前跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『车头』=包车车头那端（报点表只有『包车尾』），落点记到『A 包点』",
+   "pyf": [
+    "laosanlouxiashaobaochetouhuo",
+    "laosanlouxia",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "lslxsbcth",
+    "lslx",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-21",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "老三楼下",
+   "target": [
+    "包车尾"
+   ],
+   "title": "老三楼下烧包车尾火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "老三楼下",
+    "包车尾"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "老三楼下守包火（前跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "laosanlouxiashaobaochehuo",
+    "laosanlouxia",
+    "baoche"
+   ],
+   "pyi": [
+    "lslxsbch",
+    "lslx",
+    "bc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-22",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B2高台",
+   "target": [
+    "B 包点（内场）"
+   ],
+   "title": "高台烧B包点火（瞄点①）",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B2高台",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后从高台往包点上烧火；两个瞄点/效果图按编号各一套，二选一即可；聊天栏练习方是 T（游戏雷达印『B点后方』）",
+   "pyf": [
+    "gaotaishaobbaodianhuomiaodian",
+    "b2gaotai",
+    "bbaodianneichang"
+   ],
+   "pyi": [
+    "gtsbbdhmd",
+    "b2gt",
+    "bbdnc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-23",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B2高台",
+   "target": [
+    "B 包点（内场）"
+   ],
+   "title": "高台烧B包点火（瞄点②）",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B2高台",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-molotov-23/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-23/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "gaotaishaobbaodianhuomiaodian",
+    "b2gaotai",
+    "bbaodianneichang"
+   ],
+   "pyi": [
+    "gtsbbdhmd",
+    "b2gt",
+    "bbdnc"
+   ]
+  },
+  {
+   "id": "train-t-molotov-24",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B2高台",
+   "target": [
+    "B2高台"
+   ],
+   "title": "高台烧高台忍者位火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B2高台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『忍者位』=高台上的蹲藏位，落点记到『B2高台』；聊天栏练习方是 T（游戏雷达印『B点后方』）",
+   "pyf": [
+    "gaotaishaogaotaizheweihuo",
+    "b2gaotai",
+    "b2gaotai"
+   ],
+   "pyi": [
+    "gtsgtzwh",
+    "b2gt",
+    "b2gt"
+   ]
+  },
+  {
+   "id": "train-t-molotov-25",
+   "map": "de_train",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "奥拉夫位",
+   "target": [
+    "A 包点（外场）",
+    "老三楼下"
+   ],
+   "title": "奥拉夫烧A包点、三楼下火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "奥拉夫位",
+    "A 包点（外场）",
+    "老三楼下"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-molotov-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-molotov-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一把火盖住A包点和三楼下两块；效果图聊天栏里除了燃烧瓶还有一颗烟雾弹的记录（同场扔的烟，没单独入清单）；聊天栏练习方是 T（游戏雷达印『炸弹安放区 A』）",
+   "pyf": [
+    "shaoabaodiansanlouxiahuo",
+    "wei",
+    "abaodianwaichanglaosanlouxia"
+   ],
+   "pyi": [
+    "sabdslxh",
+    "w",
+    "abdwclslx"
+   ]
+  },
+  {
+   "id": "train-t-smoke-01",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "三道"
+   ],
+   "title": "主播版封三道警中烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "三道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）/主播版"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "主播版本：每颗瞄点都配了单独的效果图；『三道警中烟』=封住从警中方向看三道的角度",
+   "pyf": [
+    "zhufengsandaojingzhongyan",
+    "berlou",
+    "sandao"
+   ],
+   "pyi": [
+    "zfsdjzy",
+    "bel",
+    "sd"
+   ]
+  },
+  {
+   "id": "train-t-smoke-02",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "二道"
+   ],
+   "title": "主播版封二道包点烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "二道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B二楼封三道警中、二道包点烟、烧三道后火（站立扔）/主播版"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "瞄点文件里的『报点』是『包点』（封住包点方向的二道角度）",
+   "pyf": [
+    "zhufengerdaobaodianyan",
+    "berlou",
+    "erdao"
+   ],
+   "pyi": [
+    "zfedbdy",
+    "bel",
+    "ed"
+   ]
+  },
+  {
+   "id": "train-t-smoke-03",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B二楼",
+   "target": [
+    "警中"
+   ],
+   "title": "B二楼封警中内侧烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烟落在警中靠里侧",
+   "pyf": [
+    "berloufengjingzhongneiceyan",
+    "berlou",
+    "jingzhong"
+   ],
+   "pyi": [
+    "belfjzncy",
+    "bel",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-04",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "警中"
+   ],
+   "title": "B二楼封警中地台烟",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『地台』=警中的地面平台一带",
+   "pyf": [
+    "berloufengjingzhongditaiyan",
+    "berlou",
+    "jingzhong"
+   ],
+   "pyi": [
+    "belfjzdty",
+    "bel",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-05",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B二楼",
+   "target": [
+    "警中"
+   ],
+   "title": "B二楼封警中连接内侧烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烟落在警中靠警连接那侧的里侧",
+   "pyf": [
+    "berloufengjingzhonglianjieneiceyan",
+    "berlou",
+    "jingzhong"
+   ],
+   "pyi": [
+    "belfjzljncy",
+    "bel",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-06",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B二楼",
+   "target": [
+    "B2高台"
+   ],
+   "title": "B二楼封高台过点烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B二楼",
+    "B2高台"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『高台过点』=高台上翻越/经过的点，记到『B2高台』",
+   "pyf": [
+    "berloufenggaotaiguodianyan",
+    "berlou",
+    "b2gaotai"
+   ],
+   "pyi": [
+    "belfgtgdy",
+    "bel",
+    "b2gt"
+   ]
+  },
+  {
+   "id": "train-t-smoke-07",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "六道",
+   "target": [
+    "警中"
+   ],
+   "title": "六道补警中烟（六道瞄点）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "六道",
+    "警中"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-07/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "六道和奥拉夫两个站位同一个落点，按当时站位二选一（不放进战术包）；这个文件夹没有效果图（导入后会出现在待办的『缺基础图』里）",
+   "pyf": [
+    "liudaobujingzhongyanliudaomiaodian",
+    "liudao",
+    "jingzhong"
+   ],
+   "pyi": [
+    "ldbjzyldmd",
+    "ld",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-08",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "奥拉夫位",
+   "target": [
+    "警中"
+   ],
+   "title": "奥拉夫补警中烟（奥拉夫瞄点）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "奥拉夫位",
+    "警中"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-08/2-aim.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand",
+    "4-result"
+   ],
+   "notes": "",
+   "pyf": [
+    "bujingzhongyanmiaodian",
+    "wei",
+    "jingzhong"
+   ],
+   "pyi": [
+    "bjzymd",
+    "w",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-09",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "六道",
+   "target": [
+    "警中"
+   ],
+   "title": "六道封警中烟（双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "六道",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一颗烟两种扔法，二选一即可；两版练习的出手位置不同（游戏雷达一处印『T主入口』、一处印『炸弹安放区 A』），瞄点和效果图按编号配对",
+   "pyf": [
+    "liudaofengjingzhongyanshuangjiantiaotou",
+    "liudao",
+    "jingzhong"
+   ],
+   "pyi": [
+    "ldfjzysjtt",
+    "ld",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-10",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "jump",
+   "origin": "六道",
+   "target": [
+    "警中"
+   ],
+   "title": "六道封警中烟（跑一步跳投）",
+   "oneline": "走一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "六道",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "liudaofengjingzhongyanpaoyibutiaotou",
+    "liudao",
+    "jingzhong"
+   ],
+   "pyi": [
+    "ldfjzypybtt",
+    "ld",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-11",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "六道",
+   "target": [
+    "六道"
+   ],
+   "title": "六道封六道瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "六道"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从六道里往车厢上方盖瀑布烟，挡住六道厅口；游戏雷达印『T主入口』，聊天栏练习方是 T",
+   "pyf": [
+    "liudaofengliudaoyan",
+    "liudao",
+    "liudao"
+   ],
+   "pyi": [
+    "ldfldy",
+    "ld",
+    "ld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-12",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "五道"
+   ],
+   "title": "匪中封五道门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』",
+   "pyf": [
+    "feizhongfengdaomenyan",
+    "feikoubaixiang",
+    "dao"
+   ],
+   "pyi": [
+    "fzfdmy",
+    "fkbx",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-13",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "警中"
+   ],
+   "title": "匪中封警中烟",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪中封警中烟（左右键跳投）、烧包点三楼下火（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』",
+   "pyf": [
+    "feizhongfengjingzhongyan",
+    "feikoubaixiang",
+    "jingzhong"
+   ],
+   "pyi": [
+    "fzfjzy",
+    "fkbx",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-14",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪二楼",
+   "target": [
+    "五道"
+   ],
+   "title": "匪二楼封五道门烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪二楼",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-14/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-14/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-14/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "游戏雷达当时印『B点后方』",
+   "pyf": [
+    "feierloufengdaomenyan",
+    "feierlou",
+    "dao"
+   ],
+   "pyi": [
+    "felfdmy",
+    "fel",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-15",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪二楼",
+   "target": [
+    "警中",
+    "B 包点（内场）"
+   ],
+   "title": "匪二楼封警中包点烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪二楼",
+    "警中",
+    "B 包点（内场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-15/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-15/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-15/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一颗烟封住警中和内场两个角度；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 8.08 秒、反弹 8 次）",
+   "pyf": [
+    "feierloufengjingzhongbaodianyan",
+    "feierlou",
+    "jingzhongbbaodianneichang"
+   ],
+   "pyi": [
+    "felfjzbdy",
+    "fel",
+    "jzbbdnc"
+   ]
+  },
+  {
+   "id": "train-t-smoke-16",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "匪口白箱",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "匪口封A包点火车烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-16/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-16/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟盖在包点边的那节车厢上，落点记到『A 包点』；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；完美平台录的、没印阵营（聊天栏一行都没有），按用途记 T",
+   "pyf": [
+    "feikoufengabaodianhuocheyan",
+    "feikoubaixiang",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "fkfabdhcy",
+    "fkbx",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-smoke-17",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "六道"
+   ],
+   "title": "匪口封六道火车上瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "六道"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-17/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-17/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-17/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烟盖在六道的火车车厢上；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T（游戏雷达印『T主入口』）",
+   "pyf": [
+    "feikoufengliudaohuocheshangyan",
+    "feikoubaixiang",
+    "liudao"
+   ],
+   "pyi": [
+    "fkfldhcsy",
+    "fkbx",
+    "ld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-18",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "中红楼梯"
+   ],
+   "title": "匪口封红楼梯烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "中红楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-18/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-18/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『红楼梯』从匪口够不到西边那座，记到『中红楼梯』；朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T（游戏雷达印『巷道』）",
+   "pyf": [
+    "feikoufenghongloutiyan",
+    "feikoubaixiang",
+    "zhonghonglouti"
+   ],
+   "pyi": [
+    "fkfhlty",
+    "fkbx",
+    "zhlt"
+   ]
+  },
+  {
+   "id": "train-t-smoke-19",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "绿通"
+   ],
+   "title": "匪口封绿通烟（瞄点②）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "绿通"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-19/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-19/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "feikoufengtongyanmiaodian",
+    "feikoubaixiang",
+    "tong"
+   ],
+   "pyi": [
+    "fkftymd",
+    "fkbx",
+    "t"
+   ]
+  },
+  {
+   "id": "train-t-smoke-20",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪口白箱",
+   "target": [
+    "警中"
+   ],
+   "title": "匪口封警中烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪口白箱",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-20/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-20/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友说的『匪中』『匪口』都指中路入口（游戏雷达印『T主入口/巷道』一带），记到『匪口白箱』；不是西边『匪口』；聊天栏练习方是 T（游戏雷达印『垃圾车』）",
+   "pyf": [
+    "feikoufengjingzhongyan",
+    "feikoubaixiang",
+    "jingzhong"
+   ],
+   "pyi": [
+    "fkfjzy",
+    "fkbx",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-21",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道",
+    "六道"
+   ],
+   "title": "一号出生位封五六道隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道",
+    "六道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-21/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-21/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五六道隔断』=五道和六道之间的隔断位置，报点表没有单独地名，记到相邻的『五道』『六道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 7.72 秒、反弹 8 次）",
+   "pyf": [
+    "yihaochushengweifengliudaogeduanyan",
+    "feijia",
+    "daoliudao"
+   ],
+   "pyi": [
+    "yhcswfldgdy",
+    "fj",
+    "dld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-22",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道",
+    "六道"
+   ],
+   "title": "三号出生位封五六道隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道",
+    "六道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/三号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-22/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-22/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五六道隔断』记到相邻的『五道』『六道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 8.44 秒、反弹 8 次）",
+   "pyf": [
+    "sanhaochushengweifengliudaogeduanyan",
+    "feijia",
+    "daoliudao"
+   ],
+   "pyi": [
+    "shcswfldgdy",
+    "fj",
+    "dld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-23",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道"
+   ],
+   "title": "三号出生位封五道门烟（前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/三号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-23/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-23/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五道门』记到『五道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T",
+   "pyf": [
+    "sanhaochushengweifengdaomenyanqiantiaotou",
+    "feijia",
+    "dao"
+   ],
+   "pyi": [
+    "shcswfdmyqtt",
+    "fj",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-24",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道"
+   ],
+   "title": "三号出生位封五道门烟（静音走一步跳投）",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-24/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-24/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五道门』记到『五道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T；和『封五道门烟（前跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "sanhaochushengweifengdaomenyanzouyibutiaotou",
+    "feijia",
+    "dao"
+   ],
+   "pyi": [
+    "shcswfdmyzybtt",
+    "fj",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-25",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "警中"
+   ],
+   "title": "三号出生位封警中烟（前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/三号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-25/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-25/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 7.35/7.14 秒）",
+   "pyf": [
+    "sanhaochushengweifengjingzhongyanqiantiaotou",
+    "feijia",
+    "jingzhong"
+   ],
+   "pyi": [
+    "shcswfjzyqtt",
+    "fj",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-26",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道",
+    "六道"
+   ],
+   "title": "二号出生位封五六道隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道",
+    "六道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/二号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-26/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-26/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五六道隔断』记到相邻的『五道』『六道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 6.05/5.91 秒）",
+   "pyf": [
+    "erhaochushengweifengliudaogeduanyan",
+    "feijia",
+    "daoliudao"
+   ],
+   "pyi": [
+    "ehcswfldgdy",
+    "fj",
+    "dld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-27",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道"
+   ],
+   "title": "二号出生位封五道门烟（前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/二号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-27/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-27/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五道门』记到『五道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 6.94/7.11 秒）",
+   "pyf": [
+    "erhaochushengweifengdaomenyanqiantiaotou",
+    "feijia",
+    "dao"
+   ],
+   "pyi": [
+    "ehcswfdmyqtt",
+    "fj",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-28",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道"
+   ],
+   "title": "二号出生位封五道门烟（静音走一步跳投）",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-28/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-28/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五道门』记到『五道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 7.48 秒）；和『封五道门烟（前跳投）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "erhaochushengweifengdaomenyanzouyibutiaotou",
+    "feijia",
+    "dao"
+   ],
+   "pyi": [
+    "ehcswfdmyzybtt",
+    "fj",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-29",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "警中"
+   ],
+   "title": "二号出生位封警中烟（静音走一小步跳投）",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/二号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-29/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-29/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 7.58 秒）",
+   "pyf": [
+    "erhaochushengweifengjingzhongyanzouyixiaobutiaotou",
+    "feijia",
+    "jingzhong"
+   ],
+   "pyi": [
+    "ehcswfjzyzyxbtt",
+    "fj",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-30",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道",
+    "六道"
+   ],
+   "title": "四号出生位封五六道隔断烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道",
+    "六道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/四号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-30/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-30/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五六道隔断』记到相邻的『五道』『六道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 6.60 秒）",
+   "pyf": [
+    "haochushengweifengliudaogeduanyan",
+    "feijia",
+    "daoliudao"
+   ],
+   "pyi": [
+    "hcswfldgdy",
+    "fj",
+    "dld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-31",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "shift-w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道"
+   ],
+   "title": "四号出生位封五道门烟（静音走一小步跳投）",
+   "oneline": "静步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/四号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "静步W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-31/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-31/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五道门』记到『五道』；五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 6.82 秒）",
+   "pyf": [
+    "haochushengweifengdaomenyanzouyixiaobutiaotou",
+    "feijia",
+    "dao"
+   ],
+   "pyi": [
+    "hcswfdmyzyxbtt",
+    "fj",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-32",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "警中"
+   ],
+   "title": "四号出生位封警中烟（前跳投）",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "匪家出生位快烟/四号出生位"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-32/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-32/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "五个出生位快烟是一套：按自己出生在几号位选对应那条（几选一）；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 7.31 秒）",
+   "pyf": [
+    "haochushengweifengjingzhongyanqiantiaotou",
+    "feijia",
+    "jingzhong"
+   ],
+   "pyi": [
+    "hcswfjzyqtt",
+    "fj",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-33",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "五道",
+    "六道"
+   ],
+   "title": "匪家封五六道中烟",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "五道",
+    "六道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-33/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-33/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-33/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『五六道中』=五道和六道之间的隔断位置，记到相邻的『五道』『六道』；聊天栏练习方是 T（游戏雷达印『T起始点』）",
+   "pyf": [
+    "feijiafengliudaozhongyan",
+    "feijia",
+    "daoliudao"
+   ],
+   "pyi": [
+    "fjfldzy",
+    "fj",
+    "dld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-34",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "六道"
+   ],
+   "title": "匪家封六道瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "六道"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-34/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-34/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟盖在六道车厢上方形成瀑布；聊天栏练习方是 T（游戏雷达印『T起始点』）",
+   "pyf": [
+    "feijiafengliudaoyan",
+    "feijia",
+    "liudao"
+   ],
+   "pyi": [
+    "fjfldy",
+    "fj",
+    "ld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-35",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "六道"
+   ],
+   "title": "匪家封六道烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "六道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-35/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-35/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-35/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "聊天栏练习方是 T（游戏雷达印『T起始点』）",
+   "pyf": [
+    "feijiafengliudaoyan",
+    "feijia",
+    "liudao"
+   ],
+   "pyi": [
+    "fjfldy",
+    "fj",
+    "ld"
+   ]
+  },
+  {
+   "id": "train-t-smoke-36",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "红楼梯",
+   "target": [
+    "A 包点（外场）",
+    "警中"
+   ],
+   "title": "红楼梯封A包点警中烟",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "A 包点（外场）",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-36/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-36/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "一颗烟封住A包点和警中两个角度；聊天栏练习方是 CT（游戏雷达印『楼梯间』）",
+   "pyf": [
+    "hongloutifengabaodianjingzhongyan",
+    "honglouti",
+    "abaodianwaichangjingzhong"
+   ],
+   "pyi": [
+    "hltfabdjzy",
+    "hlt",
+    "abdwcjz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-37",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "direct",
+   "origin": "红楼梯",
+   "target": [
+    "五道"
+   ],
+   "title": "红楼梯封五道门烟（跑一步扔·瞄点①）",
+   "oneline": "跑两步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-37/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-37/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『五道门』记到『五道』；两张效果图是两回练习（聊天栏玩家不同）",
+   "pyf": [
+    "hongloutifengdaomenyanpaoyibumiaodian",
+    "honglouti",
+    "dao"
+   ],
+   "pyi": [
+    "hltfdmypybmd",
+    "hlt",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-38",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "红楼梯",
+   "target": [
+    "五道"
+   ],
+   "title": "红楼梯封五道门烟（站立扔·瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-38/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-38/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "",
+   "pyf": [
+    "hongloutifengdaomenyanzhanlimiaodian",
+    "honglouti",
+    "dao"
+   ],
+   "pyi": [
+    "hltfdmyzlmd",
+    "hlt",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-39",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "crouch",
+   "action": "direct",
+   "origin": "红楼梯",
+   "target": [
+    "五道"
+   ],
+   "title": "红楼梯封五道门烟（蹲下直接扔）",
+   "oneline": "蹲下左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "五道"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "红楼梯封五道门烟、烧新箱火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "蹲下左键",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-39/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-39/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-39/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『五道门』记到『五道』；一张效果图里烟和火都有（两颗共用）；5E对战平台录的、没印阵营，按用途记 T（练习服显示烟飞 3.85 秒、火飞 2.02 秒）",
+   "pyf": [
+    "hongloutifengdaomenyandunxiazhijie",
+    "honglouti",
+    "dao"
+   ],
+   "pyi": [
+    "hltfdmydxzj",
+    "hlt",
+    "d"
+   ]
+  },
+  {
+   "id": "train-t-smoke-40",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "红楼梯",
+   "target": [
+    "警中"
+   ],
+   "title": "红楼梯封警中烟",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "红楼梯",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-40/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-40/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏练习方是 T（游戏雷达印『楼梯间』）",
+   "pyf": [
+    "hongloutifengjingzhongyan",
+    "honglouti",
+    "jingzhong"
+   ],
+   "pyi": [
+    "hltfjzy",
+    "hlt",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-41",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "B2高台"
+   ],
+   "title": "警家封高台烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "B2高台"
+   ],
+   "tags": [
+    "拆包",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-41/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-41/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "下包后封B2高台的CT狙击角度，按用途记 T；『高台』记到『B2高台』",
+   "pyf": [
+    "jingjiafenggaotaiyan",
+    "jingjia",
+    "b2gaotai"
+   ],
+   "pyi": [
+    "jjfgty",
+    "jj",
+    "b2gt"
+   ]
+  },
+  {
+   "id": "train-t-smoke-42",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "一道尾",
+   "target": [
+    "B斜坡/低坡"
+   ],
+   "title": "警家高台烧低台烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "一道尾",
+    "B斜坡/低坡"
+   ],
+   "tags": [
+    "拆包",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-42/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-42/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "名字里的『烧』按效果图其实是烟雾弹（练习服印『烟雾弹』），下包后封低台的CT拆包路线，按用途记 T；游戏雷达当时印『炸弹安放区 B』",
+   "pyf": [
+    "jingjiagaotaishaotaiyan",
+    "yidao",
+    "b"
+   ],
+   "pyi": [
+    "jjgtsty",
+    "yd",
+    "b"
+   ]
+  },
+  {
+   "id": "train-t-smoke-43",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "大垃圾箱",
+   "target": [
+    "A 包点（外场）"
+   ],
+   "title": "垃圾箱封A包车头烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大垃圾箱",
+    "A 包点（外场）"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-43/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-43/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『垃圾箱』按名字记到『大垃圾箱』（游戏雷达印『垃圾车』，两处应是一回事，不对请挪）；『A包车头』=包点车厢的车头端，落点记到『A 包点』；5E对战平台录的、没印阵营，按用途记 T（练习服显示飞行 7.77/7.78 秒、反弹 4 次）",
+   "pyf": [
+    "xiangfengabaochetouyan",
+    "daxiang",
+    "abaodianwaichang"
+   ],
+   "pyi": [
+    "xfabcty",
+    "dx",
+    "abdwc"
+   ]
+  },
+  {
+   "id": "train-t-smoke-44",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "大垃圾箱",
+   "target": [
+    "警中"
+   ],
+   "title": "垃圾箱封警中烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大垃圾箱",
+    "警中"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-44/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-44/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『垃圾箱』记到『大垃圾箱』（游戏雷达印『垃圾车』）；聊天栏练习方是 T",
+   "pyf": [
+    "xiangfengjingzhongyan",
+    "daxiang",
+    "jingzhong"
+   ],
+   "pyi": [
+    "xfjzy",
+    "dx",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-45",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "大垃圾箱",
+   "target": [
+    "警中"
+   ],
+   "title": "垃圾箱快速内场警中烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大垃圾箱",
+    "警中"
+   ],
+   "tags": [
+    "快速",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-45/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-45/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『内场警中』=内场边的警中，落点记到『警中』；『垃圾箱』记到『大垃圾箱』（游戏雷达印『垃圾车』）；聊天栏练习方是 T",
+   "pyf": [
+    "xiangkuaineichangjingzhongyan",
+    "daxiang",
+    "jingzhong"
+   ],
+   "pyi": [
+    "xkncjzy",
+    "dx",
+    "jz"
+   ]
+  },
+  {
+   "id": "train-t-smoke-46",
+   "map": "de_train",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "电箱"
+   ],
+   "title": "匪家电箱烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "电箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_train/train-t-smoke-46/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_train/train-t-smoke-46/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_train/train-t-smoke-46/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "效果图里烟落在红色车厢旁的轨道上（电箱一带），当时雷达印『炸弹安放区 A』；聊天栏练习方是 T（游戏雷达印『T起始点』）",
+   "pyf": [
+    "feijiadianxiangyan",
+    "feijia",
+    "dianxiang"
+   ],
+   "pyi": [
+    "fjdxy",
+    "fj",
+    "dx"
+   ]
+  },
+  {
+   "id": "vertigo-ct-flash-01",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "flash",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "中路"
+   ],
+   "title": "警家反清瞬爆闪",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "中路"
+   ],
+   "tags": [
+    "瞬爆",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-flash-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-flash-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "5E 录的、聊天栏没印阵营，按用途记 CT（反清=T 往中路推时闪他）；瞄点是往通道口的黄布包上扔、弹进中路通道；练习服显示飞行 1.52 秒、反弹 3 次；投法文件夹没写，按直投记",
+   "pyf": [
+    "jingjiafanqingshunbaoshan",
+    "jingjia",
+    "zhonglu"
+   ],
+   "pyi": [
+    "jjfqsbs",
+    "jj",
+    "zl"
+   ]
+  },
+  {
+   "id": "vertigo-ct-he-01",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "he",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "跳台",
+   "target": [
+    "中厅"
+   ],
+   "title": "跳台炸中路通道雷",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "跳台",
+    "中厅"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-he-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-he-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『中路通道』=中路靠警家那头的室内通道（和警家快速烧中路通道火是同一片），落点记到『中厅』——拿不准请看效果图改正；5E 录的、聊天栏没印阵营，按用途记 T（雷清通道里的 CT）；练习服显示飞行 1.62 秒、反弹 0 次，两颗雷同点位",
+   "pyf": [
+    "tiaotaizhonglutongdaolei",
+    "tiaotai",
+    "zhong"
+   ],
+   "pyi": [
+    "ttzltdl",
+    "tt",
+    "z"
+   ]
+  },
+  {
+   "id": "vertigo-ct-molotov-01",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "狙位",
+   "target": [
+    "红箱"
+   ],
+   "title": "狙击位回防烧箱子火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "狙位",
+    "红箱"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "狙击位回防烟火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "官方雷达把这片叫『A 点后方』（A 包点靠警家那侧），朋友叫『狙击位』，报点表记『狙位』",
+   "pyf": [
+    "juweihuifangshaoxiangzihuo",
+    "juwei",
+    "hongxiang"
+   ],
+   "pyi": [
+    "jwhfsxzh",
+    "jw",
+    "hx"
+   ]
+  },
+  {
+   "id": "vertigo-ct-molotov-02",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "walk-step",
+   "action": "direct",
+   "origin": "警家",
+   "target": [
+    "中厅"
+   ],
+   "title": "警家快速烧中路通道火",
+   "oneline": "走一步左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "中厅"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W一步左键",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『中路通道』=警家往中路的通道口，落点记到『中厅』——拿不准请看效果图改正；站位雷达印『B 点后方』（警家靠 B 那侧），起点记『警家』；5E 录的、聊天栏没印阵营，按用途记 CT（烧通道拖 T 走中路）；手里拿的是红色燃烧弹，和 CT 一致；练习服显示飞行 2.02 秒、反弹 1 次",
+   "pyf": [
+    "jingjiakuaishaozhonglutongdaohuo",
+    "jingjia",
+    "zhong"
+   ],
+   "pyi": [
+    "jjkszltdh",
+    "jj",
+    "z"
+   ]
+  },
+  {
+   "id": "vertigo-ct-molotov-03",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "w",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "B 包点"
+   ],
+   "title": "警家烧B包点火",
+   "oneline": "W左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "B 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "W·左键·跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-molotov-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-molotov-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在警家往 B 包点里烧，火盖住包点上橙色箱子那片",
+   "pyf": [
+    "jingjiashaobbaodianhuo",
+    "jingjia",
+    "bbaodian"
+   ],
+   "pyi": [
+    "jjsbbdh",
+    "jj",
+    "bbd"
+   ]
+  },
+  {
+   "id": "vertigo-ct-smoke-01",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "A小",
+   "target": [
+    "A小"
+   ],
+   "title": "A小单向烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A小"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏没印信息（像完美平台录的、没印阵营），按用途记 T：T 拿狙守 A小，烟挡上面下来的视线、自己能单向看；官方雷达把这片叫『侧部』，对应报点表『A小』",
+   "pyf": [
+    "axiaoxiangyan",
+    "axiao",
+    "axiao"
+   ],
+   "pyi": [
+    "axxy",
+    "ax",
+    "ax"
+   ]
+  },
+  {
+   "id": "vertigo-ct-smoke-02",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "狙位",
+   "target": [
+    "大坡"
+   ],
+   "title": "狙击位回防封烟（站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "狙位",
+    "大坡"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "狙击位回防烟火"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "烟往吊塔/坡道方向封，落点看效果图在坡顶一带，先记『大坡』",
+   "pyf": [
+    "juweihuifangfengyanzhanli",
+    "juwei",
+    "da"
+   ],
+   "pyi": [
+    "jwhffyzl",
+    "jw",
+    "d"
+   ]
+  },
+  {
+   "id": "vertigo-ct-smoke-03",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "smoke",
+   "click": "both",
+   "move": "stand",
+   "action": "jump",
+   "origin": "狙位",
+   "target": [
+    "大坡"
+   ],
+   "title": "狙击位回防封烟（双键跳投）",
+   "oneline": "原地双键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "狙位",
+    "大坡"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "双键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "同一颗烟的另一种扔法，两版几选一即可；和『回防封烟（站立扔）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "juweihuifangfengyanshuangjiantiaotou",
+    "juwei",
+    "da"
+   ],
+   "pyi": [
+    "jwhffysjtt",
+    "jw",
+    "d"
+   ]
+  },
+  {
+   "id": "vertigo-ct-smoke-04",
+   "map": "de_vertigo",
+   "side": "CT",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "警家",
+   "target": [
+    "下层B楼梯"
+   ],
+   "title": "警家出生位封B下烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "警家",
+    "下层B楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-ct-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-ct-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "『B下』=B 包点下面的楼梯井（官方雷达叫『A 坑』，朋友叫『B下』），烟从警家出生位下进井里，拦 T 上 B，落点记到『下层B楼梯』；5E 录的、聊天栏没印阵营，按用途记 CT",
+   "pyf": [
+    "jingjiachushengweifengbxiayan",
+    "jingjia",
+    "xiacengblouti"
+   ],
+   "pyi": [
+    "jjcswfbxy",
+    "jj",
+    "xcblt"
+   ]
+  },
+  {
+   "id": "vertigo-t-molotov-01",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B楼梯",
+   "target": [
+    "B 包点"
+   ],
+   "title": "B下满烧B包点火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B楼梯",
+    "B 包点"
+   ],
+   "tags": [
+    "满烧",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-molotov-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-molotov-01/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "从 B 楼梯井里把火烧上包点，满烧一整片；站位雷达印『A 坑』（B 包点边的楼梯井，朋友叫『B下』），起点记『B楼梯』；聊天栏 [T] 拿燃烧瓶，和用途（T 烧包点再上）一致",
+   "pyf": [
+    "bxiamanshaobbaodianhuo",
+    "blouti",
+    "bbaodian"
+   ],
+   "pyi": [
+    "bxmsbbdh",
+    "blt",
+    "bbd"
+   ]
+  },
+  {
+   "id": "vertigo-t-molotov-02",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "molotov",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "长廊",
+   "target": [
+    "下层B楼梯"
+   ],
+   "title": "匪家烧B楼梯火",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "长廊",
+    "下层B楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_vertigo/vertigo-t-molotov-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-molotov-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-molotov-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "烧的是通往 B 包点的楼梯井（从下层往上烧，清楼梯上的 CT）；5E 录的、聊天栏没印阵营，按用途记 T；练习服显示飞行 1.77 秒、反弹 1 次",
+   "pyf": [
+    "feijiashaobloutihuo",
+    "",
+    "xiacengblouti"
+   ],
+   "pyi": [
+    "fjsblth",
+    "",
+    "xcblt"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-01",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "下层大坡",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A包点一线烟（右边烟）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "下层大坡",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A包点一线烟（跳投）"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_vertigo/vertigo-t-smoke-01/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-01/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-01/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一线烟=两颗烟一起封，效果图是两颗一起拍的；练习服显示飞行 8.53 秒、反弹 5 次",
+   "pyf": [
+    "abaodianyixianyanyoubianyan",
+    "xiacengda",
+    "abaodian"
+   ],
+   "pyi": [
+    "abdyxyyby",
+    "xcd",
+    "abd"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-02",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "大坡",
+   "target": [
+    "大坡"
+   ],
+   "title": "A包点一线烟（左边烟）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "大坡"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_vertigo/vertigo-t-smoke-02/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-02/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-02/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "和右边烟同一张效果图；练习服显示飞行 5.45 秒、反弹 4 次；和『一线烟（右边烟）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "abaodianyixianyanzuobianyan",
+    "da",
+    "da"
+   ],
+   "pyi": [
+    "abdyxyzby",
+    "d",
+    "d"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-03",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "沙袋",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A坡沙袋封包点瀑布烟",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "A 包点"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A坡沙袋一点多封"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_vertigo/vertigo-t-smoke-03/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-03/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-03/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "一点多封：同一个站位（沙袋堆旁）连封四颗烟，『狙击位满封烟站位』全文件夹共用；聊天栏 [T] 道具天才，出手时印『A 点斜坡』",
+   "pyf": [
+    "ashadaifengbaodianyan",
+    "shadai",
+    "abaodian"
+   ],
+   "pyi": [
+    "asdfbdy",
+    "sd",
+    "abd"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-04",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "沙袋",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A坡沙袋封爆头位瀑布烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "A 包点"
+   ],
+   "tags": [
+    "瀑布",
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A坡沙袋一点多封"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_vertigo/vertigo-t-smoke-04/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-04/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-04/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『爆头位』是包点边上能探头架枪的位置，落点记到『A 包点』；效果图和上面那颗共用一张",
+   "pyf": [
+    "ashadaifengbaotouweiyan",
+    "shadai",
+    "abaodian"
+   ],
+   "pyi": [
+    "asdfbtwy",
+    "sd",
+    "abd"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-05",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "run",
+   "action": "jump",
+   "origin": "A坡下/叉车",
+   "target": [
+    "A 包点"
+   ],
+   "title": "A坡沙袋封A厅侧洞烟",
+   "oneline": "跑一步左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "A坡下/叉车",
+    "A 包点"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A坡沙袋一点多封"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "跑·左键·跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_vertigo/vertigo-t-smoke-05/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-05/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-05/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "",
+   "pyf": [
+    "ashadaifengacedongyan",
+    "axiachache",
+    "abaodian"
+   ],
+   "pyi": [
+    "asdfacdy",
+    "axcc",
+    "abd"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-06",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "沙袋",
+   "target": [
+    "狙位"
+   ],
+   "title": "A坡沙袋封狙击位满封烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "沙袋",
+    "狙位"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "A坡沙袋一点多封"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "1-stand",
+     "label": "站位",
+     "path": "media/de_vertigo/vertigo-t-smoke-06/1-stand.jpg"
+    },
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-06/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-06/4-result.jpg"
+    }
+   ],
+   "missing": [],
+   "notes": "『狙击位』=A 包点后面 CT 架狙的位置（官方地名『A 点后方』），报点表记『狙位』；烟把狙位的视野整个堵死（满封）",
+   "pyf": [
+    "ashadaifengjuweimanfengyan",
+    "shadai",
+    "juwei"
+   ],
+   "pyi": [
+    "asdfjwmfy",
+    "sd",
+    "jw"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-07",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B楼梯",
+   "target": [
+    "下层B楼梯"
+   ],
+   "title": "B下封一线烟（右边·瞄点①）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B楼梯",
+    "下层B楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [
+    "B下封一线烟"
+   ],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-07/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-07/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "效果图1 是第一版两颗烟一起拍的效果；官方雷达把这片楼梯井叫『A 坑』，朋友叫『B下』，报点表记到『B楼梯』，烟落进井下层（『下层B楼梯』）；聊天栏 [T]，按 T 下包后堵楼梯井记",
+   "pyf": [
+    "bxiafengyixianyanyoubianmiaodian",
+    "blouti",
+    "xiacengblouti"
+   ],
+   "pyi": [
+    "bxfyxyybmd",
+    "blt",
+    "xcblt"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-08",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "B楼梯",
+   "target": [
+    "下层B楼梯"
+   ],
+   "title": "B下封一线烟（左边·瞄点①，跳投）",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B楼梯",
+    "下层B楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-08/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-08/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "和右边烟瞄点①共用效果图1；和『封一线烟（右边·瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bxiafengyixianyanzuobianmiaodiantiaotou",
+    "blouti",
+    "xiacengblouti"
+   ],
+   "pyi": [
+    "bxfyxyzbmdtt",
+    "blt",
+    "xcblt"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-09",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B楼梯",
+   "target": [
+    "下层B楼梯"
+   ],
+   "title": "B下封一线烟（右边·瞄点②）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B楼梯",
+    "下层B楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-09/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-09/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "第二版的效果图（jpg 那版）；和『封一线烟（右边·瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bxiafengyixianyanyoubianmiaodian",
+    "blouti",
+    "xiacengblouti"
+   ],
+   "pyi": [
+    "bxfyxyybmd",
+    "blt",
+    "xcblt"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-10",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "direct",
+   "origin": "B楼梯",
+   "target": [
+    "下层B楼梯"
+   ],
+   "title": "B下封一线烟（左边·瞄点②，站立扔）",
+   "oneline": "原地左键直投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "B楼梯",
+    "下层B楼梯"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键直投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-10/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-10/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "朋友原话标注『注意用-3y对点』；和『封一线烟（右边·瞄点①）』是同一颗道具的不同版本（二选一），不进战术包",
+   "pyf": [
+    "bxiafengyixianyanzuobianmiaodianzhanli",
+    "blouti",
+    "xiacengblouti"
+   ],
+   "pyi": [
+    "bxfyxyzbmdzl",
+    "blt",
+    "xcblt"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-11",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "中路",
+   "target": [
+    "A连接"
+   ],
+   "title": "中路封A连烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "中路",
+    "A连接"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-11/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-11/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "出手时聊天栏印『中路』（[T] 绝顶道具投掷手）；瞄点雷达印『A 连接』——站位在中路靠 A 连接的一带，烟封住 A 连接口",
+   "pyf": [
+    "zhonglufengalianyan",
+    "zhonglu",
+    "alianjie"
+   ],
+   "pyi": [
+    "zlfaly",
+    "zl",
+    "alj"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-12",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "匪家",
+   "target": [
+    "A小"
+   ],
+   "title": "匪家封A小烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "匪家",
+    "A小"
+   ],
+   "tags": [
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-12/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-12/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "聊天栏 [T]，出手时印『T起始点』；从匪家把烟封到 A小口",
+   "pyf": [
+    "feijiafengaxiaoyan",
+    "feijia",
+    "axiao"
+   ],
+   "pyi": [
+    "fjfaxy",
+    "fj",
+    "ax"
+   ]
+  },
+  {
+   "id": "vertigo-t-smoke-13",
+   "map": "de_vertigo",
+   "side": "T",
+   "type": "smoke",
+   "click": "lmb",
+   "move": "stand",
+   "action": "jump",
+   "origin": "电箱",
+   "target": [
+    "B楼梯"
+   ],
+   "title": "电箱后补B楼梯烟",
+   "oneline": "原地左键跳投",
+   "difficulty": "normal",
+   "phase": [
+    "default"
+   ],
+   "status": "draft",
+   "spots": [
+    "电箱",
+    "B楼梯"
+   ],
+   "tags": [
+    "补烟",
+    "Ste7en卡卡"
+   ],
+   "sets": [],
+   "related": [],
+   "source": {
+    "kind": "video",
+    "creator": "Ste7en卡卡",
+    "url": "https://space.bilibili.com/2802167"
+   },
+   "throw_badge": "左键跳投",
+   "images": [
+    {
+     "slot": "2-aim",
+     "label": "瞄点",
+     "path": "media/de_vertigo/vertigo-t-smoke-13/2-aim.jpg"
+    },
+    {
+     "slot": "4-result",
+     "label": "落点&效果",
+     "path": "media/de_vertigo/vertigo-t-smoke-13/4-result.jpg"
+    }
+   ],
+   "missing": [
+    "1-stand"
+   ],
+   "notes": "站在 B 包点的电箱后面，把烟下到 B 楼梯井里；5E 录的、聊天栏没印阵营，按用途记 T（按『补烟』理解成下包后拦 CT 从楼梯回防；也可能是 CT 方向的用法，朋友核对时留意）；站位雷达印『炸弹安放区 B』；练习服显示飞行 4.95 秒、反弹 6 次",
+   "pyf": [
+    "dianxianghoububloutiyan",
+    "dianxiang",
+    "blouti"
+   ],
+   "pyi": [
+    "dxhbblty",
+    "dx",
+    "blt"
    ]
   }
  ],

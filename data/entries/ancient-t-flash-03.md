@@ -1,0 +1,26 @@
+---
+id: ancient-t-flash-03
+map: de_ancient
+side: T
+type: flash
+click: lmb
+move: stand
+action: direct
+origin: 小黑屋
+target: [小黑屋]
+title: 小黑屋口扔反弹瞬爆闪（瞄点②）
+oneline: 原地左键直投
+difficulty: normal
+phase: [default]
+status: draft
+spots: [小黑屋]
+tags: [瞬爆, 反弹, Ste7en卡卡]
+sets: []
+related: []
+source:
+  kind: video
+  creator: Ste7en卡卡
+  url: "https://space.bilibili.com/2802167"
+---
+
+瞄点和站位按编号配对
