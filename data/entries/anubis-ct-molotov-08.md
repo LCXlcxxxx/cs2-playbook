@@ -8,7 +8,7 @@ move: stand
 action: direct
 origin: A 包点
 target: [A外]
-title: A包点烧A厅外火（瞄点②·T从包点反清）
+title: A包点烧A厅外火（瞄点②·从包点反清）
 oneline: 原地左键直投
 difficulty: normal
 phase: [default]

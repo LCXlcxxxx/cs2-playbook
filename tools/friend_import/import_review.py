@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """朋友收藏导入：朋友发回的核对结果（跑图收藏核对-<Map>.json）+ 核对页初始条目（build_review --dump 的产物）
 → data/entries/<id>.md + media/<map>/<id>/。默认只演练（不写任何文件），带 --apply 才真写。
-用法：python -X utf8 import_review.py <朋友结果目录> <初始条目目录> [--skip=mirage,...] [--apply] [--maxw=1440] [--q=85]
+用法：python -X utf8 import_review.py <朋友结果目录> <初始条目目录> [--skip=mirage,...] [--only=Mirage,...] [--apply] [--maxw=1440] [--q=85]
 规矩：一律 draft；署名 = 结果里的 creator/creatorUrl；全部打上作者标签（和自己的条目分得开）；
-include=false 的不导；图片从收藏原图转成 jpg（宽 ≤ maxw、单图 ≤1MB），槽位名照核对页。"""
+include=false 的不导；图片从收藏原图转成 jpg（宽 ≤ maxw、单图 ≤1MB），槽位名照核对页。
+朋友结果之外的字段修正放同目录 review_overrides.json（不入代码），导入时打印每一条。"""
 import importlib.util
 import io
 import json
@@ -18,9 +19,13 @@ _opts = {a[2:].split("=", 1)[0]: (a[2:].split("=", 1)[1] if "=" in a else True) 
 BACK, INIT = Path(_args[0]), Path(_args[1])
 APPLY = "apply" in _opts
 MAXW, Q = int(_opts.get("maxw", 1440)), int(_opts.get("q", 85))
+ONLY = {s.strip() for s in _opts["only"].split(",") if s.strip()} if _opts.get("only") else None   # --only=Mirage：只导这些图
 SKIP = {s.strip().lower() for s in _opts.get("skip", "mirage").split(",") if s.strip()}
 SRC = Path(r"D:\download\quark xiazai\CS2跑图(2)")   # 收藏原图（只读）
 TAG_FIX = {"fake": "假烟"}                            # 朋友的同义词 → 现有标签用词
+# 朋友的结果之外，入库前确认后的字段覆盖：review_overrides.json（{"<地图>": {"<id>": {"字段": 值, "why": "依据}}}）
+OVR_PATH = HERE / "review_overrides.json"
+OVR = json.loads(OVR_PATH.read_text(encoding="utf-8")) if OVR_PATH.is_file() else {}
 
 spec = importlib.util.spec_from_file_location("pb", PROJ / "tools" / "pb.py")
 pb = importlib.util.module_from_spec(spec)
@@ -96,7 +101,7 @@ plan, problems = [], []
 for p in sorted(BACK.glob("*.json")):
     d = json.loads(p.read_text(encoding="utf-8-sig"))
     m = d.get("map")
-    if m.lower() in SKIP:
+    if m.lower() in SKIP or (ONLY and m not in ONLY):
         continue
     mkey, rows = by_name.get(m), init.get(m)
     if not mkey or not rows:
@@ -105,7 +110,15 @@ for p in sorted(BACK.glob("*.json")):
     if (d.get("creator"), d.get("creatorUrl")) != ("Ste7en卡卡", "https://space.bilibili.com/2802167"):
         problems.append(f"{m}：署名不对 {d.get('creator')!r} {d.get('creatorUrl')!r}")
     creator_tag = d["creator"]
+    applied = set()
     for e in d.get("entries") or []:
+        for fld, val in (OVR.get(m, {}).get(e.get("id")) or {}).items():
+            if fld == "why":
+                continue
+            print(f"  覆盖 {m} {e['id']} {fld}: {json.dumps(e.get(fld), ensure_ascii=False)} → {json.dumps(val, ensure_ascii=False)}"
+                  f"（{OVR[m][e['id']].get('why', '')}）")
+            e[fld] = val
+            applied.add(e["id"])
         if not e.get("include", True):
             continue
         r = rows.get(e["id"])
@@ -125,7 +138,6 @@ for p in sorted(BACK.glob("*.json")):
         if creator_tag not in tags:
             tags.append(creator_tag)
         title = short_title(e["title"]) or r["name"]
-        name_fix = ""   # Anubis 54b：朋友把阵营改成 CT，名字里我原先写的「T从包点反清」跟着改掉
         body = (e.get("note") or "").strip()
         fm = {"id": sid, "map": mkey, "side": side, "type": typ, "click": e["click"], "move": e["move"],
               "action": e["action"], "origin": origin, "target": target, "title": title, "oneline": e["oneline"].strip(),
@@ -138,6 +150,9 @@ for p in sorted(BACK.glob("*.json")):
         if not any(s == "2-aim" for s, _ in imgs):
             problems.append(f"{m} {e['id']}：没有瞄点图")
         plan.append({"map": m, "sid": sid, "fm": fm, "body": body, "imgs": imgs, "old": e["id"]})
+    # 覆盖文件里写了、但朋友结果里没有（或不导）的条目 → 提醒，免得覆盖悄悄失效
+    for oid in sorted(set(OVR.get(m, {})) - applied):
+        problems.append(f"{m} {oid}：覆盖文件里有它，但朋友结果里没有这条（或没勾导入）")
 
 # ---- 演练统计：把每张要导的图都压一遍，量总体积（真写的时候用同一份字节，不压第二遍）----
 blobs, uniq_bytes = {}, 0
