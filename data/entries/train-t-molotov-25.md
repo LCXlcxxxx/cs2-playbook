@@ -6,14 +6,14 @@ type: molotov
 click: lmb
 move: stand
 action: jump
-origin: A 包点（外场）
+origin: 奥拉夫位
 target: [A 包点（外场）, 老三楼下]
 title: 奥拉夫烧A包点、三楼下火
 oneline: 原地左键跳投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [A 包点（外场）, A 包点（外场）, 老三楼下]
+spots: [奥拉夫位, A 包点（外场）, 老三楼下]
 tags: [Ste7en卡卡]
 sets: []
 related: []

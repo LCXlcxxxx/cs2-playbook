@@ -1,6 +1,6 @@
 window.PLAYBOOK = {
- "generated_at": "2026-12-18T22:05:55",
- "builtAt": "2026-12-18T14:05:55Z",
+ "generated_at": "2026-12-18T22:33:53",
+ "builtAt": "2026-12-18T14:33:53Z",
  "SCHEMA": {
   "entry": [
    {
@@ -16476,7 +16476,7 @@ window.PLAYBOOK = {
    "action": "direct",
    "origin": "匪中",
    "target": [
-    "中路"
+    "山下"
    ],
    "title": "中路凹槽双烧火",
    "oneline": "原地左键直投",
@@ -16487,7 +16487,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "匪中",
-    "中路"
+    "山下"
    ],
    "tags": [
     "Ste7en卡卡"
@@ -16519,12 +16519,12 @@ window.PLAYBOOK = {
    "pyf": [
     "zhonglushuangshaohuo",
     "feizhong",
-    "zhonglu"
+    "xia"
    ],
    "pyi": [
     "zlssh",
     "fz",
-    "zl"
+    "x"
    ]
   },
   {
@@ -59687,7 +59687,7 @@ window.PLAYBOOK = {
    "action": "direct",
    "origin": "匪口白箱",
    "target": [
-    "A 包点（外场）"
+    "奥拉夫位"
    ],
    "title": "匪中烧奥拉夫位火",
    "oneline": "走一步左键直投",
@@ -59698,7 +59698,7 @@ window.PLAYBOOK = {
    "status": "draft",
    "spots": [
     "匪口白箱",
-    "A 包点（外场）"
+    "奥拉夫位"
    ],
    "tags": [
     "Ste7en卡卡"
@@ -59730,12 +59730,12 @@ window.PLAYBOOK = {
    "pyf": [
     "feizhongshaoweihuo",
     "feikoubaixiang",
-    "abaodianwaichang"
+    "wei"
    ],
    "pyi": [
     "fzswh",
     "fkbx",
-    "abdwc"
+    "w"
    ]
   },
   {
@@ -60621,7 +60621,7 @@ window.PLAYBOOK = {
    "click": "lmb",
    "move": "stand",
    "action": "jump",
-   "origin": "A 包点（外场）",
+   "origin": "奥拉夫位",
    "target": [
     "A 包点（外场）",
     "老三楼下"
@@ -60634,7 +60634,7 @@ window.PLAYBOOK = {
    ],
    "status": "draft",
    "spots": [
-    "A 包点（外场）",
+    "奥拉夫位",
     "A 包点（外场）",
     "老三楼下"
    ],
@@ -60667,12 +60667,12 @@ window.PLAYBOOK = {
    "notes": "一把火盖住A包点和三楼下两块；效果图聊天栏里除了燃烧瓶还有一颗烟雾弹的记录（同场扔的烟，没单独入清单）；聊天栏练习方是 T（游戏雷达印『炸弹安放区 A』）",
    "pyf": [
     "shaoabaodiansanlouxiahuo",
-    "abaodianwaichang",
+    "wei",
     "abaodianwaichanglaosanlouxia"
    ],
    "pyi": [
     "sabdslxh",
-    "abdwc",
+    "w",
     "abdwclslx"
    ]
   },
@@ -61124,7 +61124,7 @@ window.PLAYBOOK = {
    "click": "lmb",
    "move": "stand",
    "action": "direct",
-   "origin": "A 包点（外场）",
+   "origin": "奥拉夫位",
    "target": [
     "警中"
    ],
@@ -61136,7 +61136,7 @@ window.PLAYBOOK = {
    ],
    "status": "draft",
    "spots": [
-    "A 包点（外场）",
+    "奥拉夫位",
     "警中"
    ],
    "tags": [
@@ -61165,12 +61165,12 @@ window.PLAYBOOK = {
    "notes": "",
    "pyf": [
     "bujingzhongyanmiaodian",
-    "abaodianwaichang",
+    "wei",
     "jingzhong"
    ],
    "pyi": [
     "bjzymd",
-    "abdwc",
+    "w",
     "jz"
    ]
   },
@@ -66610,7 +66610,8 @@ window.PLAYBOOK = {
     "pyi": [
      "kc",
      "kc"
-    ]
+    ],
+    "scale": 1
    },
    {
     "name": "白车",
@@ -69549,6 +69550,25 @@ window.PLAYBOOK = {
     ]
    },
    {
+    "name": "奥拉夫位",
+    "search": [
+     "奥拉夫位",
+     "olaf"
+    ],
+    "u": 0.5,
+    "v": 0.35,
+    "pyf": [
+     "wei",
+     "wei",
+     "olaf"
+    ],
+    "pyi": [
+     "w",
+     "w",
+     "olaf"
+    ]
+   },
+   {
     "name": "老三楼下",
     "search": [
      "老三楼下"
@@ -72079,8 +72099,8 @@ window.PLAYBOOK = {
      "长A",
      "A门外"
     ],
-    "u": 0.6417,
-    "v": 0.4577,
+    "u": 0.5725,
+    "v": 0.4368,
     "pyf": [
      "feikou",
      "feikou",
@@ -72256,26 +72276,20 @@ window.PLAYBOOK = {
     "search": [
      "匪中",
      "匪中路",
-     "山下",
-     "中路山下",
      "t mid"
     ],
-    "u": 0.6457,
-    "v": 0.5346,
+    "u": 0.6285,
+    "v": 0.5001,
     "pyf": [
      "feizhong",
      "feizhong",
      "feizhonglu",
-     "xia",
-     "zhongluxia",
      "tmid"
     ],
     "pyi": [
      "fz",
      "fz",
      "fzl",
-     "x",
-     "zlx",
      "tmid"
     ]
    },

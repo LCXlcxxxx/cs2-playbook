@@ -7,13 +7,13 @@ click: lmb
 move: stand
 action: direct
 origin: 匪中
-target: [中路]
+target: [山下]
 title: 中路凹槽双烧火
 oneline: 原地左键直投
 difficulty: normal
 phase: [default]
 status: draft
-spots: [匪中, 中路]
+spots: [匪中, 山下]
 tags: [Ste7en卡卡]
 sets: []
 related: []
